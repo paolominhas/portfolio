@@ -1,0 +1,154 @@
+[
+ {
+  "robots": "User-agent: *\nDisallow: /private/\nAllow: /private/open\n",
+  "agent": "vcjobs/0.1",
+  "cases": [
+   {
+    "url": "https://x.com/",
+    "allowed": true
+   },
+   {
+    "url": "https://x.com/private/",
+    "allowed": false
+   },
+   {
+    "url": "https://x.com/private/a",
+    "allowed": false
+   },
+   {
+    "url": "https://x.com/private/open",
+    "allowed": true
+   },
+   {
+    "url": "https://x.com/private/open/x",
+    "allowed": true
+   },
+   {
+    "url": "https://x.com/public",
+    "allowed": true
+   }
+  ],
+  "crawl_delay": null
+ },
+ {
+  "robots": "User-agent: vcjobs\nDisallow: /nope\n\nUser-agent: *\nDisallow: /\n",
+  "agent": "vcjobs/0.1 (+https://example.org)",
+  "cases": [
+   {
+    "url": "https://x.com/",
+    "allowed": true
+   },
+   {
+    "url": "https://x.com/nope",
+    "allowed": false
+   },
+   {
+    "url": "https://x.com/nope/a",
+    "allowed": false
+   },
+   {
+    "url": "https://x.com/ok",
+    "allowed": true
+   }
+  ],
+  "crawl_delay": null
+ },
+ {
+  "robots": "User-agent: *\nDisallow: /*.json$\nDisallow: /tmp*/\nAllow: /tmp-ok/\n",
+  "agent": "vcjobs/0.1",
+  "cases": [
+   {
+    "url": "https://x.com/a.json",
+    "allowed": false
+   },
+   {
+    "url": "https://x.com/a.json?x=1",
+    "allowed": true
+   },
+   {
+    "url": "https://x.com/a.jsonx",
+    "allowed": true
+   },
+   {
+    "url": "https://x.com/tmp1/x",
+    "allowed": false
+   },
+   {
+    "url": "https://x.com/tmp-ok/x",
+    "allowed": true
+   },
+   {
+    "url": "https://x.com/tmpx",
+    "allowed": true
+   }
+  ],
+  "crawl_delay": null
+ },
+ {
+  "robots": "User-agent: a\nUser-agent: vcjobs\nDisallow: /shared\n",
+  "agent": "vcjobs/0.1",
+  "cases": [
+   {
+    "url": "https://x.com/shared",
+    "allowed": false
+   },
+   {
+    "url": "https://x.com/other",
+    "allowed": true
+   }
+  ],
+  "crawl_delay": null
+ },
+ {
+  "robots": "User-agent: *\nDisallow:\n",
+  "agent": "vcjobs/0.1",
+  "cases": [
+   {
+    "url": "https://x.com/anything",
+    "allowed": true
+   }
+  ],
+  "crawl_delay": null
+ },
+ {
+  "robots": "User-agent: *\nDisallow: /\nAllow: /\n",
+  "agent": "vcjobs/0.1",
+  "cases": [
+   {
+    "url": "https://x.com/anything",
+    "allowed": true
+   }
+  ],
+  "crawl_delay": null
+ },
+ {
+  "robots": "# comment only\n",
+  "agent": "vcjobs/0.1",
+  "cases": [
+   {
+    "url": "https://x.com/anything",
+    "allowed": true
+   }
+  ],
+  "crawl_delay": null
+ },
+ {
+  "robots": "User-agent: *\nDisallow: /search\nCrawl-delay: 5\n",
+  "agent": "vcjobs/0.1",
+  "cases": [
+   {
+    "url": "https://x.com/search?q=1",
+    "allowed": false
+   },
+   {
+    "url": "https://x.com/searching",
+    "allowed": false
+   },
+   {
+    "url": "https://x.com/s",
+    "allowed": true
+   }
+  ],
+  "crawl_delay": 5.0
+ }
+]

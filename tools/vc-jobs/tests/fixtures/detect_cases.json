@@ -1,0 +1,186 @@
+[
+ {
+  "url": "https://job-boards.greenhouse.io/atomico/jobs/8413069002",
+  "expected": {
+   "platform": "greenhouse",
+   "token": "atomico",
+   "region": "us"
+  }
+ },
+ {
+  "url": "https://boards.greenhouse.io/embed/job_board?for=a16z",
+  "expected": {
+   "platform": "greenhouse",
+   "token": "a16z",
+   "region": "us"
+  }
+ },
+ {
+  "url": "https://boards.greenhouse.io/embed/job_board/js?for=zed",
+  "expected": {
+   "platform": "greenhouse",
+   "token": "zed",
+   "region": "us"
+  }
+ },
+ {
+  "url": "https://job-boards.eu.greenhouse.io/eqtpartners/jobs/4907085101",
+  "expected": {
+   "platform": "greenhouse",
+   "token": "eqtpartners",
+   "region": "eu"
+  }
+ },
+ {
+  "url": "https://boards-api.greenhouse.io/v1/boards/acme/jobs",
+  "expected": {
+   "platform": "greenhouse",
+   "token": "acme",
+   "region": "us"
+  }
+ },
+ {
+  "url": "https://jobs.lever.co/acme/123",
+  "expected": {
+   "platform": "lever",
+   "token": "acme",
+   "region": "us"
+  }
+ },
+ {
+  "url": "https://jobs.eu.lever.co/foo",
+  "expected": {
+   "platform": "lever",
+   "token": "foo",
+   "region": "eu"
+  }
+ },
+ {
+  "url": "https://api.lever.co/v0/postings/acme?mode=json",
+  "expected": {
+   "platform": "lever",
+   "token": "acme",
+   "region": "us"
+  }
+ },
+ {
+  "url": "https://jobs.ashbyhq.com/linear",
+  "expected": {
+   "platform": "ashby",
+   "token": "linear",
+   "region": "us"
+  }
+ },
+ {
+  "url": "https://jobs.ashbyhq.com/some%20co",
+  "expected": {
+   "platform": "ashby",
+   "token": "some",
+   "region": "us"
+  }
+ },
+ {
+  "url": "https://apply.workable.com/baldertoncapital/",
+  "expected": {
+   "platform": "workable",
+   "token": "baldertoncapital",
+   "region": "us"
+  }
+ },
+ {
+  "url": "https://apply.workable.com/api/v1/widget/accounts/acme",
+  "expected": {
+   "platform": "workable",
+   "token": "acme",
+   "region": "us"
+  }
+ },
+ {
+  "url": "https://acme.workable.com/",
+  "expected": {
+   "platform": "workable",
+   "token": "acme",
+   "region": "us"
+  }
+ },
+ {
+  "url": "https://jobs.smartrecruiters.com/AcmeCo/743999",
+  "expected": {
+   "platform": "smartrecruiters",
+   "token": "AcmeCo",
+   "region": "us"
+  }
+ },
+ {
+  "url": "https://careers.smartrecruiters.com/AcmeCo",
+  "expected": {
+   "platform": "smartrecruiters",
+   "token": "AcmeCo",
+   "region": "us"
+  }
+ },
+ {
+  "url": "https://creandum.recruitee.com/o/marketing-lead",
+  "expected": {
+   "platform": "recruitee",
+   "token": "creandum",
+   "region": "us"
+  }
+ },
+ {
+  "url": "https://www.recruitee.com/",
+  "expected": null
+ },
+ {
+  "url": "https://acme.jobs.personio.de/job/501",
+  "expected": {
+   "platform": "personio",
+   "token": "acme",
+   "region": "us"
+  }
+ },
+ {
+  "url": "https://acme.jobs.personio.com/",
+  "expected": {
+   "platform": "personio",
+   "token": "acme",
+   "region": "us"
+  }
+ },
+ {
+  "url": "https://acme.pinpointhq.com/postings.json",
+  "expected": {
+   "platform": "pinpoint",
+   "token": "acme",
+   "region": "us"
+  }
+ },
+ {
+  "url": "https://example.com/careers",
+  "expected": null
+ },
+ {
+  "url": "https://example.com/",
+  "expected": null
+ },
+ {
+  "url": "",
+  "expected": null
+ },
+ {
+  "url": "not a url",
+  "expected": null
+ },
+ {
+  "url": "https://boards.greenhouse.io/embed/job_board",
+  "expected": null
+ },
+ {
+  "url": "https://apply.workable.com/api/v1/accounts",
+  "expected": null
+ },
+ {
+  "url": "https://jobs.lever.co/",
+  "expected": null
+ }
+]

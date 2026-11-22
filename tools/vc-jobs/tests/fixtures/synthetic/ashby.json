@@ -1,0 +1,48 @@
+{
+ "apiVersion": "1",
+ "jobs": [
+  {
+   "id": "j-1",
+   "title": "Quantitative Researcher",
+   "department": "Research",
+   "team": "Quant",
+   "employmentType": "FullTime",
+   "location": "London",
+   "secondaryLocations": [
+    {
+     "location": "New York"
+    }
+   ],
+   "isRemote": false,
+   "isListed": true,
+   "jobUrl": "https://jobs.ashbyhq.com/acme/j-1",
+   "applyUrl": "https://jobs.ashbyhq.com/acme/j-1/application",
+   "publishedAt": "2026-10-10T08:00:00.000+00:00",
+   "descriptionPlain": "Models.",
+   "address": {
+    "postalAddress": {
+     "addressLocality": "London",
+     "addressCountry": "United Kingdom"
+    }
+   }
+  },
+  {
+   "id": "j-2",
+   "title": "Hidden role",
+   "isListed": false,
+   "jobUrl": "https://jobs.ashbyhq.com/acme/j-2"
+  },
+  {
+   "id": "j-3",
+   "title": "Designer",
+   "location": "Remote",
+   "isRemote": true,
+   "jobUrl": "https://jobs.ashbyhq.com/acme/j-3",
+   "address": {
+    "postalAddress": {
+     "addressCountry": "Germany"
+    }
+   }
+  }
+ ]
+}

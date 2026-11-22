@@ -1,0 +1,202 @@
+[
+ {
+  "location": "London, UK",
+  "regions": [
+   "UK"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "remote": false,
+  "expected": [
+   "open",
+   "UK or EU location: no visa needed for a UK/EU citizen"
+  ]
+ },
+ {
+  "location": "Paris, France",
+  "regions": [
+   "EU"
+  ],
+  "countries": [
+   "FR"
+  ],
+  "remote": false,
+  "expected": [
+   "open",
+   "UK or EU location: no visa needed for a UK/EU citizen"
+  ]
+ },
+ {
+  "location": "San Francisco, CA",
+  "regions": [
+   "US"
+  ],
+  "countries": [
+   "US"
+  ],
+  "remote": false,
+  "expected": [
+   "sponsorship",
+   "outside the UK and EU: expect to need visa sponsorship"
+  ]
+ },
+ {
+  "location": "Remote",
+  "regions": [],
+  "countries": [],
+  "remote": true,
+  "expected": [
+   "check",
+   "location unclear or remote: confirm where you may work from"
+  ]
+ },
+ {
+  "location": "Remote - US",
+  "regions": [
+   "US"
+  ],
+  "countries": [
+   "US"
+  ],
+  "remote": true,
+  "expected": [
+   "sponsorship",
+   "outside the UK and EU: expect to need visa sponsorship"
+  ]
+ },
+ {
+  "location": "Zurich, Switzerland",
+  "regions": [
+   "EUROPE_OTHER"
+  ],
+  "countries": [
+   "CH"
+  ],
+  "remote": false,
+  "expected": [
+   "check",
+   "Switzerland/EEA: free movement applies, but a permit or registration is still needed"
+  ]
+ },
+ {
+  "location": "Oslo, Norway",
+  "regions": [
+   "EUROPE_OTHER"
+  ],
+  "countries": [
+   "NO"
+  ],
+  "remote": false,
+  "expected": [
+   "check",
+   "Switzerland/EEA: free movement applies, but a permit or registration is still needed"
+  ]
+ },
+ {
+  "location": "London / New York",
+  "regions": [
+   "UK",
+   "US"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "remote": false,
+  "expected": [
+   "open",
+   "UK or EU location: no visa needed for a UK/EU citizen"
+  ]
+ },
+ {
+  "location": "Tokyo, Japan",
+  "regions": [
+   "OTHER"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "remote": false,
+  "expected": [
+   "sponsorship",
+   "outside the UK and EU: expect to need visa sponsorship"
+  ]
+ },
+ {
+  "location": "Bangalore, India",
+  "regions": [
+   "OTHER"
+  ],
+  "countries": [
+   "IN"
+  ],
+  "remote": false,
+  "expected": [
+   "sponsorship",
+   "outside the UK and EU: expect to need visa sponsorship"
+  ]
+ },
+ {
+  "location": "Berlin or Remote",
+  "regions": [
+   "EU"
+  ],
+  "countries": [
+   "DE"
+  ],
+  "remote": true,
+  "expected": [
+   "open",
+   "UK or EU location: no visa needed for a UK/EU citizen"
+  ]
+ },
+ {
+  "location": "Toronto, ON",
+  "regions": [
+   "OTHER"
+  ],
+  "countries": [
+   "CA"
+  ],
+  "remote": false,
+  "expected": [
+   "sponsorship",
+   "outside the UK and EU: expect to need visa sponsorship"
+  ]
+ },
+ {
+  "location": "Singapore",
+  "regions": [
+   "OTHER"
+  ],
+  "countries": [
+   "SG"
+  ],
+  "remote": false,
+  "expected": [
+   "sponsorship",
+   "outside the UK and EU: expect to need visa sponsorship"
+  ]
+ },
+ {
+  "location": "",
+  "regions": [],
+  "countries": [],
+  "remote": false,
+  "expected": [
+   "check",
+   "location unclear or remote: confirm where you may work from"
+  ]
+ },
+ {
+  "location": "Narnia",
+  "regions": [],
+  "countries": [],
+  "remote": false,
+  "expected": [
+   "check",
+   "location unclear or remote: confirm where you may work from"
+  ]
+ }
+]

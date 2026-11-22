@@ -1,0 +1,50 @@
+{
+ "jobs": [
+  {
+   "id": 4001,
+   "title": "Graduate Machine Learning Engineer",
+   "absolute_url": "https://job-boards.greenhouse.io/acme-labs/jobs/4001",
+   "location": {
+    "name": "London, UK"
+   },
+   "updated_at": "2026-11-01T10:00:00-05:00",
+   "first_published": "2026-10-20T09:00:00-04:00",
+   "departments": [
+    {
+     "name": "Research"
+    }
+   ],
+   "content": "&lt;p&gt;Join our &lt;b&gt;research&lt;/b&gt; team.&lt;/p&gt;"
+  },
+  {
+   "id": 4002,
+   "title": "Senior Backend Engineer",
+   "absolute_url": "https://job-boards.greenhouse.io/acme-labs/jobs/4002",
+   "location": {
+    "name": "Remote - US"
+   },
+   "updated_at": "2026-11-02T10:00:00-05:00",
+   "departments": []
+  },
+  {
+   "id": 4003,
+   "title": "Account Executive",
+   "absolute_url": "https://job-boards.greenhouse.io/acme-labs/jobs/4003",
+   "location": {
+    "name": "Berlin, Germany"
+   },
+   "updated_at": "2026-11-03T10:00:00-05:00",
+   "departments": [
+    {
+     "name": "Sales"
+    }
+   ]
+  },
+  {
+   "title": "Broken record with no id"
+  }
+ ],
+ "meta": {
+  "total": 4
+ }
+}

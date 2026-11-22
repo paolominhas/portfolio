@@ -1,0 +1,26 @@
+{
+ "offers": [
+  {
+   "id": 9001,
+   "title": "Founder's Associate",
+   "slug": "founders-associate",
+   "careers_url": "https://acme.recruitee.com/o/founders-associate",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "country_code": "NL",
+   "location": "Amsterdam, Netherlands",
+   "department": "Strategy",
+   "remote": false,
+   "status": "published",
+   "employment_type_code": "fulltime",
+   "published_at": "2026-11-03 10:00:00 UTC",
+   "description": "<p>Do things.</p>"
+  },
+  {
+   "id": 9002,
+   "title": "Draft role",
+   "careers_url": "https://acme.recruitee.com/o/draft",
+   "status": "draft"
+  }
+ ]
+}

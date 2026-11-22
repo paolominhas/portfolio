@@ -213,6 +213,20 @@ export const projects: Project[] = [
     draft: true, // TODO(paolo): remove once the page is written
   },
   {
+    id: 'vc-jobs',
+    category: 'web',
+    title: 'VC Jobs Scraper: Where Portfolio Companies Hire',
+    slug: 'vc-jobs',
+    description:
+      'A polite Python scraper that starts from venture-capital job boards, finds the hiring system each portfolio company really uses, and lists open roles in the UK, US and EU.',
+    techStack: ['Python', 'httpx', 'SQLite', 'TypeScript'],
+    image: '/images/root-project-thumbnail.jpg',
+    excerpt:
+      'Boards are an index, not a source: read the board for who is on it, then ask each company\'s own hiring system.',
+    content: '',
+    external: `${WEB}/vc-jobs`,
+  },
+  {
     id: 'option-pricing',
     category: 'quant',
     title: 'Option Pricing Lab: Black–Scholes, Monte Carlo and Greeks',
@@ -264,6 +278,19 @@ export const projects: Project[] = [
     content: '',
     external: WEB,
     hidden: true, // kept so /projects/web-development still redirects
+  },
+  {
+    id: 'euco-impact',
+    category: 'music',
+    title: 'EUCO Outreach Impact: The Italian Institute Partnership and a Season of Sales',
+    slug: 'euco-impact',
+    description:
+      "The joint concert with the Roma Tre Orchestra and the Italian Institute of Culture, a season of ticket sales followed down to what the orchestra kept, and a plain ledger of what is proven and what is not.",
+    techStack: ['Python', 'Stripe data', 'TypeScript', 'Contribution analysis'],
+    image: '/images/root-project-thumbnail.jpg',
+    excerpt:
+      'A partnership, a season of sales and an honest account of what the evidence can and cannot show.',
+    content: '', // rendered by the bespoke page at (portfolio)/projects/euco-impact
   },
   {
     id: 'concert-design',

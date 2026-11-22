@@ -1,0 +1,29 @@
+{
+ "data": [
+  {
+   "id": "77",
+   "title": "Placement Software Engineer",
+   "url": "https://acme.pinpointhq.com/en/postings/77",
+   "location": {
+    "name": "Bristol, UK",
+    "city": "Bristol",
+    "province": "England"
+   },
+   "workplace_type": "hybrid",
+   "employment_type_text": "Fixed term",
+   "department": {
+    "name": "Engineering"
+   }
+  },
+  {
+   "id": "78",
+   "title": "Remote Writer",
+   "url": "https://acme.pinpointhq.com/en/postings/78",
+   "location": {
+    "name": "Remote"
+   },
+   "workplace_type": "remote",
+   "department": null
+  }
+ ]
+}

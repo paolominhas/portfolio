@@ -1,0 +1,18 @@
+{
+ "offset": 2,
+ "limit": 2,
+ "totalFound": 3,
+ "content": [
+  {
+   "id": "743997",
+   "name": "Office Manager",
+   "company": {
+    "identifier": "AcmeCo"
+   },
+   "location": {
+    "city": "Lisbon",
+    "country": "pt"
+   }
+  }
+ ]
+}

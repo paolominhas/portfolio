@@ -1,0 +1,97 @@
+{
+ "jobs": [
+  {
+   "id": 9001,
+   "title": "Machine Learning Engineer, New Grad",
+   "absolute_url": "https://job-boards.greenhouse.io/testco/jobs/9001",
+   "location": {
+    "name": "London, UK"
+   },
+   "updated_at": "2026-11-01T10:00:00-05:00",
+   "departments": [
+    {
+     "name": "Research"
+    }
+   ],
+   "content": "&lt;p&gt;MSc or BSc in Physics, Mathematics or Computer Science. Python and PyTorch. 0-2 years of experience.&lt;/p&gt;"
+  },
+  {
+   "id": 9002,
+   "title": "Senior Research Scientist, Alignment",
+   "absolute_url": "https://job-boards.greenhouse.io/testco/jobs/9002",
+   "location": {
+    "name": "San Francisco, CA, USA"
+   },
+   "updated_at": "2026-11-01T10:00:00-05:00",
+   "departments": [
+    {
+     "name": "Research"
+    }
+   ],
+   "content": "&lt;p&gt;PhD required. 6+ years of experience in ML research.&lt;/p&gt;"
+  },
+  {
+   "id": 9003,
+   "title": "Technical Recruiter, Research",
+   "absolute_url": "https://job-boards.greenhouse.io/testco/jobs/9003",
+   "location": {
+    "name": "Berlin, Germany"
+   },
+   "updated_at": "2026-11-01T10:00:00-05:00",
+   "departments": [
+    {
+     "name": "People"
+    }
+   ],
+   "content": "&lt;p&gt;Source and hire.&lt;/p&gt;"
+  },
+  {
+   "id": 9004,
+   "title": "Research Engineer, Science",
+   "absolute_url": "https://job-boards.greenhouse.io/testco/jobs/9004",
+   "location": {
+    "name": "Zurich, Switzerland"
+   },
+   "updated_at": "2026-11-01T10:00:00-05:00",
+   "departments": [
+    {
+     "name": "Research"
+    }
+   ],
+   "content": "&lt;p&gt;Bachelor's or Master's degree in Physics or Applied Mathematics. Strong Python and C++ skills, numerical methods and optimisation. 3+ years of experience preferred.&lt;/p&gt;"
+  },
+  {
+   "id": 9005,
+   "title": "Software Engineer, Infrastructure",
+   "absolute_url": "https://job-boards.greenhouse.io/testco/jobs/9005",
+   "location": {
+    "name": "Remote"
+   },
+   "updated_at": "2026-11-01T10:00:00-05:00",
+   "departments": [
+    {
+     "name": "Engineering"
+    }
+   ],
+   "content": "&lt;p&gt;Build systems in Rust and Python.&lt;/p&gt;"
+  },
+  {
+   "id": 9006,
+   "title": "Research Engineer",
+   "absolute_url": "https://job-boards.greenhouse.io/testco/jobs/9006",
+   "location": {
+    "name": "New York, NY"
+   },
+   "updated_at": "2026-11-01T10:00:00-05:00",
+   "departments": [
+    {
+     "name": "Research"
+    }
+   ],
+   "content": "&lt;p&gt;Our team builds and trains large models and values clear writing and careful engineering. Our team builds and trains large models and values clear writing and careful engineering. Our team builds and trains large models and values clear writing and careful engineering. Our team builds and trains large models and values clear writing and careful engineering. Our team builds and trains large models and values clear writing and careful engineering. Our team builds and trains large models and values clear writing and careful engineering. Our team builds and trains large models and values clear writing and careful engineering. Our team builds and trains large models and values clear writing and careful engineering. Our team builds and trains large models and values clear writing and careful engineering. Our team builds and trains large models and values clear writing and careful engineering. Our team builds and trains large models and values clear writing and careful engineering. Our team builds and trains large models and values clear writing and careful engineering. Our team builds and trains large models and values clear writing and careful engineering. Our team builds and trains large models and values clear writing and careful engineering.&lt;/p&gt;&lt;p&gt;Requirements: Master's in Physics. Python.&lt;/p&gt;"
+  }
+ ],
+ "meta": {
+  "total": 6
+ }
+}

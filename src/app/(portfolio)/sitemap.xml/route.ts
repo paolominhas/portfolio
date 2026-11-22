@@ -1,10 +1,13 @@
 // app/sitemap.xml/route.ts
 import { visibleProjects } from '@/data/projects';
+import { sitemapEntries } from '@/lib/blog/posts';
 
-// THIS IS THE MAGIC LINE: 
-// It forces Next.js to render this file ONLY at build time, 
-// creating a static XML file just like a standard sitemap.
+// Rendered once at build and then refreshed hourly, so a blog post dated today
+// reaches the sitemap without a rebuild.
 export const dynamic = 'force-static';
+export const revalidate = 3600;
+
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 export async function GET() {
   const baseUrl = 'https://paolo.org.uk';
@@ -36,43 +39,39 @@ export async function GET() {
     // 4. Inject Image Tags (if the project has a cover image)
     if (project.image) {
       // Note: Google requires absolute URLs for images
-      const imageUrl = project.image.startsWith('http') 
-        ? project.image 
+      const imageUrl = project.image.startsWith('http')
+        ? project.image
         : `${baseUrl}${project.image}`;
 
       xml += `    <image:image>
       <image:loc>${imageUrl}</image:loc>
-      <image:title>${project.title}</image:title>
+      <image:title>${esc(project.title)}</image:title>
     </image:image>
 `;
     }
 
-    // 5. Inject Video Tags (if the project has a video)
-    // Google STRICTLY requires thumbnail, title, description, and content_loc for videos.
-    /*if (project.videoUrl) {
-      const videoUrl = project.videoUrl.startsWith('http') 
-        ? project.videoUrl 
-        : `${baseUrl}${project.videoUrl}`;
-        
-      const thumbUrl = project.coverImage 
-        ? `${baseUrl}${project.coverImage}` 
-        : `${baseUrl}/default-video-thumbnail.jpg`;
-
-      xml += `    <video:video>
-      <video:thumbnail_loc>${thumbUrl}</video:thumbnail_loc>
-      <video:title>${project.title} - Video Overview</video:title>
-      <video:description>${project.excerpt || project.title}</video:description>
-      <video:content_loc>${videoUrl}</video:content_loc>
-    </video:video>
-`;
-    }*/
-
     xml += `  </url>\n`;
   });
 
+  // 5. The blog: the index, every published post with the photos on it, and each topic page.
+  // Only <image:loc> is emitted here: Google dropped image:title and image:caption from the
+  // image sitemap format in 2022, so they would be ignored.
+  for (const e of sitemapEntries()) {
+    xml += `  <url>
+    <loc>${esc(e.loc)}</loc>
+    <lastmod>${e.lastmod}</lastmod>
+`;
+    for (const img of e.images) {
+      xml += `    <image:image>
+      <image:loc>${esc(img)}</image:loc>
+    </image:image>
+`;
+    }
+    xml += `  </url>\n`;
+  }
+
   xml += `</urlset>`;
 
-  // 6. Return the raw XML
   return new Response(xml, {
     headers: {
       'Content-Type': 'application/xml',

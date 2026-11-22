@@ -1,0 +1,1687 @@
+[
+ {
+  "input": "London, UK",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "London, England, United Kingdom",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "London",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": true,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "London, ON",
+  "expected": {
+   "countries": [
+    "CA"
+   ],
+   "regions": [
+    "OTHER"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "London, Ontario, Canada",
+  "expected": {
+   "countries": [
+    "CA"
+   ],
+   "regions": [
+    "OTHER"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Greater London Area",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Cambridge",
+  "expected": {
+   "countries": [],
+   "regions": [],
+   "remote": false,
+   "broad": false,
+   "ambiguous": true,
+   "confidence": "low",
+   "unresolved": [
+    "cambridge"
+   ]
+  }
+ },
+ {
+  "input": "Cambridge, MA",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Cambridge, UK",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Cambridge, Massachusetts, USA",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Oxford, UK",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Edinburgh, Scotland",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Manchester",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": true,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Manchester, NH",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Birmingham, AL",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Birmingham, UK",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Belfast, Northern Ireland",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Cardiff, Wales",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Paris",
+  "expected": {
+   "countries": [
+    "FR"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": true,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Paris, France",
+  "expected": {
+   "countries": [
+    "FR"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Paris, TX",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Berlin, DE",
+  "expected": {
+   "countries": [
+    "DE"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Berlin, Germany",
+  "expected": {
+   "countries": [
+    "DE"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Munich or Berlin",
+  "expected": {
+   "countries": [
+    "DE"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "München, Deutschland",
+  "expected": {
+   "countries": [
+    "DE"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Dublin",
+  "expected": {
+   "countries": [
+    "IE"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": true,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Dublin, Ireland",
+  "expected": {
+   "countries": [
+    "IE"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Amsterdam, NL",
+  "expected": {
+   "countries": [
+    "NL"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Amsterdam, the Netherlands",
+  "expected": {
+   "countries": [
+    "NL"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Stockholm, Sweden",
+  "expected": {
+   "countries": [
+    "SE"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Copenhagen, Denmark",
+  "expected": {
+   "countries": [
+    "DK"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Madrid, Spain",
+  "expected": {
+   "countries": [
+    "ES"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Barcelona",
+  "expected": {
+   "countries": [
+    "ES"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Lisbon, Portugal",
+  "expected": {
+   "countries": [
+    "PT"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Milan, Italy",
+  "expected": {
+   "countries": [
+    "IT"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Warsaw, Poland",
+  "expected": {
+   "countries": [
+    "PL"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Kraków, Polska",
+  "expected": {
+   "countries": [
+    "PL"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Vienna, Austria",
+  "expected": {
+   "countries": [
+    "AT"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Zürich, Switzerland",
+  "expected": {
+   "countries": [
+    "CH"
+   ],
+   "regions": [
+    "EUROPE_OTHER"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Oslo, Norway",
+  "expected": {
+   "countries": [
+    "NO"
+   ],
+   "regions": [
+    "EUROPE_OTHER"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Tel Aviv, Israel",
+  "expected": {
+   "countries": [
+    "IL"
+   ],
+   "regions": [
+    "OTHER"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Remote",
+  "expected": {
+   "countries": [],
+   "regions": [],
+   "remote": true,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Remote - US",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": true,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Remote (UK)",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": true,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Remote - Europe",
+  "expected": {
+   "countries": [],
+   "regions": [
+    "UK",
+    "EU"
+   ],
+   "remote": true,
+   "broad": true,
+   "ambiguous": false,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Remote (Europe)",
+  "expected": {
+   "countries": [],
+   "regions": [
+    "UK",
+    "EU"
+   ],
+   "remote": true,
+   "broad": true,
+   "ambiguous": false,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "EMEA",
+  "expected": {
+   "countries": [],
+   "regions": [
+    "UK",
+    "EU"
+   ],
+   "remote": false,
+   "broad": true,
+   "ambiguous": false,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "EU",
+  "expected": {
+   "countries": [],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": true,
+   "ambiguous": false,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Worldwide",
+  "expected": {
+   "countries": [],
+   "regions": [],
+   "remote": false,
+   "broad": true,
+   "ambiguous": false,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Anywhere",
+  "expected": {
+   "countries": [],
+   "regions": [],
+   "remote": false,
+   "broad": true,
+   "ambiguous": false,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Hybrid - London",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": true,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "London (Hybrid)",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": true,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "London / Remote",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": true,
+   "broad": false,
+   "ambiguous": true,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "San Francisco, CA",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "San Francisco, CA / New York, NY / Remote",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": true,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "San Francisco Bay Area",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "New York, NY",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "New York City",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Austin TX",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Austin, Texas",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Seattle, WA, USA",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Boston, MA",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Washington, DC",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Washington",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": true,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Wilmington, DE",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": true,
+   "confidence": "medium",
+   "unresolved": [
+    "wilmington"
+   ]
+  }
+ },
+ {
+  "input": "Portland",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": true,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Springfield",
+  "expected": {
+   "countries": [],
+   "regions": [],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "low",
+   "unresolved": [
+    "springfield"
+   ]
+  }
+ },
+ {
+  "input": "Toronto, ON",
+  "expected": {
+   "countries": [
+    "CA"
+   ],
+   "regions": [
+    "OTHER"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Vancouver",
+  "expected": {
+   "countries": [
+    "CA"
+   ],
+   "regions": [
+    "OTHER"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": true,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Vancouver, BC",
+  "expected": {
+   "countries": [
+    "CA"
+   ],
+   "regions": [
+    "OTHER"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Sydney, Australia",
+  "expected": {
+   "countries": [
+    "AU"
+   ],
+   "regions": [
+    "OTHER"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Singapore",
+  "expected": {
+   "countries": [
+    "SG"
+   ],
+   "regions": [
+    "OTHER"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Bangalore, India",
+  "expected": {
+   "countries": [
+    "IN"
+   ],
+   "regions": [
+    "OTHER"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Tbilisi, Georgia",
+  "expected": {
+   "countries": [
+    "GE"
+   ],
+   "regions": [
+    "OTHER"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Atlanta, Georgia",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Georgia",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": true,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Tbilisi",
+  "expected": {
+   "countries": [
+    "GE"
+   ],
+   "regions": [
+    "OTHER"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "DE",
+  "expected": {
+   "countries": [
+    "DE"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": true,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "CA",
+  "expected": {
+   "countries": [
+    "CA"
+   ],
+   "regions": [
+    "OTHER"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": true,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "US",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "UK",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "GB",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "United States",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "USA",
+  "expected": {
+   "countries": [
+    "US"
+   ],
+   "regions": [
+    "US"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "United Kingdom",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "England",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Scotland",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "London UK",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Berlin Germany",
+  "expected": {
+   "countries": [
+    "DE"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Remote, Germany",
+  "expected": {
+   "countries": [
+    "DE"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": true,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Berlin & London",
+  "expected": {
+   "countries": [
+    "DE",
+    "GB"
+   ],
+   "regions": [
+    "UK",
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": true,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Paris + Remote",
+  "expected": {
+   "countries": [
+    "FR"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": true,
+   "broad": false,
+   "ambiguous": true,
+   "confidence": "medium",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Narnia",
+  "expected": {
+   "countries": [],
+   "regions": [],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "low",
+   "unresolved": [
+    "narnia"
+   ]
+  }
+ },
+ {
+  "input": "",
+  "expected": {
+   "countries": [],
+   "regions": [],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "low",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "   ",
+  "expected": {
+   "countries": [],
+   "regions": [],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "low",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Newcastle upon Tyne, UK",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Reading, UK",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Bath, England",
+  "expected": {
+   "countries": [
+    "GB"
+   ],
+   "regions": [
+    "UK"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Valencia, Spain",
+  "expected": {
+   "countries": [
+    "ES"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Athens, Greece",
+  "expected": {
+   "countries": [
+    "GR"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Rome, Italy",
+  "expected": {
+   "countries": [
+    "IT"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Kyiv, Ukraine",
+  "expected": {
+   "countries": [
+    "UA"
+   ],
+   "regions": [
+    "EUROPE_OTHER"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Istanbul, Turkey",
+  "expected": {
+   "countries": [
+    "TR"
+   ],
+   "regions": [
+    "EUROPE_OTHER"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Dubai, UAE",
+  "expected": {
+   "countries": [
+    "AE"
+   ],
+   "regions": [
+    "OTHER"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Mexico City, Mexico",
+  "expected": {
+   "countries": [
+    "MX"
+   ],
+   "regions": [
+    "OTHER"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "Sao Paulo, Brazil",
+  "expected": {
+   "countries": [
+    "BR"
+   ],
+   "regions": [
+    "OTHER"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ },
+ {
+  "input": "São Paulo",
+  "expected": {
+   "countries": [
+    "BR"
+   ],
+   "regions": [
+    "OTHER"
+   ],
+   "remote": false,
+   "broad": false,
+   "ambiguous": false,
+   "confidence": "high",
+   "unresolved": []
+  }
+ }
+]

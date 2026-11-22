@@ -1,0 +1,70 @@
+{
+ "version": 1,
+ "about": "Points table for the AI-jobs fit score. Shared by the Python scorer (vcjobs/aijobs/fit.py) and its TypeScript twin (src/lib/vc-jobs/fit.ts). Every pattern is matched case-insensitively. Edit here, then run scripts/make_fixtures.py and scripts/sync_site_data.py.",
+ "bands": {"strong": 65, "good": 45, "stretch": 25},
+ "non_technical": {
+  "cap": 10,
+  "pattern": "\\b(recruiter|recruiting|recruitment|talent|sourcer|sales|account executive|account manager|marketing|legal|counsel|paralegal|accountant|accounting|payroll|financial (?:analyst|controller|planning)|finance (?:manager|partner|analyst|lead|director|business)|people (?:partner|operations|ops)|human resources|hr|communications|brand|designer|ux|product manager|program manager|project manager|customer success|support|operations (?:manager|lead)|policy|government affairs|public affairs|events|office manager|executive assistant|chief of staff|business development|partnerships|trust and safety|content)\\b"
+ },
+ "no_family_cap": 24,
+ "families": [
+  {"name": "research", "base": 26, "pattern": "\\b(research (?:scientist|engineer|resident|fellow|associate)|applied scientist|member of technical staff|mts|ai researcher|research software engineer)\\b|(?<!data )\\bscientist\\b"},
+  {"name": "ml-ai", "base": 22, "pattern": "\\b(machine learning|ml|deep learning|ai|artificial intelligence|llm|llms|language model|nlp|computer vision|reinforcement learning|generative|foundation model|diffusion|neural|multimodal|speech|rl)\\b"},
+  {"name": "science-compute", "base": 22, "pattern": "\\b(physics|physicist|simulation|scientific computing|computational (?:physics|science|chemistry|biology|materials|drug)|numerical|quantum|photonic|photonics|materials|climate|weather|fluid|pde|surrogate|modelling|modeling|applied (?:mathematics|maths)|mathematician|statistician|quantitative researcher|quant researcher)\\b"},
+  {"name": "safety", "base": 20, "pattern": "\\b(alignment|interpretability|evals|evaluations|evaluation|red[- ]team|ai safety|safety research|scalable oversight)\\b"},
+  {"name": "quant", "base": 20, "pattern": "\\b(quantitative (?:researcher|developer|trader|analyst)|quant (?:researcher|developer|trader|analyst)|algo(?:rithmic)? (?:developer|researcher|trader))\\b"},
+  {"name": "systems", "base": 18, "pattern": "\\b(cuda|gpu|kernel|kernels|hpc|compiler|inference|performance engineer|distributed|ml systems|ml infrastructure|training infrastructure|high[- ]performance)\\b"},
+  {"name": "data", "base": 14, "pattern": "\\b(data scientist|data science|analytics engineer|data engineer)\\b"},
+  {"name": "software", "base": 10, "pattern": "\\b(software engineer|software developer|swe|backend|back end|full[- ]?stack|platform engineer|infrastructure engineer|engineer|developer)\\b"},
+  {"name": "customer-eng", "base": 10, "pattern": "\\b(forward deployed|solutions engineer|solution architect|field engineer|deployment strategist|customer engineer)\\b"}
+ ],
+ "early": {
+  "title_pattern": "\\b(graduate|grad scheme|new grad|new graduate|entry[- ]level|junior|apprentice|apprenticeship|trainee|early[- ]career|campus)\\b",
+  "title_points": 25,
+  "intern_pattern": "\\b(intern|interns|internship|placement|working student|werkstudent|stagiaire|praktikum)\\b",
+  "intern_points": 8,
+  "programme_pattern": "\\b(resident|residency|fellow|fellowship|scholar|scholars)\\b",
+  "programme_points": 20,
+  "desc_pattern": "\\b(new grads?|recent graduates?|early[- ]career|entry[- ]level|0[- ]?(?:to|-)[- ]?2 years|1[- ]?(?:to|-)[- ]?2 years|no prior experience|recent (?:masters?|msc|bachelor'?s) graduates?|graduate programme|graduate program)\\b",
+  "desc_points": 10
+ },
+ "seniority": [
+  {"name": "exec", "points": -60, "pattern": "\\b(chief|cto|ceo|vp|vice president|svp|head of|general manager|managing director)\\b"},
+  {"name": "director", "points": -50, "pattern": "\\b(director|principal|distinguished|fellow engineer)\\b"},
+  {"name": "lead", "points": -35, "pattern": "\\b(lead|staff|manager|team lead|tech lead)\\b"},
+  {"name": "senior", "points": -30, "pattern": "\\b(senior|sr|snr)\\b"}
+ ],
+ "years": {
+  "pattern": "(\\d{1,2})\\s*\\+?\\s*(?:(?:-|to)\\s*\\d{1,2}\\s*)?years?",
+  "context": "experience",
+  "window": 60,
+  "tiers": [{"min": 8, "points": -35}, {"min": 5, "points": -25}, {"min": 3, "points": -12}],
+  "low_points": 4
+ },
+ "phd": {
+  "title_pattern": "\\b(phd|ph\\.d|doctorate)\\b",
+  "title_points": -25,
+  "required_pattern": "\\b(?:phd|ph\\.d|doctorate)\\b[^.]{0,40}\\b(?:required|essential|is a must|must)\\b|\\bmust (?:have|hold) a (?:phd|ph\\.d|doctorate)\\b|\\brequires? a (?:phd|ph\\.d|doctorate)\\b",
+  "required_points": -25,
+  "mention_pattern": "\\b(phd|ph\\.d|doctorate)\\b",
+  "mention_points": -3
+ },
+ "degree": {
+  "masters_pattern": "\\b(master'?s|masters|msc|m\\.sc|graduate degree)\\b",
+  "masters_points": 8,
+  "bachelors_pattern": "\\b(bachelor'?s|bachelors|bsc|b\\.sc|undergraduate degree)\\b",
+  "bachelors_points": 3
+ },
+ "maths_physics": {
+  "terms": ["physics", "physicist", "mathematics", "mathematical", "maths", "applied math", "statistics", "statistical", "probability", "linear algebra", "calculus", "numerical", "differential equations", "stochastic", "optimisation", "optimization", "quantitative"],
+  "first_points": 6, "next_points": 3, "cap": 12
+ },
+ "code": {
+  "terms": ["python", "c++", "pytorch", "jax", "tensorflow", "cuda", "rust", "numpy", "software engineering", "programming"],
+  "first_points": 4, "next_points": 2, "cap": 8
+ },
+ "access": {
+  "open_regions": ["UK", "EU"],
+  "check_countries": ["CH", "NO", "IS", "LI"]
+ }
+}

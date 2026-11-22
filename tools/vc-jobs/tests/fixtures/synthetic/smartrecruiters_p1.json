@@ -1,0 +1,46 @@
+{
+ "offset": 0,
+ "limit": 2,
+ "totalFound": 3,
+ "content": [
+  {
+   "id": "743999",
+   "name": "Junior Product Designer",
+   "refNumber": "REF1",
+   "releasedDate": "2026-11-01T09:00:00.000Z",
+   "company": {
+    "identifier": "AcmeCo",
+    "name": "Acme Co"
+   },
+   "location": {
+    "city": "Madrid",
+    "region": "Madrid",
+    "country": "es",
+    "remote": false,
+    "fullLocation": "Madrid, Spain"
+   },
+   "department": {
+    "label": "Design"
+   },
+   "typeOfEmployment": {
+    "label": "Full-time"
+   }
+  },
+  {
+   "id": "743998",
+   "name": "Data Engineer",
+   "releasedDate": "2026-11-02T09:00:00.000Z",
+   "company": {
+    "identifier": "AcmeCo"
+   },
+   "location": {
+    "city": "Warsaw",
+    "country": "pl",
+    "remote": true
+   },
+   "department": {
+    "label": "Data"
+   }
+  }
+ ]
+}

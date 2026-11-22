@@ -20,6 +20,7 @@ import { fontVars } from "@/fonts";
 const items = [
   { name: "About", path: "/about" },
   { name: "Projects", path: "/projects" },
+  { name: "Blog", path: "/blog" },
 ];
 
 export default function PortfolioLayout({ children }: { children: React.ReactNode }) {

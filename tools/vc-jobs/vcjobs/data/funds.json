@@ -1,0 +1,792 @@
+{
+ "version": 1,
+ "verified_on": "2026-11-20",
+ "evidence_levels": {
+  "seen": "A board address for this fund came back from a web search or fetch on 2026-11-20. That shows the page exists; it says nothing about robots.txt, terms of use or API access.",
+  "named": "A third-party list names this fund as having a job board, but the address was not captured. “vcjobs probe” tries conventional hostnames.",
+  "candidate": "Added from general knowledge (or only the fund's own careers page was seen). No portfolio board has been checked."
+ },
+ "funds": [
+  {
+   "id": "a16z",
+   "name": "Andreessen Horowitz",
+   "domain": "a16z.com",
+   "base": [
+    "US"
+   ],
+   "board_url": "https://jobs.a16z.com/jobs",
+   "board_platform": "consider",
+   "platform_basis": "shape",
+   "evidence": "seen",
+   "evidence_note": "Board front page and a company page returned by search (jobs.a16z.com/jobs, /jobs/a16z). Path shape /jobs/<company> fits Consider; no vendor marker checked. Counts seen on 2026-11-20: 708 companies, 18,363 jobs. Its own roles are on Greenhouse (embed URL returned by search).",
+   "own_ats": [
+    "https://boards.greenhouse.io/embed/job_board?for=a16z"
+   ]
+  },
+  {
+   "id": "index",
+   "name": "Index Ventures",
+   "domain": "indexventures.com",
+   "base": [
+    "UK",
+    "EU"
+   ],
+   "board_url": "https://www.indexventures.com/startup-jobs/",
+   "board_platform": "custom",
+   "platform_basis": "none",
+   "evidence": "seen",
+   "evidence_note": "Jobs pages live on the fund's own site (/startup-jobs/<company>) and are filled by a client-side search widget, so there is no sitemap of companies to walk; treat as a custom board. 15,428 jobs seen on 2026-11-20.",
+   "own_ats": []
+  },
+  {
+   "id": "lightspeed",
+   "name": "Lightspeed Venture Partners",
+   "domain": "lsvp.com",
+   "base": [
+    "US"
+   ],
+   "board_url": "https://jobs.lsvp.com/jobs",
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "seen",
+   "evidence_note": "Address from Duke Career Hub's list (jobs.lsvp.com/jobs). Platform not checked: /jobs fits both Getro and Consider; run “vcjobs probe lightspeed”.",
+   "own_ats": []
+  },
+  {
+   "id": "bessemer",
+   "name": "Bessemer Venture Partners",
+   "domain": "bvp.com",
+   "base": [
+    "US"
+   ],
+   "board_url": "https://jobs.bvp.com/jobs",
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "seen",
+   "evidence_note": "Address from Duke Career Hub's list (jobs.bvp.com/jobs). Platform not checked; run “vcjobs probe bessemer”.",
+   "own_ats": []
+  },
+  {
+   "id": "northzone",
+   "name": "Northzone",
+   "domain": "northzone.com",
+   "base": [
+    "EU",
+    "UK"
+   ],
+   "board_url": "https://opportunities.northzone.com/jobs",
+   "board_platform": "getro",
+   "platform_basis": "shape",
+   "evidence": "seen",
+   "evidence_note": "Search returned /jobs?q= and /companies pages; the front page says it shows 90 companies. Paths match Getro's shape.",
+   "own_ats": []
+  },
+  {
+   "id": "speedinvest",
+   "name": "Speedinvest",
+   "domain": "speedinvest.com",
+   "base": [
+    "EU"
+   ],
+   "board_url": "https://careers.speedinvest.com/jobs",
+   "board_platform": "getro",
+   "platform_basis": "shape",
+   "evidence": "seen",
+   "evidence_note": "Search returned /jobs?q= and /companies/<slug>/jobs/<id>-<slug> pages: Getro's shape.",
+   "own_ats": []
+  },
+  {
+   "id": "seedcamp",
+   "name": "Seedcamp",
+   "domain": "seedcamp.com",
+   "base": [
+    "UK"
+   ],
+   "board_url": "https://talent.seedcamp.com/jobs",
+   "board_platform": "getro",
+   "platform_basis": "shape",
+   "evidence": "seen",
+   "evidence_note": "Search returned talent.seedcamp.com/jobs and /companies/<slug>/jobs/<id>-<slug>: Getro's shape. seedcamp.com/jobs/ links to it.",
+   "own_ats": []
+  },
+  {
+   "id": "octopus",
+   "name": "Octopus Ventures",
+   "domain": "octopusventures.com",
+   "base": [
+    "UK"
+   ],
+   "board_url": "https://talent.octopusventures.com/jobs",
+   "board_platform": "getro",
+   "platform_basis": "shape",
+   "evidence": "seen",
+   "evidence_note": "Search returned talent.octopusventures.com/jobs?q= and /talent-network: Getro's shape.",
+   "own_ats": []
+  },
+  {
+   "id": "notion",
+   "name": "Notion Capital",
+   "domain": "notion.vc",
+   "base": [
+    "UK"
+   ],
+   "board_url": "https://jobs.notion.vc/companies",
+   "board_platform": "getro",
+   "platform_basis": "shape",
+   "evidence": "seen",
+   "evidence_note": "Search returned jobs.notion.vc/companies and /talent-network: Getro's shape.",
+   "own_ats": []
+  },
+  {
+   "id": "earlybird",
+   "name": "Earlybird",
+   "domain": "earlybird.com",
+   "base": [
+    "EU"
+   ],
+   "board_url": "https://jobs.earlybird.com/jobs",
+   "board_platform": "getro",
+   "platform_basis": "shape",
+   "evidence": "seen",
+   "evidence_note": "Search returned jobs.earlybird.com/jobs?q=: Getro's shape.",
+   "own_ats": []
+  },
+  {
+   "id": "creandum",
+   "name": "Creandum",
+   "domain": "creandum.com",
+   "base": [
+    "EU"
+   ],
+   "board_url": "https://careers.creandum.com/companies",
+   "board_platform": "getro",
+   "platform_basis": "shape",
+   "evidence": "seen",
+   "evidence_note": "Search returned careers.creandum.com/companies: Getro's shape. Its own roles are on Recruitee (creandum.recruitee.com).",
+   "own_ats": [
+    "https://creandum.recruitee.com"
+   ]
+  },
+  {
+   "id": "sequoia",
+   "name": "Sequoia Capital",
+   "domain": "sequoiacap.com",
+   "base": [
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "named",
+   "evidence_note": "Named on Duke Career Hub's VC job-board list (address not captured), 2026-11-20",
+   "own_ats": []
+  },
+  {
+   "id": "general-catalyst",
+   "name": "General Catalyst",
+   "domain": "generalcatalyst.com",
+   "base": [
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "named",
+   "evidence_note": "Named on Duke Career Hub's VC job-board list (address not captured), 2026-11-20",
+   "own_ats": []
+  },
+  {
+   "id": "khosla",
+   "name": "Khosla Ventures",
+   "domain": "khoslaventures.com",
+   "base": [
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "named",
+   "evidence_note": "Named on Duke Career Hub's VC job-board list (address not captured), 2026-11-20",
+   "own_ats": []
+  },
+  {
+   "id": "greylock",
+   "name": "Greylock",
+   "domain": "greylock.com",
+   "base": [
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "named",
+   "evidence_note": "Named on Duke Career Hub's VC job-board list (address not captured), 2026-11-20",
+   "own_ats": []
+  },
+  {
+   "id": "kleiner-perkins",
+   "name": "Kleiner Perkins",
+   "domain": "kleinerperkins.com",
+   "base": [
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "named",
+   "evidence_note": "Named on Duke Career Hub's VC job-board list (address not captured), 2026-11-20",
+   "own_ats": []
+  },
+  {
+   "id": "bitkraft",
+   "name": "BITKRAFT Ventures",
+   "domain": "bitkraft.vc",
+   "base": [
+    "US",
+    "EU"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "named",
+   "evidence_note": "Named on Duke Career Hub's VC job-board list (address not captured), 2026-11-20",
+   "own_ats": []
+  },
+  {
+   "id": "accel",
+   "name": "Accel",
+   "domain": "accel.com",
+   "base": [
+    "US",
+    "UK"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "named",
+   "evidence_note": "Named on Duke Career Hub's VC job-board list (address not captured), 2026-11-20",
+   "own_ats": []
+  },
+  {
+   "id": "y-combinator",
+   "name": "Y Combinator",
+   "domain": "ycombinator.com",
+   "base": [
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "named",
+   "evidence_note": "Named on Duke Career Hub's VC job-board list (address not captured), 2026-11-20",
+   "own_ats": []
+  },
+  {
+   "id": "contrary",
+   "name": "Contrary",
+   "domain": "contrary.com",
+   "base": [
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "named",
+   "evidence_note": "Named on Duke Career Hub's VC job-board list (address not captured), 2026-11-20",
+   "own_ats": []
+  },
+  {
+   "id": "pear",
+   "name": "Pear VC",
+   "domain": "pear.vc",
+   "base": [
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "named",
+   "evidence_note": "Named on Duke Career Hub's VC job-board list (address not captured), 2026-11-20",
+   "own_ats": []
+  },
+  {
+   "id": "battery",
+   "name": "Battery Ventures",
+   "domain": "battery.com",
+   "base": [
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "named",
+   "evidence_note": "Named on Duke Career Hub's VC job-board list (address not captured), 2026-11-20",
+   "own_ats": []
+  },
+  {
+   "id": "nea",
+   "name": "New Enterprise Associates",
+   "domain": "nea.com",
+   "base": [
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "named",
+   "evidence_note": "Named on Duke Career Hub's VC job-board list (address not captured), 2026-11-20",
+   "own_ats": []
+  },
+  {
+   "id": "antler",
+   "name": "Antler",
+   "domain": "antler.co",
+   "base": [
+    "UK",
+    "EU",
+    "OTHER"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "named",
+   "evidence_note": "Named on Duke Career Hub's VC job-board list (address not captured), 2026-11-20",
+   "own_ats": []
+  },
+  {
+   "id": "insight",
+   "name": "Insight Partners",
+   "domain": "insightpartners.com",
+   "base": [
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "consider",
+   "platform_basis": "vendor",
+   "evidence": "named",
+   "evidence_note": "Consider's own blog announces an Insight Partners job board and talent network (blog.consider.com), 2026-11-20; address not captured.",
+   "own_ats": []
+  },
+  {
+   "id": "atomico",
+   "name": "Atomico",
+   "domain": "atomico.com",
+   "base": [
+    "UK"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Own roles on Greenhouse (job-boards.greenhouse.io/atomico returned by search). Portfolio job board not found.",
+   "own_ats": [
+    "https://job-boards.greenhouse.io/atomico"
+   ]
+  },
+  {
+   "id": "eqt-ventures",
+   "name": "EQT Ventures",
+   "domain": "eqtventures.com",
+   "base": [
+    "EU"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Own roles on EQT Group's Greenhouse EU board (job-boards.eu.greenhouse.io/eqtpartners returned by search). Portfolio job board not found.",
+   "own_ats": [
+    "https://job-boards.eu.greenhouse.io/eqtpartners"
+   ]
+  },
+  {
+   "id": "project-a",
+   "name": "Project A",
+   "domain": "project-a.com",
+   "base": [
+    "EU"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Own roles on Greenhouse under two board names (returned by search). Portfolio job board not found.",
+   "own_ats": [
+    "https://job-boards.greenhouse.io/project_a_ventures_management_gmbh",
+    "https://job-boards.greenhouse.io/projectaservicesgmbhcokg"
+   ]
+  },
+  {
+   "id": "balderton",
+   "name": "Balderton Capital",
+   "domain": "balderton.com",
+   "base": [
+    "UK"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Own roles on Workable (apply.workable.com/baldertoncapital returned by search). Portfolio job board not found.",
+   "own_ats": [
+    "https://apply.workable.com/baldertoncapital"
+   ]
+  },
+  {
+   "id": "hv-capital",
+   "name": "HV Capital",
+   "domain": "hvcapital.com",
+   "base": [
+    "EU"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Own roles on Recruitee (hvcapital.recruitee.com returned by search). Portfolio job board not found.",
+   "own_ats": [
+    "https://hvcapital.recruitee.com"
+   ]
+  },
+  {
+   "id": "founders-fund",
+   "name": "Founders Fund",
+   "domain": "foundersfund.com",
+   "base": [
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "lux",
+   "name": "Lux Capital",
+   "domain": "luxcapital.com",
+   "base": [
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "redpoint",
+   "name": "Redpoint Ventures",
+   "domain": "redpoint.com",
+   "base": [
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "first-round",
+   "name": "First Round Capital",
+   "domain": "firstround.com",
+   "base": [
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "usv",
+   "name": "Union Square Ventures",
+   "domain": "usv.com",
+   "base": [
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "thrive",
+   "name": "Thrive Capital",
+   "domain": "thrivecapital.com",
+   "base": [
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "coatue",
+   "name": "Coatue",
+   "domain": "coatue.com",
+   "base": [
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "iconiq",
+   "name": "ICONIQ",
+   "domain": "iconiq.com",
+   "base": [
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "spark",
+   "name": "Spark Capital",
+   "domain": "sparkcapital.com",
+   "base": [
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "gv",
+   "name": "GV",
+   "domain": "gv.com",
+   "base": [
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "localglobe",
+   "name": "LocalGlobe",
+   "domain": "localglobe.com",
+   "base": [
+    "UK"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "molten",
+   "name": "Molten Ventures",
+   "domain": "moltenventures.com",
+   "base": [
+    "UK",
+    "EU"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "hoxton",
+   "name": "Hoxton Ventures",
+   "domain": "hoxtonventures.com",
+   "base": [
+    "UK"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "firstminute",
+   "name": "firstminute capital",
+   "domain": "firstminute.capital",
+   "base": [
+    "UK"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "mmc",
+   "name": "MMC Ventures",
+   "domain": "mmc.vc",
+   "base": [
+    "UK"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "mercia",
+   "name": "Mercia",
+   "domain": "mercia.co.uk",
+   "base": [
+    "UK"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "amadeus",
+   "name": "Amadeus Capital Partners",
+   "domain": "amadeuscapital.com",
+   "base": [
+    "UK"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "episode1",
+   "name": "Episode 1",
+   "domain": "episode1.com",
+   "base": [
+    "UK"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "ose",
+   "name": "Oxford Science Enterprises",
+   "domain": "oxfordscienceenterprises.com",
+   "base": [
+    "UK"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "plural",
+   "name": "Plural",
+   "domain": "plural.com",
+   "base": [
+    "UK",
+    "EU"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "20vc",
+   "name": "20VC",
+   "domain": "20vc.com",
+   "base": [
+    "UK",
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "point-nine",
+   "name": "Point Nine",
+   "domain": "pointnine.com",
+   "base": [
+    "EU"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "cherry",
+   "name": "Cherry Ventures",
+   "domain": "cherry.vc",
+   "base": [
+    "EU"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  },
+  {
+   "id": "partech",
+   "name": "Partech",
+   "domain": "partechpartners.com",
+   "base": [
+    "EU",
+    "US"
+   ],
+   "board_url": null,
+   "board_platform": "unknown",
+   "platform_basis": "none",
+   "evidence": "candidate",
+   "evidence_note": "Well-known fund added from general knowledge; no board address checked. “vcjobs probe” tries conventional hostnames.",
+   "own_ats": []
+  }
+ ]
+}

@@ -23,6 +23,7 @@ export const MAIN_PAGES = [
   { name: "Home", href: "https://paolo.org.uk" },
   { name: "About", href: "https://paolo.org.uk/about" },
   { name: "Projects", href: "https://paolo.org.uk/projects" },
+  { name: "Blog", href: "https://paolo.org.uk/blog" },
   { name: "Contact", href: "https://paolo.org.uk/contact" },
 ];
 

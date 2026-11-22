@@ -1,0 +1,715 @@
+[
+ {
+  "title": "Machine Learning Engineer, New Grad",
+  "department": "Research",
+  "description": "MSc in Physics, Mathematics or related. Python, PyTorch.",
+  "ai_weight": 10,
+  "expected": {
+   "score": 80,
+   "band": "strong",
+   "family": "ml-ai",
+   "signals": [
+    "+22 role family: ml-ai",
+    "+25 early-career title",
+    "+8 mentions a master's",
+    "+9 maths/physics words (physics, mathematics)",
+    "+6 code words (python, pytorch)",
+    "+10 AI-focused employer"
+   ],
+   "flags": []
+  }
+ },
+ {
+  "title": "Senior Research Scientist",
+  "department": "",
+  "description": "PhD required. 6+ years of experience.",
+  "ai_weight": 10,
+  "expected": {
+   "score": 0,
+   "band": "skip",
+   "family": "research",
+   "signals": [
+    "+26 role family: research",
+    "-25 asks for 6+ years of experience",
+    "-25 PhD stated as required",
+    "-30 senior title",
+    "+10 AI-focused employer"
+   ],
+   "flags": [
+    "asks for 6+ years of experience",
+    "PhD stated as required",
+    "senior-level title"
+   ]
+  }
+ },
+ {
+  "title": "Technical Recruiter, Research",
+  "department": "People",
+  "description": "Source candidates.",
+  "ai_weight": 10,
+  "expected": {
+   "score": 10,
+   "band": "skip",
+   "family": "non-technical",
+   "signals": [
+    "+10 AI-focused employer"
+   ],
+   "flags": [
+    "non-technical role"
+   ]
+  }
+ },
+ {
+  "title": "Research Engineer, Residency",
+  "department": "",
+  "description": "Strong Python and maths. MSc or equivalent.",
+  "ai_weight": 10,
+  "expected": {
+   "score": 74,
+   "band": "strong",
+   "family": "research",
+   "signals": [
+    "+26 role family: research",
+    "+20 residency/fellowship title",
+    "+8 mentions a master's",
+    "+6 maths/physics words (maths)",
+    "+4 code words (python)",
+    "+10 AI-focused employer"
+   ],
+   "flags": []
+  }
+ },
+ {
+  "title": "Machine Learning Intern",
+  "department": "",
+  "description": "",
+  "ai_weight": 0,
+  "expected": {
+   "score": 30,
+   "band": "stretch",
+   "family": "ml-ai",
+   "signals": [
+    "+22 role family: ml-ai",
+    "+8 internship title"
+   ],
+   "flags": [
+    "internship: usually needs current enrolment"
+   ]
+  }
+ },
+ {
+  "title": "Research Engineer",
+  "department": "",
+  "description": "3-5 years of experience required.",
+  "ai_weight": 0,
+  "expected": {
+   "score": 14,
+   "band": "skip",
+   "family": "research",
+   "signals": [
+    "+26 role family: research",
+    "-12 asks for 3+ years of experience"
+   ],
+   "flags": [
+    "asks for 3+ years of experience"
+   ]
+  }
+ },
+ {
+  "title": "Research Engineer",
+  "department": "",
+  "description": "We were founded 7 years ago.",
+  "ai_weight": 0,
+  "expected": {
+   "score": 26,
+   "band": "stretch",
+   "family": "research",
+   "signals": [
+    "+26 role family: research"
+   ],
+   "flags": []
+  }
+ },
+ {
+  "title": "Research Engineer",
+  "department": "",
+  "description": "1-2 years of experience.",
+  "ai_weight": 0,
+  "expected": {
+   "score": 40,
+   "band": "stretch",
+   "family": "research",
+   "signals": [
+    "+26 role family: research",
+    "+10 early-career wording in description",
+    "+4 asks for 2 years or less"
+   ],
+   "flags": []
+  }
+ },
+ {
+  "title": "Research Engineer",
+  "department": "",
+  "description": "PhD preferred.",
+  "ai_weight": 0,
+  "expected": {
+   "score": 23,
+   "band": "skip",
+   "family": "research",
+   "signals": [
+    "+26 role family: research",
+    "-3 PhD mentioned (not as required)"
+   ],
+   "flags": []
+  }
+ },
+ {
+  "title": "Research Engineer (PhD)",
+  "department": "",
+  "description": "",
+  "ai_weight": 0,
+  "expected": {
+   "score": 1,
+   "band": "skip",
+   "family": "research",
+   "signals": [
+    "+26 role family: research",
+    "-25 PhD in the title"
+   ],
+   "flags": [
+    "PhD in title"
+   ]
+  }
+ },
+ {
+  "title": "Engineer",
+  "department": "Machine Learning",
+  "description": "",
+  "ai_weight": 0,
+  "expected": {
+   "score": 10,
+   "band": "skip",
+   "family": "software",
+   "signals": [
+    "+10 role family: software"
+   ],
+   "flags": []
+  }
+ },
+ {
+  "title": "Associate",
+  "department": "Machine Learning",
+  "description": "Python.",
+  "ai_weight": 0,
+  "expected": {
+   "score": 20,
+   "band": "skip",
+   "family": "ml-ai",
+   "signals": [
+    "family from department: ml-ai",
+    "+16 role family: ml-ai",
+    "+4 code words (python)"
+   ],
+   "flags": []
+  }
+ },
+ {
+  "title": "Data Scientist",
+  "department": "",
+  "description": "Statistics and Python. Bachelor's degree.",
+  "ai_weight": 3,
+  "expected": {
+   "score": 30,
+   "band": "stretch",
+   "family": "data",
+   "signals": [
+    "+14 role family: data",
+    "+3 mentions a bachelor's",
+    "+6 maths/physics words (statistics)",
+    "+4 code words (python)",
+    "+3 AI-focused employer"
+   ],
+   "flags": []
+  }
+ },
+ {
+  "title": "Applied Scientist, Weather",
+  "department": "",
+  "description": "Physics, numerical methods, differential equations. Master's or PhD. Fortran or Python.",
+  "ai_weight": 10,
+  "expected": {
+   "score": 57,
+   "band": "good",
+   "family": "research",
+   "signals": [
+    "+26 role family: research",
+    "+8 mentions a master's",
+    "+12 maths/physics words (physics, numerical, differential equations)",
+    "+4 code words (python)",
+    "-3 PhD mentioned (not as required)",
+    "+10 AI-focused employer"
+   ],
+   "flags": []
+  }
+ },
+ {
+  "title": "Performance Engineer, CUDA kernels",
+  "department": "",
+  "description": "C++ and CUDA. Linear algebra. Entry-level welcome. 0-2 years of experience.",
+  "ai_weight": 10,
+  "expected": {
+   "score": 54,
+   "band": "good",
+   "family": "systems",
+   "signals": [
+    "+18 role family: systems",
+    "+10 early-career wording in description",
+    "+6 maths/physics words (linear algebra)",
+    "+6 code words (c++, cuda)",
+    "+4 asks for 2 years or less",
+    "+10 AI-focused employer"
+   ],
+   "flags": []
+  }
+ },
+ {
+  "title": "Staff Software Engineer, Inference",
+  "department": "",
+  "description": "8+ years of experience building distributed systems.",
+  "ai_weight": 10,
+  "expected": {
+   "score": 0,
+   "band": "skip",
+   "family": "systems",
+   "signals": [
+    "+18 role family: systems",
+    "-35 asks for 8+ years of experience",
+    "-35 lead title",
+    "+10 AI-focused employer"
+   ],
+   "flags": [
+    "asks for 8+ years of experience",
+    "lead-level title"
+   ]
+  }
+ },
+ {
+  "title": "Head of Research",
+  "department": "",
+  "description": "",
+  "ai_weight": 10,
+  "expected": {
+   "score": 0,
+   "band": "skip",
+   "family": "other",
+   "signals": [
+    "-60 exec title",
+    "+10 AI-focused employer"
+   ],
+   "flags": [
+    "exec-level title",
+    "no technical role family recognised"
+   ]
+  }
+ },
+ {
+  "title": "Director, Applied AI",
+  "department": "",
+  "description": "",
+  "ai_weight": 10,
+  "expected": {
+   "score": 0,
+   "band": "skip",
+   "family": "ml-ai",
+   "signals": [
+    "+22 role family: ml-ai",
+    "-50 director title",
+    "+10 AI-focused employer"
+   ],
+   "flags": [
+    "director-level title"
+   ]
+  }
+ },
+ {
+  "title": "Quantitative Researcher",
+  "department": "",
+  "description": "PhD or Master's in a numerate subject. Python. Probability and statistics.",
+  "ai_weight": 3,
+  "expected": {
+   "score": 46,
+   "band": "good",
+   "family": "science-compute",
+   "signals": [
+    "+22 role family: science-compute",
+    "+8 mentions a master's",
+    "+12 maths/physics words (statistics, probability, quantitative)",
+    "+4 code words (python)",
+    "-3 PhD mentioned (not as required)",
+    "+3 AI-focused employer"
+   ],
+   "flags": []
+  }
+ },
+ {
+  "title": "Graduate Quantitative Developer",
+  "department": "",
+  "description": "Bachelor's in mathematics or physics. C++ or Python.",
+  "ai_weight": 3,
+  "expected": {
+   "score": 69,
+   "band": "strong",
+   "family": "quant",
+   "signals": [
+    "+20 role family: quant",
+    "+25 early-career title",
+    "+3 mentions a bachelor's",
+    "+12 maths/physics words (physics, mathematics, quantitative)",
+    "+6 code words (python, c++)",
+    "+3 AI-focused employer"
+   ],
+   "flags": []
+  }
+ },
+ {
+  "title": "Forward Deployed Engineer",
+  "department": "",
+  "description": "Python. Customer-facing. 2 years of experience.",
+  "ai_weight": 8,
+  "expected": {
+   "score": 26,
+   "band": "stretch",
+   "family": "software",
+   "signals": [
+    "+10 role family: software",
+    "+4 code words (python)",
+    "+4 asks for 2 years or less",
+    "+8 AI-focused employer"
+   ],
+   "flags": []
+  }
+ },
+ {
+  "title": "Software Engineer, Infrastructure",
+  "department": "",
+  "description": "Build systems in Rust and Python.",
+  "ai_weight": 10,
+  "expected": {
+   "score": 26,
+   "band": "stretch",
+   "family": "software",
+   "signals": [
+    "+10 role family: software",
+    "+6 code words (python, rust)",
+    "+10 AI-focused employer"
+   ],
+   "flags": []
+  }
+ },
+ {
+  "title": "AI Safety Research Fellow",
+  "department": "",
+  "description": "Interpretability or evaluations. Strong mathematics. Fellowship programme.",
+  "ai_weight": 10,
+  "expected": {
+   "score": 62,
+   "band": "good",
+   "family": "research",
+   "signals": [
+    "+26 role family: research",
+    "+20 residency/fellowship title",
+    "+6 maths/physics words (mathematics)",
+    "+10 AI-focused employer"
+   ],
+   "flags": []
+  }
+ },
+ {
+  "title": "Research Scientist, Alignment",
+  "department": "",
+  "description": "Must have a PhD. Python.",
+  "ai_weight": 10,
+  "expected": {
+   "score": 15,
+   "band": "skip",
+   "family": "research",
+   "signals": [
+    "+26 role family: research",
+    "+4 code words (python)",
+    "-25 PhD stated as required",
+    "+10 AI-focused employer"
+   ],
+   "flags": [
+    "PhD stated as required"
+   ]
+  }
+ },
+ {
+  "title": "Research Scientist, Interpretability",
+  "department": "",
+  "description": "This role requires a PhD in a relevant field. 4 years of experience.",
+  "ai_weight": 10,
+  "expected": {
+   "score": 0,
+   "band": "skip",
+   "family": "research",
+   "signals": [
+    "+26 role family: research",
+    "-12 asks for 4+ years of experience",
+    "-25 PhD stated as required",
+    "+10 AI-focused employer"
+   ],
+   "flags": [
+    "asks for 4+ years of experience",
+    "PhD stated as required"
+   ]
+  }
+ },
+ {
+  "title": "Mystery Role",
+  "department": "",
+  "description": "MSc in physics, python, new grad, graduate programme.",
+  "ai_weight": 10,
+  "expected": {
+   "score": 24,
+   "band": "skip",
+   "family": "other",
+   "signals": [
+    "+10 early-career wording in description",
+    "+8 mentions a master's",
+    "+6 maths/physics words (physics)",
+    "+4 code words (python)",
+    "+10 AI-focused employer"
+   ],
+   "flags": [
+    "no technical role family recognised"
+   ]
+  }
+ },
+ {
+  "title": "Product Manager, ML",
+  "department": "",
+  "description": "Python helpful.",
+  "ai_weight": 10,
+  "expected": {
+   "score": 0,
+   "band": "skip",
+   "family": "non-technical",
+   "signals": [
+    "+4 code words (python)",
+    "-35 lead title",
+    "+10 AI-focused employer"
+   ],
+   "flags": [
+    "non-technical role",
+    "lead-level title"
+   ]
+  }
+ },
+ {
+  "title": "Account Executive",
+  "department": "Sales",
+  "description": "",
+  "ai_weight": 10,
+  "expected": {
+   "score": 10,
+   "band": "skip",
+   "family": "non-technical",
+   "signals": [
+    "+10 AI-focused employer"
+   ],
+   "flags": [
+    "non-technical role"
+   ]
+  }
+ },
+ {
+  "title": "Research Engineer",
+  "department": "",
+  "description": "trusty rustic cabin; we use C++ daily; Python3 too.",
+  "ai_weight": 0,
+  "expected": {
+   "score": 30,
+   "band": "stretch",
+   "family": "research",
+   "signals": [
+    "+26 role family: research",
+    "+4 code words (c++)"
+   ],
+   "flags": []
+  }
+ },
+ {
+  "title": "Machine Learning Engineer",
+  "department": "",
+  "description": "Recent graduates welcome. Bachelor's or Master's. Experience with JAX or TensorFlow. 1 to 2 years of experience.",
+  "ai_weight": 6,
+  "expected": {
+   "score": 56,
+   "band": "good",
+   "family": "ml-ai",
+   "signals": [
+    "+22 role family: ml-ai",
+    "+10 early-career wording in description",
+    "+8 mentions a master's",
+    "+6 code words (jax, tensorflow)",
+    "+4 asks for 2 years or less",
+    "+6 AI-focused employer"
+   ],
+   "flags": []
+  }
+ },
+ {
+  "title": "Member of Technical Staff",
+  "department": "",
+  "description": "Strong maths and Python. 10+ years of experience.",
+  "ai_weight": 10,
+  "expected": {
+   "score": 0,
+   "band": "skip",
+   "family": "research",
+   "signals": [
+    "+26 role family: research",
+    "+6 maths/physics words (maths)",
+    "+4 code words (python)",
+    "-35 asks for 10+ years of experience",
+    "-35 lead title",
+    "+10 AI-focused employer"
+   ],
+   "flags": [
+    "asks for 10+ years of experience",
+    "lead-level title"
+   ]
+  }
+ },
+ {
+  "title": "Computational Physicist",
+  "department": "",
+  "description": "MSc physics. Simulation. Python. Graduate scheme.",
+  "ai_weight": 4,
+  "expected": {
+   "score": 47,
+   "band": "good",
+   "family": "science-compute",
+   "signals": [
+    "+22 role family: science-compute",
+    "+8 mentions a master's",
+    "+9 maths/physics words (physics, physicist)",
+    "+4 code words (python)",
+    "+4 AI-focused employer"
+   ],
+   "flags": []
+  }
+ },
+ {
+  "title": "Research Software Engineer",
+  "department": "",
+  "description": "Scientific computing, numpy, statistics. Master's.",
+  "ai_weight": 4,
+  "expected": {
+   "score": 48,
+   "band": "good",
+   "family": "research",
+   "signals": [
+    "+26 role family: research",
+    "+8 mentions a master's",
+    "+6 maths/physics words (statistics)",
+    "+4 code words (numpy)",
+    "+4 AI-focused employer"
+   ],
+   "flags": []
+  }
+ },
+ {
+  "title": "Software Engineer, Platform",
+  "department": "",
+  "description": "",
+  "ai_weight": 8,
+  "expected": {
+   "score": 18,
+   "band": "skip",
+   "family": "software",
+   "signals": [
+    "+10 role family: software",
+    "+8 AI-focused employer"
+   ],
+   "flags": []
+  }
+ },
+ {
+  "title": "Deep Learning Engineer",
+  "department": "",
+  "description": "Graduate programme. Master's. Python.",
+  "ai_weight": 0,
+  "expected": {
+   "score": 44,
+   "band": "stretch",
+   "family": "ml-ai",
+   "signals": [
+    "+22 role family: ml-ai",
+    "+10 early-career wording in description",
+    "+8 mentions a master's",
+    "+4 code words (python)"
+   ],
+   "flags": []
+  }
+ },
+ {
+  "title": "Senior Staff Machine Learning Engineer",
+  "department": "",
+  "description": "",
+  "ai_weight": 10,
+  "expected": {
+   "score": 0,
+   "band": "skip",
+   "family": "ml-ai",
+   "signals": [
+    "+22 role family: ml-ai",
+    "-35 lead title",
+    "+10 AI-focused employer"
+   ],
+   "flags": [
+    "lead-level title"
+   ]
+  }
+ },
+ {
+  "title": "Lead Data Scientist",
+  "department": "",
+  "description": "",
+  "ai_weight": 3,
+  "expected": {
+   "score": 0,
+   "band": "skip",
+   "family": "data",
+   "signals": [
+    "+14 role family: data",
+    "-35 lead title",
+    "+3 AI-focused employer"
+   ],
+   "flags": [
+    "lead-level title"
+   ]
+  }
+ },
+ {
+  "title": "Junior Data Scientist",
+  "department": "",
+  "description": "Python. Statistics. Master's.",
+  "ai_weight": 3,
+  "expected": {
+   "score": 60,
+   "band": "good",
+   "family": "data",
+   "signals": [
+    "+14 role family: data",
+    "+25 early-career title",
+    "+8 mentions a master's",
+    "+6 maths/physics words (statistics)",
+    "+4 code words (python)",
+    "+3 AI-focused employer"
+   ],
+   "flags": []
+  }
+ }
+]

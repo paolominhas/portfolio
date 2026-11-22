@@ -2,6 +2,9 @@ import Link from "next/link";
 import Specimen from "@/components/instrument/Specimen";
 import ChannelDeck, { type Channel } from "@/components/instrument/ChannelDeck";
 import { CATEGORIES, visibleProjects } from "@/data/projects";
+import { formatDate, getPosts } from "@/lib/blog/posts";
+
+export const revalidate = 3600; // lets a note dated today appear without a rebuild
 
 /**
  * PORTFOLIO HOME (paolo.org.uk)
@@ -37,6 +40,7 @@ const channels: Channel[] = [
 
 export default function HomePage() {
   const projects = visibleProjects().slice(0, 4);
+  const notes = getPosts().slice(0, 3);
   const catName = (k: string) => CATEGORIES.find((c) => c.id === k)?.label ?? k;
 
   return (
@@ -115,6 +119,38 @@ export default function HomePage() {
           })}
         </ol>
       </section>
+
+      {notes.length > 0 && (
+        <section aria-labelledby="notes-h" className="mx-auto max-w-[90rem] px-5 pb-28 md:px-8">
+          <div className="mb-8 flex items-end justify-between gap-6">
+            <h2 id="notes-h" className="in-display text-[length:var(--step-3)] md:text-[length:var(--step-4)]">
+              Latest notes
+            </h2>
+            <Link href="/blog" className="mb-1 shrink-0 text-[0.95rem] font-medium underline decoration-[var(--signal)] decoration-2 underline-offset-[6px]">
+              All notes
+            </Link>
+          </div>
+          <ol className="border-t border-[var(--line)]">
+            {notes.map((n) => (
+              <li key={n.slug}>
+                <Link
+                  href={`/blog/${n.slug}`}
+                  className="group grid gap-x-8 gap-y-2 border-b border-[var(--line)] py-7 transition-[padding,background-color] duration-300 hover:bg-[color-mix(in_srgb,var(--plate)_60%,transparent)] md:grid-cols-[10rem_minmax(0,1fr)_14rem] md:px-4 md:hover:pl-7"
+                >
+                  <span className="in-label md:pt-2">
+                    <time dateTime={n.date}>{formatDate(n.date, "short")}</time>
+                  </span>
+                  <span>
+                    <span className="block text-[length:var(--step-2)] font-semibold leading-tight tracking-tight transition-colors group-hover:text-[var(--signal)]">{n.title}</span>
+                    <span className="mt-2 block max-w-[62ch] text-[0.98rem] leading-relaxed text-[var(--ink-2)]">{n.description}</span>
+                  </span>
+                  <span className="in-label hidden text-right md:block md:pt-2">{n.readingMinutes} min read</span>
+                </Link>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
     </>
   );
 }

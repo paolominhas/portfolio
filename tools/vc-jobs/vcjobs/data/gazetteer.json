@@ -1,0 +1,1263 @@
+{
+ "version": 1,
+ "countries": {
+  "GB": {
+   "name": "United Kingdom",
+   "region": "UK",
+   "aliases": [
+    "uk",
+    "united kingdom",
+    "great britain",
+    "britain",
+    "gb",
+    "england",
+    "scotland",
+    "wales",
+    "northern ireland"
+   ]
+  },
+  "US": {
+   "name": "United States",
+   "region": "US",
+   "aliases": [
+    "us",
+    "usa",
+    "united states",
+    "united states of america",
+    "america"
+   ]
+  },
+  "AT": {
+   "name": "Austria",
+   "region": "EU",
+   "aliases": [
+    "austria",
+    "osterreich",
+    "oesterreich"
+   ]
+  },
+  "BE": {
+   "name": "Belgium",
+   "region": "EU",
+   "aliases": [
+    "belgium",
+    "belgique",
+    "belgie"
+   ]
+  },
+  "BG": {
+   "name": "Bulgaria",
+   "region": "EU",
+   "aliases": [
+    "bulgaria"
+   ]
+  },
+  "HR": {
+   "name": "Croatia",
+   "region": "EU",
+   "aliases": [
+    "croatia",
+    "hrvatska"
+   ]
+  },
+  "CY": {
+   "name": "Cyprus",
+   "region": "EU",
+   "aliases": [
+    "cyprus"
+   ]
+  },
+  "CZ": {
+   "name": "Czechia",
+   "region": "EU",
+   "aliases": [
+    "czechia",
+    "czech republic",
+    "cesko"
+   ]
+  },
+  "DK": {
+   "name": "Denmark",
+   "region": "EU",
+   "aliases": [
+    "denmark",
+    "danmark"
+   ]
+  },
+  "EE": {
+   "name": "Estonia",
+   "region": "EU",
+   "aliases": [
+    "estonia",
+    "eesti"
+   ]
+  },
+  "FI": {
+   "name": "Finland",
+   "region": "EU",
+   "aliases": [
+    "finland",
+    "suomi"
+   ]
+  },
+  "FR": {
+   "name": "France",
+   "region": "EU",
+   "aliases": [
+    "france"
+   ]
+  },
+  "DE": {
+   "name": "Germany",
+   "region": "EU",
+   "aliases": [
+    "germany",
+    "deutschland"
+   ]
+  },
+  "GR": {
+   "name": "Greece",
+   "region": "EU",
+   "aliases": [
+    "greece"
+   ]
+  },
+  "HU": {
+   "name": "Hungary",
+   "region": "EU",
+   "aliases": [
+    "hungary",
+    "magyarorszag"
+   ]
+  },
+  "IE": {
+   "name": "Ireland",
+   "region": "EU",
+   "aliases": [
+    "ireland",
+    "republic of ireland",
+    "eire"
+   ]
+  },
+  "IT": {
+   "name": "Italy",
+   "region": "EU",
+   "aliases": [
+    "italy",
+    "italia"
+   ]
+  },
+  "LV": {
+   "name": "Latvia",
+   "region": "EU",
+   "aliases": [
+    "latvia",
+    "latvija"
+   ]
+  },
+  "LT": {
+   "name": "Lithuania",
+   "region": "EU",
+   "aliases": [
+    "lithuania",
+    "lietuva"
+   ]
+  },
+  "LU": {
+   "name": "Luxembourg",
+   "region": "EU",
+   "aliases": [
+    "luxembourg",
+    "luxemburg"
+   ]
+  },
+  "MT": {
+   "name": "Malta",
+   "region": "EU",
+   "aliases": [
+    "malta"
+   ]
+  },
+  "NL": {
+   "name": "Netherlands",
+   "region": "EU",
+   "aliases": [
+    "netherlands",
+    "the netherlands",
+    "holland",
+    "nederland"
+   ]
+  },
+  "PL": {
+   "name": "Poland",
+   "region": "EU",
+   "aliases": [
+    "poland",
+    "polska"
+   ]
+  },
+  "PT": {
+   "name": "Portugal",
+   "region": "EU",
+   "aliases": [
+    "portugal"
+   ]
+  },
+  "RO": {
+   "name": "Romania",
+   "region": "EU",
+   "aliases": [
+    "romania"
+   ]
+  },
+  "SK": {
+   "name": "Slovakia",
+   "region": "EU",
+   "aliases": [
+    "slovakia",
+    "slovensko"
+   ]
+  },
+  "SI": {
+   "name": "Slovenia",
+   "region": "EU",
+   "aliases": [
+    "slovenia",
+    "slovenija"
+   ]
+  },
+  "ES": {
+   "name": "Spain",
+   "region": "EU",
+   "aliases": [
+    "spain",
+    "espana"
+   ]
+  },
+  "SE": {
+   "name": "Sweden",
+   "region": "EU",
+   "aliases": [
+    "sweden",
+    "sverige"
+   ]
+  },
+  "CH": {
+   "name": "Switzerland",
+   "region": "EUROPE_OTHER",
+   "aliases": [
+    "switzerland",
+    "schweiz",
+    "suisse"
+   ]
+  },
+  "NO": {
+   "name": "Norway",
+   "region": "EUROPE_OTHER",
+   "aliases": [
+    "norway",
+    "norge"
+   ]
+  },
+  "IS": {
+   "name": "Iceland",
+   "region": "EUROPE_OTHER",
+   "aliases": [
+    "iceland"
+   ]
+  },
+  "UA": {
+   "name": "Ukraine",
+   "region": "EUROPE_OTHER",
+   "aliases": [
+    "ukraine"
+   ]
+  },
+  "RS": {
+   "name": "Serbia",
+   "region": "EUROPE_OTHER",
+   "aliases": [
+    "serbia"
+   ]
+  },
+  "TR": {
+   "name": "Turkey",
+   "region": "EUROPE_OTHER",
+   "aliases": [
+    "turkey",
+    "turkiye"
+   ]
+  },
+  "AL": {
+   "name": "Albania",
+   "region": "EUROPE_OTHER",
+   "aliases": [
+    "albania"
+   ]
+  },
+  "LI": {
+   "name": "Liechtenstein",
+   "region": "EUROPE_OTHER",
+   "aliases": [
+    "liechtenstein"
+   ]
+  },
+  "CA": {
+   "name": "Canada",
+   "region": "OTHER",
+   "aliases": [
+    "canada"
+   ]
+  },
+  "IN": {
+   "name": "India",
+   "region": "OTHER",
+   "aliases": [
+    "india"
+   ]
+  },
+  "AU": {
+   "name": "Australia",
+   "region": "OTHER",
+   "aliases": [
+    "australia"
+   ]
+  },
+  "NZ": {
+   "name": "New Zealand",
+   "region": "OTHER",
+   "aliases": [
+    "new zealand"
+   ]
+  },
+  "SG": {
+   "name": "Singapore",
+   "region": "OTHER",
+   "aliases": [
+    "singapore"
+   ]
+  },
+  "IL": {
+   "name": "Israel",
+   "region": "OTHER",
+   "aliases": [
+    "israel"
+   ]
+  },
+  "JP": {
+   "name": "Japan",
+   "region": "OTHER",
+   "aliases": [
+    "japan"
+   ]
+  },
+  "CN": {
+   "name": "China",
+   "region": "OTHER",
+   "aliases": [
+    "china"
+   ]
+  },
+  "HK": {
+   "name": "Hong Kong",
+   "region": "OTHER",
+   "aliases": [
+    "hong kong"
+   ]
+  },
+  "KR": {
+   "name": "South Korea",
+   "region": "OTHER",
+   "aliases": [
+    "south korea",
+    "korea"
+   ]
+  },
+  "BR": {
+   "name": "Brazil",
+   "region": "OTHER",
+   "aliases": [
+    "brazil",
+    "brasil"
+   ]
+  },
+  "MX": {
+   "name": "Mexico",
+   "region": "OTHER",
+   "aliases": [
+    "mexico"
+   ]
+  },
+  "AE": {
+   "name": "United Arab Emirates",
+   "region": "OTHER",
+   "aliases": [
+    "united arab emirates",
+    "uae"
+   ]
+  },
+  "ZA": {
+   "name": "South Africa",
+   "region": "OTHER",
+   "aliases": [
+    "south africa"
+   ]
+  },
+  "NG": {
+   "name": "Nigeria",
+   "region": "OTHER",
+   "aliases": [
+    "nigeria"
+   ]
+  },
+  "GE": {
+   "name": "Georgia (country)",
+   "region": "OTHER",
+   "aliases": []
+  },
+  "KE": {
+   "name": "Kenya",
+   "region": "OTHER",
+   "aliases": [
+    "kenya"
+   ]
+  },
+  "AR": {
+   "name": "Argentina",
+   "region": "OTHER",
+   "aliases": [
+    "argentina"
+   ]
+  },
+  "CO": {
+   "name": "Colombia",
+   "region": "OTHER",
+   "aliases": [
+    "colombia"
+   ]
+  },
+  "SA": {
+   "name": "Saudi Arabia",
+   "region": "OTHER",
+   "aliases": [
+    "saudi arabia"
+   ]
+  },
+  "EG": {
+   "name": "Egypt",
+   "region": "OTHER",
+   "aliases": [
+    "egypt"
+   ]
+  },
+  "PH": {
+   "name": "Philippines",
+   "region": "OTHER",
+   "aliases": [
+    "philippines"
+   ]
+  },
+  "ID": {
+   "name": "Indonesia",
+   "region": "OTHER",
+   "aliases": [
+    "indonesia"
+   ]
+  },
+  "VN": {
+   "name": "Vietnam",
+   "region": "OTHER",
+   "aliases": [
+    "vietnam"
+   ]
+  },
+  "TW": {
+   "name": "Taiwan",
+   "region": "OTHER",
+   "aliases": [
+    "taiwan"
+   ]
+  }
+ },
+ "regions": [
+  "UK",
+  "US",
+  "EU",
+  "EUROPE_OTHER",
+  "OTHER"
+ ],
+ "macro": {
+  "europe": {
+   "regions": [
+    "UK",
+    "EU"
+   ],
+   "broad": true
+  },
+  "emea": {
+   "regions": [
+    "UK",
+    "EU"
+   ],
+   "broad": true
+  },
+  "eu": {
+   "regions": [
+    "EU"
+   ],
+   "broad": true
+  },
+  "european union": {
+   "regions": [
+    "EU"
+   ],
+   "broad": true
+  },
+  "north america": {
+   "regions": [
+    "US"
+   ],
+   "broad": true
+  },
+  "americas": {
+   "regions": [
+    "US"
+   ],
+   "broad": true
+  },
+  "worldwide": {
+   "regions": [],
+   "broad": true
+  },
+  "global": {
+   "regions": [],
+   "broad": true
+  },
+  "anywhere": {
+   "regions": [],
+   "broad": true
+  },
+  "apac": {
+   "regions": [],
+   "broad": true
+  },
+  "latam": {
+   "regions": [],
+   "broad": true
+  }
+ },
+ "remote_words": [
+  "remote",
+  "work from home",
+  "wfh",
+  "distributed",
+  "home based",
+  "homebased"
+ ],
+ "noise_words": [
+  "remote",
+  "hybrid",
+  "onsite",
+  "on site",
+  "in office",
+  "office",
+  "based",
+  "hq",
+  "headquarters",
+  "fully",
+  "full time",
+  "fulltime",
+  "part time",
+  "parttime",
+  "region",
+  "area",
+  "metro",
+  "greater"
+ ],
+ "us_states": {
+  "AL": "alabama",
+  "AK": "alaska",
+  "AZ": "arizona",
+  "AR": "arkansas",
+  "CA": "california",
+  "CO": "colorado",
+  "CT": "connecticut",
+  "DE": "delaware",
+  "FL": "florida",
+  "GA": "georgia",
+  "HI": "hawaii",
+  "ID": "idaho",
+  "IL": "illinois",
+  "IN": "indiana",
+  "IA": "iowa",
+  "KS": "kansas",
+  "KY": "kentucky",
+  "LA": "louisiana",
+  "ME": "maine",
+  "MD": "maryland",
+  "MA": "massachusetts",
+  "MI": "michigan",
+  "MN": "minnesota",
+  "MS": "mississippi",
+  "MO": "missouri",
+  "MT": "montana",
+  "NE": "nebraska",
+  "NV": "nevada",
+  "NH": "new hampshire",
+  "NJ": "new jersey",
+  "NM": "new mexico",
+  "NY": "new york",
+  "NC": "north carolina",
+  "ND": "north dakota",
+  "OH": "ohio",
+  "OK": "oklahoma",
+  "OR": "oregon",
+  "PA": "pennsylvania",
+  "RI": "rhode island",
+  "SC": "south carolina",
+  "SD": "south dakota",
+  "TN": "tennessee",
+  "TX": "texas",
+  "UT": "utah",
+  "VT": "vermont",
+  "VA": "virginia",
+  "WA": "washington",
+  "WV": "west virginia",
+  "WI": "wisconsin",
+  "WY": "wyoming",
+  "DC": "district of columbia"
+ },
+ "ca_provinces": {
+  "ON": "ontario",
+  "BC": "british columbia",
+  "AB": "alberta",
+  "QC": "quebec",
+  "MB": "manitoba",
+  "NS": "nova scotia",
+  "NB": "new brunswick",
+  "SK": "saskatchewan"
+ },
+ "cities": {
+  "greater london": "GB",
+  "city of london": "GB",
+  "shoreditch": "GB",
+  "canary wharf": "GB",
+  "edinburgh": "GB",
+  "glasgow": "GB",
+  "bristol": "GB",
+  "oxford": "GB",
+  "leeds": "GB",
+  "belfast": "GB",
+  "cardiff": "GB",
+  "sheffield": "GB",
+  "liverpool": "GB",
+  "newcastle upon tyne": "GB",
+  "nottingham": "GB",
+  "brighton": "GB",
+  "southampton": "GB",
+  "aberdeen": "GB",
+  "dundee": "GB",
+  "exeter": "GB",
+  "leicester": "GB",
+  "milton keynes": "GB",
+  "guildford": "GB",
+  "swindon": "GB",
+  "norwich": "GB",
+  "coventry": "GB",
+  "plymouth": "GB",
+  "stevenage": "GB",
+  "harwell": "GB",
+  "didcot": "GB",
+  "slough": "GB",
+  "luton": "GB",
+  "bournemouth": "GB",
+  "cheltenham": "GB",
+  "derby": "GB",
+  "hull": "GB",
+  "sunderland": "GB",
+  "newport wales": "GB",
+  "swansea": "GB",
+  "inverness": "GB",
+  "stirling": "GB",
+  "warwick": "GB",
+  "salford": "GB",
+  "wokingham": "GB",
+  "basingstoke": "GB",
+  "bracknell": "GB",
+  "crawley": "GB",
+  "watford": "GB",
+  "hemel hempstead": "GB",
+  "oxfordshire": "GB",
+  "cambridgeshire": "GB",
+  "kings cross": "GB",
+  "soho": "GB",
+  "new york": "US",
+  "new york city": "US",
+  "nyc": "US",
+  "brooklyn": "US",
+  "san francisco": "US",
+  "sf": "US",
+  "south san francisco": "US",
+  "palo alto": "US",
+  "mountain view": "US",
+  "menlo park": "US",
+  "sunnyvale": "US",
+  "santa clara": "US",
+  "redwood city": "US",
+  "los angeles": "US",
+  "santa monica": "US",
+  "san diego": "US",
+  "seattle": "US",
+  "bellevue": "US",
+  "chicago": "US",
+  "boston": "US",
+  "austin": "US",
+  "houston": "US",
+  "dallas": "US",
+  "denver": "US",
+  "boulder": "US",
+  "atlanta": "US",
+  "miami": "US",
+  "philadelphia": "US",
+  "pittsburgh": "US",
+  "san mateo": "US",
+  "oakland": "US",
+  "berkeley": "US",
+  "cupertino": "US",
+  "irvine": "US",
+  "salt lake city": "US",
+  "raleigh": "US",
+  "nashville": "US",
+  "minneapolis": "US",
+  "detroit": "US",
+  "las vegas": "US",
+  "phoenix": "US",
+  "tampa": "US",
+  "charlotte": "US",
+  "baltimore": "US",
+  "brookline": "US",
+  "somerville": "US",
+  "bay area": "US",
+  "silicon valley": "US",
+  "new haven": "US",
+  "princeton": "US",
+  "ann arbor": "US",
+  "madison": "US",
+  "fremont": "US",
+  "reston": "US",
+  "mclean": "US",
+  "bethesda": "US",
+  "stamford": "US",
+  "boca raton": "US",
+  "scottsdale": "US",
+  "tempe": "US",
+  "plano": "US",
+  "irving": "US",
+  "fort worth": "US",
+  "el segundo": "US",
+  "culver city": "US",
+  "pasadena": "US",
+  "burlingame": "US",
+  "foster city": "US",
+  "emeryville": "US",
+  "berlin": "DE",
+  "munich": "DE",
+  "munchen": "DE",
+  "hamburg": "DE",
+  "frankfurt": "DE",
+  "cologne": "DE",
+  "koln": "DE",
+  "stuttgart": "DE",
+  "dusseldorf": "DE",
+  "leipzig": "DE",
+  "dresden": "DE",
+  "nuremberg": "DE",
+  "nurnberg": "DE",
+  "hannover": "DE",
+  "karlsruhe": "DE",
+  "heidelberg": "DE",
+  "bonn": "DE",
+  "potsdam": "DE",
+  "freiburg": "DE",
+  "aachen": "DE",
+  "mannheim": "DE",
+  "darmstadt": "DE",
+  "lyon": "FR",
+  "marseille": "FR",
+  "toulouse": "FR",
+  "lille": "FR",
+  "nantes": "FR",
+  "bordeaux": "FR",
+  "nice": "FR",
+  "grenoble": "FR",
+  "strasbourg": "FR",
+  "montpellier": "FR",
+  "rennes": "FR",
+  "sophia antipolis": "FR",
+  "station f": "FR",
+  "boulogne billancourt": "FR",
+  "issy les moulineaux": "FR",
+  "saclay": "FR",
+  "amsterdam": "NL",
+  "rotterdam": "NL",
+  "utrecht": "NL",
+  "eindhoven": "NL",
+  "the hague": "NL",
+  "den haag": "NL",
+  "delft": "NL",
+  "leiden": "NL",
+  "groningen": "NL",
+  "breda": "NL",
+  "haarlem": "NL",
+  "cork": "IE",
+  "galway": "IE",
+  "limerick": "IE",
+  "waterford": "IE",
+  "madrid": "ES",
+  "barcelona": "ES",
+  "seville": "ES",
+  "sevilla": "ES",
+  "malaga": "ES",
+  "bilbao": "ES",
+  "zaragoza": "ES",
+  "palma": "ES",
+  "alicante": "ES",
+  "lisbon": "PT",
+  "lisboa": "PT",
+  "porto": "PT",
+  "braga": "PT",
+  "coimbra": "PT",
+  "faro": "PT",
+  "milan": "IT",
+  "milano": "IT",
+  "roma": "IT",
+  "turin": "IT",
+  "torino": "IT",
+  "bologna": "IT",
+  "florence": "IT",
+  "firenze": "IT",
+  "naples": "IT",
+  "napoli": "IT",
+  "padua": "IT",
+  "padova": "IT",
+  "genoa": "IT",
+  "genova": "IT",
+  "verona": "IT",
+  "stockholm": "SE",
+  "gothenburg": "SE",
+  "goteborg": "SE",
+  "malmo": "SE",
+  "uppsala": "SE",
+  "lund": "SE",
+  "linkoping": "SE",
+  "vasteras": "SE",
+  "copenhagen": "DK",
+  "kobenhavn": "DK",
+  "aarhus": "DK",
+  "odense": "DK",
+  "aalborg": "DK",
+  "helsinki": "FI",
+  "espoo": "FI",
+  "tampere": "FI",
+  "turku": "FI",
+  "oulu": "FI",
+  "vantaa": "FI",
+  "warszawa": "PL",
+  "krakow": "PL",
+  "wroclaw": "PL",
+  "gdansk": "PL",
+  "poznan": "PL",
+  "lodz": "PL",
+  "katowice": "PL",
+  "vienna": "AT",
+  "wien": "AT",
+  "graz": "AT",
+  "salzburg": "AT",
+  "linz": "AT",
+  "innsbruck": "AT",
+  "brussels": "BE",
+  "bruxelles": "BE",
+  "antwerp": "BE",
+  "ghent": "BE",
+  "gent": "BE",
+  "leuven": "BE",
+  "liege": "BE",
+  "bruges": "BE",
+  "prague": "CZ",
+  "praha": "CZ",
+  "brno": "CZ",
+  "ostrava": "CZ",
+  "tallinn": "EE",
+  "tartu": "EE",
+  "riga": "LV",
+  "vilnius": "LT",
+  "kaunas": "LT",
+  "bucharest": "RO",
+  "cluj napoca": "RO",
+  "cluj": "RO",
+  "timisoara": "RO",
+  "iasi": "RO",
+  "sofia": "BG",
+  "plovdiv": "BG",
+  "varna": "BG",
+  "zagreb": "HR",
+  "split": "HR",
+  "rijeka": "HR",
+  "thessaloniki": "GR",
+  "budapest": "HU",
+  "debrecen": "HU",
+  "bratislava": "SK",
+  "kosice": "SK",
+  "ljubljana": "SI",
+  "maribor": "SI",
+  "luxembourg city": "LU",
+  "valletta": "MT",
+  "sliema": "MT",
+  "nicosia": "CY",
+  "limassol": "CY",
+  "larnaca": "CY",
+  "zurich": "CH",
+  "geneva": "CH",
+  "geneve": "CH",
+  "lausanne": "CH",
+  "basel": "CH",
+  "bern": "CH",
+  "zug": "CH",
+  "lugano": "CH",
+  "oslo": "NO",
+  "bergen": "NO",
+  "trondheim": "NO",
+  "stavanger": "NO",
+  "reykjavik": "IS",
+  "kyiv": "UA",
+  "kiev": "UA",
+  "lviv": "UA",
+  "istanbul": "TR",
+  "ankara": "TR",
+  "toronto": "CA",
+  "montreal": "CA",
+  "ottawa": "CA",
+  "calgary": "CA",
+  "edmonton": "CA",
+  "waterloo": "CA",
+  "kitchener": "CA",
+  "winnipeg": "CA",
+  "quebec city": "CA",
+  "halifax": "CA",
+  "tel aviv": "IL",
+  "jerusalem": "IL",
+  "haifa": "IL",
+  "herzliya": "IL",
+  "bangalore": "IN",
+  "bengaluru": "IN",
+  "mumbai": "IN",
+  "delhi": "IN",
+  "new delhi": "IN",
+  "hyderabad": "IN",
+  "chennai": "IN",
+  "pune": "IN",
+  "gurgaon": "IN",
+  "gurugram": "IN",
+  "noida": "IN",
+  "kolkata": "IN",
+  "singapore": "SG",
+  "sydney": "AU",
+  "brisbane": "AU",
+  "canberra": "AU",
+  "dubai": "AE",
+  "abu dhabi": "AE",
+  "tokyo": "JP",
+  "osaka": "JP",
+  "kyoto": "JP",
+  "beijing": "CN",
+  "shanghai": "CN",
+  "shenzhen": "CN",
+  "hangzhou": "CN",
+  "hong kong": "HK",
+  "seoul": "KR",
+  "sao paulo": "BR",
+  "rio de janeiro": "BR",
+  "mexico city": "MX",
+  "guadalajara": "MX",
+  "monterrey": "MX",
+  "cape town": "ZA",
+  "johannesburg": "ZA",
+  "lagos": "NG",
+  "nairobi": "KE",
+  "tbilisi": "GE",
+  "buenos aires": "AR",
+  "bogota": "CO",
+  "medellin": "CO",
+  "san francisco bay": "US",
+  "greater london area": "GB",
+  "london area": "GB"
+ },
+ "ambiguous_cities": {
+  "cambridge": {
+   "candidates": [
+    "GB",
+    "US",
+    "CA"
+   ],
+   "default": null
+  },
+  "london": {
+   "candidates": [
+    "GB",
+    "CA"
+   ],
+   "default": "GB"
+  },
+  "birmingham": {
+   "candidates": [
+    "GB",
+    "US"
+   ],
+   "default": "GB"
+  },
+  "manchester": {
+   "candidates": [
+    "GB",
+    "US"
+   ],
+   "default": "GB"
+  },
+  "paris": {
+   "candidates": [
+    "FR",
+    "US"
+   ],
+   "default": "FR"
+  },
+  "dublin": {
+   "candidates": [
+    "IE",
+    "US"
+   ],
+   "default": "IE"
+  },
+  "valencia": {
+   "candidates": [
+    "ES",
+    "US"
+   ],
+   "default": "ES"
+  },
+  "portland": {
+   "candidates": [
+    "US",
+    "GB"
+   ],
+   "default": "US"
+  },
+  "richmond": {
+   "candidates": [
+    "US",
+    "GB",
+    "CA"
+   ],
+   "default": null
+  },
+  "reading": {
+   "candidates": [
+    "GB",
+    "US"
+   ],
+   "default": "GB"
+  },
+  "bath": {
+   "candidates": [
+    "GB",
+    "US"
+   ],
+   "default": "GB"
+  },
+  "york": {
+   "candidates": [
+    "GB",
+    "US"
+   ],
+   "default": null
+  },
+  "newcastle": {
+   "candidates": [
+    "GB",
+    "AU"
+   ],
+   "default": "GB"
+  },
+  "melbourne": {
+   "candidates": [
+    "AU",
+    "US"
+   ],
+   "default": "AU"
+  },
+  "vancouver": {
+   "candidates": [
+    "CA",
+    "US"
+   ],
+   "default": "CA"
+  },
+  "san jose": {
+   "candidates": [
+    "US",
+    "CO"
+   ],
+   "default": "US"
+  },
+  "santiago": {
+   "candidates": [
+    "ES",
+    "OTHER"
+   ],
+   "default": null
+  },
+  "georgetown": {
+   "candidates": [
+    "US",
+    "OTHER"
+   ],
+   "default": null
+  },
+  "columbia": {
+   "candidates": [
+    "US",
+    "CO"
+   ],
+   "default": null
+  },
+  "durham": {
+   "candidates": [
+    "GB",
+    "US"
+   ],
+   "default": "GB"
+  },
+  "newport": {
+   "candidates": [
+    "GB",
+    "US"
+   ],
+   "default": null
+  },
+  "perth": {
+   "candidates": [
+    "AU",
+    "GB"
+   ],
+   "default": "AU"
+  },
+  "athens": {
+   "candidates": [
+    "GR",
+    "US"
+   ],
+   "default": "GR"
+  },
+  "rome": {
+   "candidates": [
+    "IT",
+    "US"
+   ],
+   "default": "IT"
+  },
+  "warsaw": {
+   "candidates": [
+    "PL",
+    "US"
+   ],
+   "default": "PL"
+  },
+  "lancaster": {
+   "candidates": [
+    "GB",
+    "US"
+   ],
+   "default": "GB"
+  },
+  "washington": {
+   "candidates": [
+    "US",
+    "GB"
+   ],
+   "default": "US"
+  },
+  "jersey city": {
+   "candidates": [
+    "US"
+   ],
+   "default": "US"
+  },
+  "georgia": {
+   "candidates": [
+    "GE",
+    "US"
+   ],
+   "default": "US"
+  }
+ },
+ "ca_province_names": {
+  "ontario": "ON",
+  "british columbia": "BC",
+  "alberta": "AB",
+  "quebec": "QC",
+  "manitoba": "MB",
+  "nova scotia": "NS",
+  "new brunswick": "NB",
+  "saskatchewan": "SK"
+ },
+ "us_state_names": {
+  "alabama": "AL",
+  "alaska": "AK",
+  "arizona": "AZ",
+  "arkansas": "AR",
+  "california": "CA",
+  "colorado": "CO",
+  "connecticut": "CT",
+  "delaware": "DE",
+  "florida": "FL",
+  "hawaii": "HI",
+  "idaho": "ID",
+  "illinois": "IL",
+  "indiana": "IN",
+  "iowa": "IA",
+  "kansas": "KS",
+  "kentucky": "KY",
+  "louisiana": "LA",
+  "maine": "ME",
+  "maryland": "MD",
+  "massachusetts": "MA",
+  "michigan": "MI",
+  "minnesota": "MN",
+  "mississippi": "MS",
+  "missouri": "MO",
+  "montana": "MT",
+  "nebraska": "NE",
+  "nevada": "NV",
+  "new hampshire": "NH",
+  "new jersey": "NJ",
+  "new mexico": "NM",
+  "new york": "NY",
+  "north carolina": "NC",
+  "north dakota": "ND",
+  "ohio": "OH",
+  "oklahoma": "OK",
+  "oregon": "OR",
+  "pennsylvania": "PA",
+  "rhode island": "RI",
+  "south carolina": "SC",
+  "south dakota": "SD",
+  "tennessee": "TN",
+  "texas": "TX",
+  "utah": "UT",
+  "vermont": "VT",
+  "virginia": "VA",
+  "washington": "WA",
+  "west virginia": "WV",
+  "wisconsin": "WI",
+  "wyoming": "WY",
+  "district of columbia": "DC"
+ }
+}

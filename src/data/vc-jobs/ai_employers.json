@@ -1,0 +1,3178 @@
+{
+ "version": 1,
+ "verified_on": "2026-11-22",
+ "evidence_levels": {
+  "seen": "A job-board or programme URL for this employer appeared in a search result during the build on 2026-11-22. The endpoint itself was never called.",
+  "named": "A third-party page named the applicant system or token, but the board URL itself was not seen.",
+  "candidate": "From my own knowledge to June 2026 (employer exists, hires in this area). Any board token listed is a guess. Nothing was checked.",
+  "verified": "Set locally by `vcjobs ai verify --save` after the endpoint answered with a job list on your machine."
+ },
+ "categories": {
+  "frontier-lab": {
+   "label": "Frontier AI labs",
+   "ai_weight": 10
+  },
+  "big-tech-ai": {
+   "label": "Big-tech AI and research",
+   "ai_weight": 6
+  },
+  "ai-for-science": {
+   "label": "AI for science",
+   "ai_weight": 10
+  },
+  "ai-hardware": {
+   "label": "AI hardware and compute",
+   "ai_weight": 8
+  },
+  "autonomy-robotics": {
+   "label": "Autonomy, robotics and defence AI",
+   "ai_weight": 8
+  },
+  "applied-ai": {
+   "label": "Applied AI, data platforms and products",
+   "ai_weight": 8
+  },
+  "ai-safety": {
+   "label": "AI safety and evaluation",
+   "ai_weight": 10
+  },
+  "quant-ml": {
+   "label": "Quant and ML finance (adjacent)",
+   "ai_weight": 3
+  },
+  "public-research": {
+   "label": "Public research institutes",
+   "ai_weight": 4
+  }
+ },
+ "employers": [
+  {
+   "id": "anthropic",
+   "name": "Anthropic",
+   "category": "frontier-lab",
+   "hq": "US",
+   "offices": [
+    "San Francisco",
+    "London",
+    "Dublin",
+    "Zurich",
+    "Paris",
+    "Tokyo",
+    "Seoul",
+    "Bengaluru",
+    "Sydney"
+   ],
+   "angle": "Research engineering and science roles; residency and Fellows routes explicitly accept strong physicists and mathematicians.",
+   "domain": "anthropic.com",
+   "careers_url": "https://www.anthropic.com/careers",
+   "boards": [
+    "https://job-boards.greenhouse.io/anthropic"
+   ],
+   "evidence": "seen",
+   "evidence_note": "Greenhouse board URL job-boards.greenhouse.io/anthropic appeared in search results on 2026-11-22."
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "category": "frontier-lab",
+   "hq": "US",
+   "offices": [
+    "San Francisco",
+    "New York",
+    "Seattle",
+    "London",
+    "Dublin",
+    "Paris",
+    "Munich",
+    "Singapore",
+    "Tokyo"
+   ],
+   "angle": "Research Engineer / Scientist and Residency; maths and physics are named as welcome backgrounds on its residency page.",
+   "domain": "openai.com",
+   "careers_url": "https://openai.com/careers/",
+   "boards": [
+    "https://jobs.ashbyhq.com/openai"
+   ],
+   "evidence": "candidate",
+   "evidence_note": "Role pages are hosted on openai.com/careers (seen in search). The applicant system behind them was not confirmed; Ashby is my guess. Board token is my guess from memory of how the company's job links look; not seen in a search result. Run `vcjobs ai verify` before trusting it."
+  },
+  {
+   "id": "deepmind",
+   "name": "Google DeepMind",
+   "category": "frontier-lab",
+   "hq": "UK",
+   "offices": [
+    "London",
+    "Mountain View",
+    "New York",
+    "Zurich",
+    "Paris",
+    "Toronto",
+    "Bangalore",
+    "Tokyo"
+   ],
+   "angle": "Research Engineer, Research Scientist, AI-for-science teams (weather, fusion, materials); student-researcher and residency routes.",
+   "domain": "deepmind.google",
+   "careers_url": "https://deepmind.google/about/careers/",
+   "boards": [
+    "https://job-boards.greenhouse.io/deepmind"
+   ],
+   "evidence": "seen",
+   "evidence_note": "Greenhouse board URL job-boards.greenhouse.io/deepmind appeared in search results on 2026-11-22."
+  },
+  {
+   "id": "xai",
+   "name": "xAI",
+   "category": "frontier-lab",
+   "hq": "US",
+   "offices": [
+    "Palo Alto",
+    "San Francisco",
+    "London",
+    "Memphis"
+   ],
+   "angle": "Member of Technical Staff roles; strong maths and physics fundamentals are valued for training and infrastructure work.",
+   "domain": "x.ai",
+   "careers_url": "https://x.ai/careers",
+   "boards": [
+    "https://job-boards.greenhouse.io/xai"
+   ],
+   "evidence": "seen",
+   "evidence_note": "Greenhouse board URL job-boards.greenhouse.io/xai appeared in search results on 2026-11-22."
+  },
+  {
+   "id": "mistral",
+   "name": "Mistral AI",
+   "category": "frontier-lab",
+   "hq": "FR",
+   "offices": [
+    "Paris",
+    "London",
+    "Palo Alto",
+    "Singapore"
+   ],
+   "angle": "Research scientist, ML engineer and applied-AI roles; Paris base means no visa needed for an EU citizen.",
+   "domain": "mistral.ai",
+   "careers_url": "https://mistral.ai/careers",
+   "boards": [
+    "https://jobs.lever.co/mistral"
+   ],
+   "evidence": "named",
+   "evidence_note": "A third-party jobs page named Lever and the token 'mistral'; the board URL itself was not seen."
+  },
+  {
+   "id": "cohere",
+   "name": "Cohere",
+   "category": "frontier-lab",
+   "hq": "CA",
+   "offices": [
+    "Toronto",
+    "San Francisco",
+    "New York",
+    "London",
+    "Paris",
+    "Montreal"
+   ],
+   "angle": "Member of Technical Staff, research and applied roles; has a London and Paris presence.",
+   "domain": "cohere.com",
+   "careers_url": "https://cohere.com/careers",
+   "boards": [
+    "https://jobs.lever.co/cohere"
+   ],
+   "evidence": "seen",
+   "evidence_note": "Lever board URL jobs.lever.co/cohere appeared in search results on 2026-11-22."
+  },
+  {
+   "id": "meta-ai",
+   "name": "Meta (FAIR and Superintelligence Labs)",
+   "category": "frontier-lab",
+   "hq": "US",
+   "offices": [
+    "Menlo Park",
+    "New York",
+    "London",
+    "Paris",
+    "Zurich",
+    "Montreal",
+    "Tel Aviv"
+   ],
+   "angle": "Research Scientist and Research Engineer in FAIR and the superintelligence lab; London and Paris research sites.",
+   "domain": "metacareers.com",
+   "careers_url": "https://www.metacareers.com/jobs",
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "microsoft-ai",
+   "name": "Microsoft AI and Microsoft Research",
+   "category": "frontier-lab",
+   "hq": "US",
+   "offices": [
+    "Redmond",
+    "London",
+    "Cambridge UK",
+    "Zurich",
+    "Amsterdam",
+    "Montreal",
+    "Beijing"
+   ],
+   "angle": "Applied scientist, research engineer, MSR AI for Science (Cambridge UK, Amsterdam); research internships and residencies.",
+   "domain": "microsoft.com",
+   "careers_url": "https://careers.microsoft.com/",
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "ssi",
+   "name": "Safe Superintelligence Inc.",
+   "category": "frontier-lab",
+   "hq": "US",
+   "offices": [
+    "Palo Alto",
+    "Tel Aviv"
+   ],
+   "angle": "Small lab; research and engineering hires, applications by direct contact.",
+   "domain": "ssi.inc",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "thinking-machines",
+   "name": "Thinking Machines Lab",
+   "category": "frontier-lab",
+   "hq": "US",
+   "offices": [
+    "San Francisco"
+   ],
+   "angle": "Research and engineering roles at a lab founded in 2025.",
+   "domain": "thinkingmachines.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "reflection",
+   "name": "Reflection AI",
+   "category": "frontier-lab",
+   "hq": "US",
+   "offices": [
+    "New York",
+    "San Francisco",
+    "London"
+   ],
+   "angle": "Open-weights frontier lab; research engineering roles.",
+   "domain": "reflection.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "ai21",
+   "name": "AI21 Labs",
+   "category": "frontier-lab",
+   "hq": "IL",
+   "offices": [
+    "Tel Aviv"
+   ],
+   "angle": "NLP research scientist and ML engineer roles.",
+   "domain": "ai21.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "reka",
+   "name": "Reka AI",
+   "category": "frontier-lab",
+   "hq": "US",
+   "offices": [
+    "San Francisco",
+    "London"
+   ],
+   "angle": "Multimodal model research and engineering.",
+   "domain": "reka.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "character",
+   "name": "Character.AI",
+   "category": "frontier-lab",
+   "hq": "US",
+   "offices": [
+    "Redwood City"
+   ],
+   "angle": "ML research engineering and infrastructure.",
+   "domain": "character.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "stability",
+   "name": "Stability AI",
+   "category": "frontier-lab",
+   "hq": "UK",
+   "offices": [
+    "London"
+   ],
+   "angle": "Generative-image and audio research engineering.",
+   "domain": "stability.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "bfl",
+   "name": "Black Forest Labs",
+   "category": "frontier-lab",
+   "hq": "DE",
+   "offices": [
+    "Freiburg"
+   ],
+   "angle": "Image/video generation research; EU base.",
+   "domain": "bfl.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "aleph-alpha",
+   "name": "Aleph Alpha",
+   "category": "frontier-lab",
+   "hq": "DE",
+   "offices": [
+    "Heidelberg",
+    "Berlin"
+   ],
+   "angle": "LLM research and sovereign-AI engineering in Germany.",
+   "domain": "aleph-alpha.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "poolside",
+   "name": "Poolside",
+   "category": "frontier-lab",
+   "hq": "FR",
+   "offices": [
+    "Paris",
+    "London",
+    "New York"
+   ],
+   "angle": "Code-model research; Paris and London teams.",
+   "domain": "poolside.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "h-company",
+   "name": "H Company",
+   "category": "frontier-lab",
+   "hq": "FR",
+   "offices": [
+    "Paris"
+   ],
+   "angle": "Agentic AI research; Paris base.",
+   "domain": "hcompany.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "kyutai",
+   "name": "Kyutai",
+   "category": "frontier-lab",
+   "hq": "FR",
+   "offices": [
+    "Paris"
+   ],
+   "angle": "Non-profit open research lab (speech and multimodal); Paris.",
+   "domain": "kyutai.org",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "liquid",
+   "name": "Liquid AI",
+   "category": "frontier-lab",
+   "hq": "US",
+   "offices": [
+    "Cambridge MA"
+   ],
+   "angle": "Efficient-architecture research; MIT spin-out.",
+   "domain": "liquid.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "sakana",
+   "name": "Sakana AI",
+   "category": "frontier-lab",
+   "hq": "JP",
+   "offices": [
+    "Tokyo"
+   ],
+   "angle": "Research scientist and engineer roles in Tokyo (visa needed).",
+   "domain": "sakana.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "deepseek",
+   "name": "DeepSeek",
+   "category": "frontier-lab",
+   "hq": "CN",
+   "offices": [
+    "Hangzhou",
+    "Beijing"
+   ],
+   "angle": "Research roles in China (visa/relocation needed; listed for completeness).",
+   "domain": "deepseek.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "moonshot",
+   "name": "Moonshot AI",
+   "category": "frontier-lab",
+   "hq": "CN",
+   "offices": [
+    "Beijing"
+   ],
+   "angle": "Frontier-lab research roles in China (listed for completeness).",
+   "domain": "moonshot.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "zhipu",
+   "name": "Zhipu AI",
+   "category": "frontier-lab",
+   "hq": "CN",
+   "offices": [
+    "Beijing"
+   ],
+   "angle": "Frontier-lab research roles in China (listed for completeness).",
+   "domain": "zhipuai.cn",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "qwen",
+   "name": "Alibaba Qwen / DAMO",
+   "category": "frontier-lab",
+   "hq": "CN",
+   "offices": [
+    "Hangzhou",
+    "Beijing",
+    "Singapore"
+   ],
+   "angle": "Large-model research at Alibaba (listed for completeness).",
+   "domain": "alibabagroup.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "bytedance-seed",
+   "name": "ByteDance Seed",
+   "category": "frontier-lab",
+   "hq": "CN",
+   "offices": [
+    "Beijing",
+    "Singapore",
+    "London",
+    "San Jose"
+   ],
+   "angle": "Foundation-model research; roles also in London and Singapore.",
+   "domain": "seed.bytedance.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "tencent-ai",
+   "name": "Tencent AI Lab",
+   "category": "frontier-lab",
+   "hq": "CN",
+   "offices": [
+    "Shenzhen",
+    "Beijing"
+   ],
+   "angle": "Applied and foundation research (listed for completeness).",
+   "domain": "tencent.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "naver",
+   "name": "Naver (HyperCLOVA)",
+   "category": "frontier-lab",
+   "hq": "KR",
+   "offices": [
+    "Seongnam",
+    "Paris"
+   ],
+   "angle": "LLM research; Naver Labs Europe in Grenoble.",
+   "domain": "navercorp.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "google",
+   "name": "Google (Research and Cloud AI)",
+   "category": "big-tech-ai",
+   "hq": "US",
+   "offices": [
+    "Mountain View",
+    "New York",
+    "London",
+    "Zurich",
+    "Paris",
+    "Tel Aviv",
+    "Bangalore",
+    "Tokyo"
+   ],
+   "angle": "Student Researcher programme, Research Scientist, Software Engineer (ML); Zurich and London are large research sites.",
+   "domain": "google.com",
+   "careers_url": "https://www.google.com/about/careers/applications/",
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link.",
+   "grad_url": "https://www.google.com/about/careers/applications/students/"
+  },
+  {
+   "id": "apple",
+   "name": "Apple (ML Research and AIML)",
+   "category": "big-tech-ai",
+   "hq": "US",
+   "offices": [
+    "Cupertino",
+    "Seattle",
+    "London",
+    "Zurich",
+    "Paris",
+    "Barcelona"
+   ],
+   "angle": "ML researcher / engineer roles and the AIML Residency; Zurich, Paris and Barcelona have ML teams.",
+   "domain": "apple.com",
+   "careers_url": "https://jobs.apple.com/",
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "amazon",
+   "name": "Amazon (AGI, AWS AI, Science)",
+   "category": "big-tech-ai",
+   "hq": "US",
+   "offices": [
+    "Seattle",
+    "Cambridge UK",
+    "Berlin",
+    "Tübingen",
+    "Luxembourg",
+    "Barcelona",
+    "Bangalore"
+   ],
+   "angle": "Applied Scientist and Research Scientist; Cambridge UK, Berlin, Tübingen and Barcelona science sites. New-grad scientist and SDE roles.",
+   "domain": "amazon.jobs",
+   "careers_url": "https://www.amazon.jobs/",
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "nvidia",
+   "name": "NVIDIA",
+   "category": "big-tech-ai",
+   "hq": "US",
+   "offices": [
+    "Santa Clara",
+    "London",
+    "Bristol",
+    "Zurich",
+    "Munich",
+    "Tel Aviv",
+    "Yokneam"
+   ],
+   "angle": "New College Grad programme, deep-learning performance, CUDA, simulation and AI-for-science research; MSc physics is a common entry.",
+   "domain": "nvidia.com",
+   "careers_url": "https://www.nvidia.com/en-us/about-nvidia/careers/",
+   "boards": [],
+   "evidence": "named",
+   "evidence_note": "Jobs run on Workday and the New College Grad pages were seen in search. Workday needs a POST request, which this scraper (GET only) does not make, so NVIDIA is a manual-watch link.",
+   "grad_url": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/"
+  },
+  {
+   "id": "ibm-research",
+   "name": "IBM Research",
+   "category": "big-tech-ai",
+   "hq": "US",
+   "offices": [
+    "Yorktown Heights",
+    "Zurich",
+    "Dublin",
+    "Hursley UK",
+    "Daresbury UK",
+    "Tokyo"
+   ],
+   "angle": "Quantum and AI research; Zurich and Hursley/Daresbury labs; physics MSc fits materials, quantum and AI-for-science teams.",
+   "domain": "research.ibm.com",
+   "careers_url": "https://www.ibm.com/careers",
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "intel-labs",
+   "name": "Intel Labs",
+   "category": "big-tech-ai",
+   "hq": "US",
+   "offices": [
+    "Santa Clara",
+    "Munich",
+    "Dublin",
+    "Haifa"
+   ],
+   "angle": "Neuromorphic, AI and silicon research.",
+   "domain": "intel.com",
+   "careers_url": "https://jobs.intel.com/",
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "amd",
+   "name": "AMD (AI and Research)",
+   "category": "big-tech-ai",
+   "hq": "US",
+   "offices": [
+    "Santa Clara",
+    "Cambridge UK",
+    "Munich",
+    "Bristol",
+    "Dresden"
+   ],
+   "angle": "GPU compute, ROCm, AI-systems and silicon roles; a physics background suits device and performance work.",
+   "domain": "amd.com",
+   "careers_url": "https://careers.amd.com/",
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "qualcomm-ai",
+   "name": "Qualcomm AI Research",
+   "category": "big-tech-ai",
+   "hq": "US",
+   "offices": [
+    "San Diego",
+    "Amsterdam",
+    "Cambridge UK",
+    "Bangalore"
+   ],
+   "angle": "On-device ML research; Amsterdam lab (ex-QUVA).",
+   "domain": "qualcomm.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "arm",
+   "name": "Arm",
+   "category": "big-tech-ai",
+   "hq": "UK",
+   "offices": [
+    "Cambridge UK",
+    "Manchester",
+    "Sophia Antipolis",
+    "Austin"
+   ],
+   "angle": "CPU/GPU/NPU architecture and ML software roles; graduate scheme.",
+   "domain": "arm.com",
+   "careers_url": "https://careers.arm.com/",
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "samsung-ai",
+   "name": "Samsung AI Center (Cambridge)",
+   "category": "big-tech-ai",
+   "hq": "UK",
+   "offices": [
+    "Cambridge UK",
+    "Seoul",
+    "Montreal"
+   ],
+   "angle": "Applied ML research.",
+   "domain": "samsung.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "huawei-research",
+   "name": "Huawei Research (Zurich, Paris, London)",
+   "category": "big-tech-ai",
+   "hq": "CN",
+   "offices": [
+    "Zurich",
+    "Paris",
+    "London",
+    "Shenzhen"
+   ],
+   "angle": "Research positions in European labs.",
+   "domain": "huawei.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "sony-ai",
+   "name": "Sony AI",
+   "category": "big-tech-ai",
+   "hq": "JP",
+   "offices": [
+    "Tokyo",
+    "Zurich",
+    "New York"
+   ],
+   "angle": "Research scientist and engineer roles.",
+   "domain": "ai.sony",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "salesforce-ai",
+   "name": "Salesforce AI Research",
+   "category": "big-tech-ai",
+   "hq": "US",
+   "offices": [
+    "Palo Alto",
+    "Singapore",
+    "New York"
+   ],
+   "angle": "Research scientist and engineer roles.",
+   "domain": "salesforceairesearch.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "adobe-research",
+   "name": "Adobe Research",
+   "category": "big-tech-ai",
+   "hq": "US",
+   "offices": [
+    "San Jose",
+    "London",
+    "Basel",
+    "Bangalore"
+   ],
+   "angle": "Research internships and scientists in graphics, vision and ML.",
+   "domain": "adobe.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "bloomberg-ai",
+   "name": "Bloomberg AI and Engineering",
+   "category": "big-tech-ai",
+   "hq": "US",
+   "offices": [
+    "New York",
+    "London",
+    "Toronto"
+   ],
+   "angle": "ML engineer and NLP researcher roles; London is a large site.",
+   "domain": "bloomberg.com",
+   "careers_url": "https://careers.bloomberg.com/",
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "oracle-ai",
+   "name": "Oracle (AI infrastructure)",
+   "category": "big-tech-ai",
+   "hq": "US",
+   "offices": [
+    "Austin",
+    "London",
+    "Dublin"
+   ],
+   "angle": "Cloud and AI infrastructure engineering.",
+   "domain": "oracle.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "toyota-ri",
+   "name": "Toyota Research Institute",
+   "category": "big-tech-ai",
+   "hq": "US",
+   "offices": [
+    "Los Altos",
+    "Cambridge MA"
+   ],
+   "angle": "Robotics and ML research.",
+   "domain": "tri.global",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "preferred-networks",
+   "name": "Preferred Networks",
+   "category": "big-tech-ai",
+   "hq": "JP",
+   "offices": [
+    "Tokyo"
+   ],
+   "angle": "Deep-learning research and compute; roles also in materials discovery.",
+   "domain": "preferred.jp",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "tiktok-ai",
+   "name": "TikTok / ByteDance (ML engineering, London and Dublin)",
+   "category": "big-tech-ai",
+   "hq": "CN",
+   "offices": [
+    "London",
+    "Dublin",
+    "Singapore"
+   ],
+   "angle": "Recommendation and ML engineering; graduate hiring.",
+   "domain": "lifeattiktok.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "physicsx",
+   "name": "PhysicsX",
+   "category": "ai-for-science",
+   "hq": "UK",
+   "offices": [
+    "London",
+    "New York"
+   ],
+   "angle": "Engineering-simulation AI company; hires physicists, applied mathematicians and ML engineers. Directly relevant to a physics MSc.",
+   "domain": "physicsx.ai",
+   "careers_url": "https://www.physicsx.ai/careers",
+   "boards": [
+    "https://job-boards.greenhouse.io/physicsx"
+   ],
+   "evidence": "seen",
+   "evidence_note": "Greenhouse board URL for 'physicsx' appeared in search results on 2026-11-22 (an older Lever board also exists in results)."
+  },
+  {
+   "id": "isomorphic",
+   "name": "Isomorphic Labs",
+   "category": "ai-for-science",
+   "hq": "UK",
+   "offices": [
+    "London",
+    "Lausanne",
+    "Cambridge MA"
+   ],
+   "angle": "AI drug discovery; computational drug design, ML research engineering and software roles (the Computational Drug Designer role is aimed at early-career scientists).",
+   "domain": "isomorphiclabs.com",
+   "careers_url": "https://www.isomorphiclabs.com/careers",
+   "boards": [
+    "https://job-boards.greenhouse.io/isomorphiclabs"
+   ],
+   "evidence": "seen",
+   "evidence_note": "Greenhouse board URL job-boards.greenhouse.io/isomorphiclabs appeared in search results on 2026-11-22."
+  },
+  {
+   "id": "orbital",
+   "name": "Orbital Materials",
+   "category": "ai-for-science",
+   "hq": "UK",
+   "offices": [
+    "London",
+    "Princeton"
+   ],
+   "angle": "AI for materials and carbon capture; physics and chemistry MSc/PhD backgrounds.",
+   "domain": "orbitalmaterials.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "cusp",
+   "name": "CuspAI",
+   "category": "ai-for-science",
+   "hq": "UK",
+   "offices": [
+    "Cambridge UK",
+    "London"
+   ],
+   "angle": "AI for materials discovery; physicists and ML engineers.",
+   "domain": "cusp.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "periodic",
+   "name": "Periodic Labs",
+   "category": "ai-for-science",
+   "hq": "US",
+   "offices": [
+    "San Francisco"
+   ],
+   "angle": "AI scientist labs for physics and chemistry discovery.",
+   "domain": "periodic.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "lila",
+   "name": "Lila Sciences",
+   "category": "ai-for-science",
+   "hq": "US",
+   "offices": [
+    "Cambridge MA"
+   ],
+   "angle": "Scientific superintelligence and autonomous labs.",
+   "domain": "lila.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "radical-ai",
+   "name": "Radical AI",
+   "category": "ai-for-science",
+   "hq": "US",
+   "offices": [
+    "New York"
+   ],
+   "angle": "Self-driving labs for materials.",
+   "domain": "radical-ai.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "citrine",
+   "name": "Citrine Informatics",
+   "category": "ai-for-science",
+   "hq": "US",
+   "offices": [
+    "Redwood City"
+   ],
+   "angle": "Materials informatics; physics and data-science roles.",
+   "domain": "citrine.io",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "sandboxaq",
+   "name": "SandboxAQ",
+   "category": "ai-for-science",
+   "hq": "US",
+   "offices": [
+    "Palo Alto",
+    "London",
+    "Zurich"
+   ],
+   "angle": "Large quantitative models combining AI and physics; research and engineering programmes.",
+   "domain": "sandboxaq.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "named",
+   "evidence_note": "Programme pages were seen in search; the job-board system was not."
+  },
+  {
+   "id": "schrodinger",
+   "name": "Schrödinger",
+   "category": "ai-for-science",
+   "hq": "US",
+   "offices": [
+    "New York",
+    "Cambridge UK",
+    "Mannheim",
+    "Munich",
+    "Dublin"
+   ],
+   "angle": "Physics-based computational chemistry and ML; physics MSc/PhD backgrounds.",
+   "domain": "schrodinger.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "recursion",
+   "name": "Recursion (incl. Exscientia)",
+   "category": "ai-for-science",
+   "hq": "US",
+   "offices": [
+    "Salt Lake City",
+    "Oxford",
+    "London",
+    "Toronto"
+   ],
+   "angle": "AI drug discovery; ML engineering and computational roles.",
+   "domain": "recursion.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "instadeep",
+   "name": "InstaDeep",
+   "category": "ai-for-science",
+   "hq": "UK",
+   "offices": [
+    "London",
+    "Paris",
+    "Tunis",
+    "Lagos",
+    "Cape Town",
+    "Kigali"
+   ],
+   "angle": "Applied AI (biology, logistics, chip design); part of BioNTech; ML research engineers.",
+   "domain": "instadeep.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "cradle",
+   "name": "Cradle",
+   "category": "ai-for-science",
+   "hq": "NL",
+   "offices": [
+    "Amsterdam",
+    "Zurich"
+   ],
+   "angle": "Protein-engineering ML.",
+   "domain": "cradle.bio",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "latent-labs",
+   "name": "Latent Labs",
+   "category": "ai-for-science",
+   "hq": "UK",
+   "offices": [
+    "London"
+   ],
+   "angle": "Generative protein design.",
+   "domain": "latentlabs.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "basecamp",
+   "name": "Basecamp Research",
+   "category": "ai-for-science",
+   "hq": "UK",
+   "offices": [
+    "London"
+   ],
+   "angle": "Biological foundation models and data.",
+   "domain": "basecamp-research.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "bioptimus",
+   "name": "Bioptimus",
+   "category": "ai-for-science",
+   "hq": "FR",
+   "offices": [
+    "Paris"
+   ],
+   "angle": "Biology foundation models; Paris.",
+   "domain": "bioptimus.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "owkin",
+   "name": "Owkin",
+   "category": "ai-for-science",
+   "hq": "FR",
+   "offices": [
+    "Paris",
+    "New York"
+   ],
+   "angle": "AI for biology and medicine.",
+   "domain": "owkin.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "evolutionaryscale",
+   "name": "EvolutionaryScale",
+   "category": "ai-for-science",
+   "hq": "US",
+   "offices": [
+    "New York"
+   ],
+   "angle": "Protein language models.",
+   "domain": "evolutionaryscale.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "xaira",
+   "name": "Xaira Therapeutics",
+   "category": "ai-for-science",
+   "hq": "US",
+   "offices": [
+    "San Francisco"
+   ],
+   "angle": "ML-driven drug discovery.",
+   "domain": "xaira.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "chai",
+   "name": "Chai Discovery",
+   "category": "ai-for-science",
+   "hq": "US",
+   "offices": [
+    "San Francisco"
+   ],
+   "angle": "Molecular-structure foundation models.",
+   "domain": "chaidiscovery.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "climate-ai",
+   "name": "Climate and weather AI (Jua, Brightband, Silurian, Excarta, WindBorne)",
+   "category": "ai-for-science",
+   "hq": "CH",
+   "offices": [
+    "Zurich",
+    "San Francisco"
+   ],
+   "angle": "Weather and climate foundation models; physics (atmospheric, fluid) and ML. Several separate companies; check each.",
+   "domain": "jua.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "openclimatefix",
+   "name": "Open Climate Fix",
+   "category": "ai-for-science",
+   "hq": "UK",
+   "offices": [
+    "London"
+   ],
+   "angle": "Non-profit ML for energy and weather forecasting.",
+   "domain": "openclimatefix.org",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "tomorrowio",
+   "name": "Tomorrow.io",
+   "category": "ai-for-science",
+   "hq": "US",
+   "offices": [
+    "Boston",
+    "Tel Aviv"
+   ],
+   "angle": "Weather intelligence and satellite ML.",
+   "domain": "tomorrow.io",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "cerebras",
+   "name": "Cerebras",
+   "category": "ai-hardware",
+   "hq": "US",
+   "offices": [
+    "Sunnyvale",
+    "Toronto",
+    "Bangalore"
+   ],
+   "angle": "Wafer-scale AI systems; ML, compiler and physical-design roles.",
+   "domain": "cerebras.ai",
+   "careers_url": null,
+   "boards": [
+    "https://jobs.ashbyhq.com/cerebrassystems"
+   ],
+   "evidence": "candidate",
+   "evidence_note": "Board token is my guess from memory of how the company's job links look; not seen in a search result. Run `vcjobs ai verify` before trusting it."
+  },
+  {
+   "id": "groq",
+   "name": "Groq",
+   "category": "ai-hardware",
+   "hq": "US",
+   "offices": [
+    "Mountain View",
+    "London"
+   ],
+   "angle": "Inference chips and compilers.",
+   "domain": "groq.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "sambanova",
+   "name": "SambaNova",
+   "category": "ai-hardware",
+   "hq": "US",
+   "offices": [
+    "Palo Alto"
+   ],
+   "angle": "AI systems.",
+   "domain": "sambanova.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "tenstorrent",
+   "name": "Tenstorrent",
+   "category": "ai-hardware",
+   "hq": "CA",
+   "offices": [
+    "Toronto",
+    "Santa Clara",
+    "Cambridge UK",
+    "Belgrade"
+   ],
+   "angle": "RISC-V AI silicon, software and compilers.",
+   "domain": "tenstorrent.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "graphcore",
+   "name": "Graphcore (SoftBank)",
+   "category": "ai-hardware",
+   "hq": "UK",
+   "offices": [
+    "Bristol",
+    "London",
+    "Cambridge UK"
+   ],
+   "angle": "AI processor and software roles.",
+   "domain": "graphcore.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "etched",
+   "name": "Etched",
+   "category": "ai-hardware",
+   "hq": "US",
+   "offices": [
+    "Cupertino"
+   ],
+   "angle": "Transformer inference ASIC.",
+   "domain": "etched.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "d-matrix",
+   "name": "d-Matrix",
+   "category": "ai-hardware",
+   "hq": "US",
+   "offices": [
+    "Santa Clara"
+   ],
+   "angle": "In-memory compute for inference.",
+   "domain": "d-matrix.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "lightmatter",
+   "name": "Lightmatter",
+   "category": "ai-hardware",
+   "hq": "US",
+   "offices": [
+    "Boston",
+    "Mountain View"
+   ],
+   "angle": "Photonic interconnect and compute; physics (photonics) backgrounds.",
+   "domain": "lightmatter.co",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "ayar",
+   "name": "Ayar Labs",
+   "category": "ai-hardware",
+   "hq": "US",
+   "offices": [
+    "San Jose"
+   ],
+   "angle": "Optical I/O for AI systems; photonics physics.",
+   "domain": "ayarlabs.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "lumai",
+   "name": "Lumai",
+   "category": "ai-hardware",
+   "hq": "UK",
+   "offices": [
+    "Oxford"
+   ],
+   "angle": "Optical (free-space) computing for AI; physics-heavy.",
+   "domain": "lumai.co.uk",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "salience",
+   "name": "Salience Labs",
+   "category": "ai-hardware",
+   "hq": "UK",
+   "offices": [
+    "Oxford"
+   ],
+   "angle": "Photonic AI chips; physics-heavy.",
+   "domain": "salience.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "optalysys",
+   "name": "Optalysys",
+   "category": "ai-hardware",
+   "hq": "UK",
+   "offices": [
+    "Leeds"
+   ],
+   "angle": "Optical and FHE computing.",
+   "domain": "optalysys.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "lambda",
+   "name": "Lambda",
+   "category": "ai-hardware",
+   "hq": "US",
+   "offices": [
+    "San Francisco"
+   ],
+   "angle": "GPU cloud; ML systems.",
+   "domain": "lambda.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "coreweave",
+   "name": "CoreWeave",
+   "category": "ai-hardware",
+   "hq": "US",
+   "offices": [
+    "Livingston NJ",
+    "London"
+   ],
+   "angle": "GPU cloud; HPC and ML infrastructure.",
+   "domain": "coreweave.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "together",
+   "name": "Together AI",
+   "category": "ai-hardware",
+   "hq": "US",
+   "offices": [
+    "San Francisco"
+   ],
+   "angle": "Inference and training platform; research engineers (kernels, systems).",
+   "domain": "together.ai",
+   "careers_url": null,
+   "boards": [
+    "https://job-boards.greenhouse.io/togetherai"
+   ],
+   "evidence": "candidate",
+   "evidence_note": "Board token is my guess from memory of how the company's job links look; not seen in a search result. Run `vcjobs ai verify` before trusting it."
+  },
+  {
+   "id": "fireworks",
+   "name": "Fireworks AI",
+   "category": "ai-hardware",
+   "hq": "US",
+   "offices": [
+    "Redwood City"
+   ],
+   "angle": "Inference platform.",
+   "domain": "fireworks.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "modal",
+   "name": "Modal",
+   "category": "ai-hardware",
+   "hq": "US",
+   "offices": [
+    "New York",
+    "Stockholm"
+   ],
+   "angle": "Serverless GPU infrastructure; Stockholm office.",
+   "domain": "modal.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "nebius",
+   "name": "Nebius",
+   "category": "ai-hardware",
+   "hq": "NL",
+   "offices": [
+    "Amsterdam",
+    "London",
+    "Helsinki"
+   ],
+   "angle": "AI cloud; EU base.",
+   "domain": "nebius.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "anyscale",
+   "name": "Anyscale",
+   "category": "ai-hardware",
+   "hq": "US",
+   "offices": [
+    "San Francisco"
+   ],
+   "angle": "Ray; distributed ML systems.",
+   "domain": "anyscale.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "wayve",
+   "name": "Wayve",
+   "category": "autonomy-robotics",
+   "hq": "UK",
+   "offices": [
+    "London",
+    "Sunnyvale",
+    "Vancouver",
+    "Tokyo",
+    "Stuttgart"
+   ],
+   "angle": "End-to-end driving models; Machine Learning Engineer and research roles (some require MS/PhD, some accept equivalent experience).",
+   "domain": "wayve.ai",
+   "careers_url": "https://wayve.ai/careers/",
+   "boards": [
+    "https://job-boards.greenhouse.io/wayve"
+   ],
+   "evidence": "seen",
+   "evidence_note": "Greenhouse board URL job-boards.greenhouse.io/wayve appeared in search results on 2026-11-22."
+  },
+  {
+   "id": "waymo",
+   "name": "Waymo",
+   "category": "autonomy-robotics",
+   "hq": "US",
+   "offices": [
+    "Mountain View",
+    "London"
+   ],
+   "angle": "Research scientist and software roles.",
+   "domain": "waymo.com",
+   "careers_url": "https://waymo.com/careers/",
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "tesla-ai",
+   "name": "Tesla (AI and Optimus)",
+   "category": "autonomy-robotics",
+   "hq": "US",
+   "offices": [
+    "Palo Alto",
+    "Austin"
+   ],
+   "angle": "Autopilot and robotics ML.",
+   "domain": "tesla.com",
+   "careers_url": "https://www.tesla.com/careers",
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "applied-intuition",
+   "name": "Applied Intuition",
+   "category": "autonomy-robotics",
+   "hq": "US",
+   "offices": [
+    "Mountain View",
+    "Stuttgart",
+    "Munich",
+    "London"
+   ],
+   "angle": "Simulation and autonomy software; physics and maths for simulation.",
+   "domain": "appliedintuition.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "oxa",
+   "name": "Oxa",
+   "category": "autonomy-robotics",
+   "hq": "UK",
+   "offices": [
+    "Oxford"
+   ],
+   "angle": "Autonomous vehicle software.",
+   "domain": "oxa.tech",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "physical-intelligence",
+   "name": "Physical Intelligence",
+   "category": "autonomy-robotics",
+   "hq": "US",
+   "offices": [
+    "San Francisco"
+   ],
+   "angle": "Robot foundation models.",
+   "domain": "physicalintelligence.company",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "skild",
+   "name": "Skild AI",
+   "category": "autonomy-robotics",
+   "hq": "US",
+   "offices": [
+    "Pittsburgh",
+    "San Francisco"
+   ],
+   "angle": "Robot foundation models.",
+   "domain": "skild.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "figure",
+   "name": "Figure AI",
+   "category": "autonomy-robotics",
+   "hq": "US",
+   "offices": [
+    "San Jose"
+   ],
+   "angle": "Humanoid robotics.",
+   "domain": "figure.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "1x",
+   "name": "1X Technologies",
+   "category": "autonomy-robotics",
+   "hq": "NO",
+   "offices": [
+    "Palo Alto",
+    "Moss"
+   ],
+   "angle": "Humanoid robotics; Norway site.",
+   "domain": "1x.tech",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "neura",
+   "name": "Neura Robotics",
+   "category": "autonomy-robotics",
+   "hq": "DE",
+   "offices": [
+    "Metzingen"
+   ],
+   "angle": "Cognitive robotics; EU base.",
+   "domain": "neura-robotics.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "humanoid",
+   "name": "Humanoid (SKL)",
+   "category": "autonomy-robotics",
+   "hq": "UK",
+   "offices": [
+    "London"
+   ],
+   "angle": "Humanoid robotics.",
+   "domain": "thehumanoid.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "boston-dynamics",
+   "name": "Boston Dynamics",
+   "category": "autonomy-robotics",
+   "hq": "US",
+   "offices": [
+    "Waltham"
+   ],
+   "angle": "Robotics and RL.",
+   "domain": "bostondynamics.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "helsing",
+   "name": "Helsing",
+   "category": "autonomy-robotics",
+   "hq": "DE",
+   "offices": [
+    "Munich",
+    "London",
+    "Paris",
+    "Berlin"
+   ],
+   "angle": "Defence AI; machine-learning, sensor-physics and simulation roles in Munich, London and Paris (UK/EU citizen: no visa; some roles need security clearance).",
+   "domain": "helsing.ai",
+   "careers_url": "https://helsing.ai/careers",
+   "boards": [
+    "https://job-boards.greenhouse.io/helsing"
+   ],
+   "evidence": "candidate",
+   "evidence_note": "Board token is my guess from memory of how the company's job links look; not seen in a search result. Run `vcjobs ai verify` before trusting it."
+  },
+  {
+   "id": "anduril",
+   "name": "Anduril",
+   "category": "autonomy-robotics",
+   "hq": "US",
+   "offices": [
+    "Costa Mesa",
+    "London",
+    "Sydney"
+   ],
+   "angle": "Autonomy and sensing; physics and maths for signal processing. Many US roles need US citizenship.",
+   "domain": "anduril.com",
+   "careers_url": "https://www.anduril.com/careers/",
+   "boards": [
+    "https://job-boards.greenhouse.io/andurilindustries"
+   ],
+   "evidence": "candidate",
+   "evidence_note": "Board token is my guess from memory of how the company's job links look; not seen in a search result. Run `vcjobs ai verify` before trusting it."
+  },
+  {
+   "id": "shield-ai",
+   "name": "Shield AI",
+   "category": "autonomy-robotics",
+   "hq": "US",
+   "offices": [
+    "San Diego",
+    "London"
+   ],
+   "angle": "Autonomy software.",
+   "domain": "shield.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "quantum-systems",
+   "name": "Quantum Systems",
+   "category": "autonomy-robotics",
+   "hq": "DE",
+   "offices": [
+    "Gilching"
+   ],
+   "angle": "Drones and autonomy; EU base.",
+   "domain": "quantum-systems.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "mobileye",
+   "name": "Mobileye",
+   "category": "autonomy-robotics",
+   "hq": "IL",
+   "offices": [
+    "Jerusalem",
+    "Munich"
+   ],
+   "angle": "Vision and driving ML.",
+   "domain": "mobileye.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "scale",
+   "name": "Scale AI",
+   "category": "applied-ai",
+   "hq": "US",
+   "offices": [
+    "San Francisco",
+    "New York",
+    "London"
+   ],
+   "angle": "ML research engineer, applied AI and data-quality roles.",
+   "domain": "scale.com",
+   "careers_url": "https://scale.com/careers",
+   "boards": [
+    "https://job-boards.greenhouse.io/scaleai"
+   ],
+   "evidence": "seen",
+   "evidence_note": "Greenhouse board URL job-boards.greenhouse.io/scaleai appeared in search results on 2026-11-22."
+  },
+  {
+   "id": "databricks",
+   "name": "Databricks (Mosaic Research)",
+   "category": "applied-ai",
+   "hq": "US",
+   "offices": [
+    "San Francisco",
+    "Mountain View",
+    "Amsterdam",
+    "London",
+    "Zurich",
+    "Belgrade"
+   ],
+   "angle": "New-grad SWE and data-scientist roles; a role seen in search lists Physics among accepted master's fields. Boards also carry hundreds of ML roles.",
+   "domain": "databricks.com",
+   "careers_url": "https://www.databricks.com/company/careers",
+   "boards": [
+    "https://job-boards.greenhouse.io/databricks"
+   ],
+   "evidence": "seen",
+   "evidence_note": "Greenhouse API URL boards-api.greenhouse.io/v1/boards/databricks appeared in search results, with first_published dates in 2026.",
+   "grad_url": "https://www.databricks.com/company/careers/university-recruiting"
+  },
+  {
+   "id": "huggingface",
+   "name": "Hugging Face",
+   "category": "applied-ai",
+   "hq": "US",
+   "offices": [
+    "New York",
+    "Paris",
+    "Remote EU"
+   ],
+   "angle": "Open-source ML; Paris base and remote-first.",
+   "domain": "huggingface.co",
+   "careers_url": "https://apply.workable.com/huggingface/",
+   "boards": [
+    "https://apply.workable.com/huggingface"
+   ],
+   "evidence": "seen",
+   "evidence_note": "Workable URL apply.workable.com/huggingface appeared in search results on 2026-11-22."
+  },
+  {
+   "id": "perplexity",
+   "name": "Perplexity",
+   "category": "applied-ai",
+   "hq": "US",
+   "offices": [
+    "San Francisco",
+    "New York",
+    "London"
+   ],
+   "angle": "AI search; ML, inference and research roles; London site.",
+   "domain": "perplexity.ai",
+   "careers_url": "https://www.perplexity.ai/hub/careers",
+   "boards": [
+    "https://jobs.ashbyhq.com/perplexity",
+    "https://job-boards.greenhouse.io/perplexityai"
+   ],
+   "evidence": "seen",
+   "evidence_note": "Both an Ashby API URL (api.ashbyhq.com/posting-api/job-board/perplexity) and a Greenhouse board (job-boards.greenhouse.io/perplexityai) appeared in search results. One is probably newer than the other; `vcjobs ai verify` shows which answers."
+  },
+  {
+   "id": "elevenlabs",
+   "name": "ElevenLabs",
+   "category": "applied-ai",
+   "hq": "US",
+   "offices": [
+    "London",
+    "New York",
+    "Warsaw",
+    "San Francisco"
+   ],
+   "angle": "Research Engineer roles are remote-friendly across UK, Germany, Poland, US and Bulgaria; no degree required.",
+   "domain": "elevenlabs.io",
+   "careers_url": "https://elevenlabs.io/careers",
+   "boards": [
+    "https://jobs.ashbyhq.com/elevenlabs"
+   ],
+   "evidence": "candidate",
+   "evidence_note": "Role pages live on elevenlabs.io/careers (seen in search). The system behind them was not confirmed; Ashby is my guess. Board token is my guess from memory of how the company's job links look; not seen in a search result. Run `vcjobs ai verify` before trusting it."
+  },
+  {
+   "id": "palantir",
+   "name": "Palantir",
+   "category": "applied-ai",
+   "hq": "US",
+   "offices": [
+    "Denver",
+    "London",
+    "New York",
+    "Washington DC",
+    "Palo Alto"
+   ],
+   "angle": "Forward Deployed Engineer and software roles; hires physics and maths graduates; London is a large site.",
+   "domain": "palantir.com",
+   "careers_url": "https://www.palantir.com/careers/",
+   "boards": [
+    "https://jobs.lever.co/palantir"
+   ],
+   "evidence": "candidate",
+   "evidence_note": "Board token is my guess from memory of how the company's job links look; not seen in a search result. Run `vcjobs ai verify` before trusting it."
+  },
+  {
+   "id": "snowflake",
+   "name": "Snowflake",
+   "category": "applied-ai",
+   "hq": "US",
+   "offices": [
+    "San Mateo",
+    "Berlin",
+    "London",
+    "Warsaw"
+   ],
+   "angle": "ML and data-systems engineering; new-grad roles.",
+   "domain": "snowflake.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "cursor",
+   "name": "Cursor (Anysphere)",
+   "category": "applied-ai",
+   "hq": "US",
+   "offices": [
+    "San Francisco",
+    "New York"
+   ],
+   "angle": "Research and engineering for coding models.",
+   "domain": "cursor.com",
+   "careers_url": null,
+   "boards": [
+    "https://jobs.ashbyhq.com/anysphere"
+   ],
+   "evidence": "candidate",
+   "evidence_note": "Board token is my guess from memory of how the company's job links look; not seen in a search result. Run `vcjobs ai verify` before trusting it."
+  },
+  {
+   "id": "cognition",
+   "name": "Cognition",
+   "category": "applied-ai",
+   "hq": "US",
+   "offices": [
+    "San Francisco",
+    "New York"
+   ],
+   "angle": "Software-engineering agents.",
+   "domain": "cognition.ai",
+   "careers_url": null,
+   "boards": [
+    "https://jobs.ashbyhq.com/cognition"
+   ],
+   "evidence": "candidate",
+   "evidence_note": "Board token is my guess from memory of how the company's job links look; not seen in a search result. Run `vcjobs ai verify` before trusting it."
+  },
+  {
+   "id": "harvey",
+   "name": "Harvey",
+   "category": "applied-ai",
+   "hq": "US",
+   "offices": [
+    "San Francisco",
+    "London",
+    "New York"
+   ],
+   "angle": "Legal AI; ML and engineering roles.",
+   "domain": "harvey.ai",
+   "careers_url": null,
+   "boards": [
+    "https://jobs.ashbyhq.com/harvey"
+   ],
+   "evidence": "candidate",
+   "evidence_note": "Board token is my guess from memory of how the company's job links look; not seen in a search result. Run `vcjobs ai verify` before trusting it."
+  },
+  {
+   "id": "sierra",
+   "name": "Sierra",
+   "category": "applied-ai",
+   "hq": "US",
+   "offices": [
+    "San Francisco",
+    "London"
+   ],
+   "angle": "Customer-agent platform.",
+   "domain": "sierra.ai",
+   "careers_url": null,
+   "boards": [
+    "https://jobs.ashbyhq.com/sierra"
+   ],
+   "evidence": "candidate",
+   "evidence_note": "Board token is my guess from memory of how the company's job links look; not seen in a search result. Run `vcjobs ai verify` before trusting it."
+  },
+  {
+   "id": "glean",
+   "name": "Glean",
+   "category": "applied-ai",
+   "hq": "US",
+   "offices": [
+    "Palo Alto",
+    "London"
+   ],
+   "angle": "Enterprise search and agents.",
+   "domain": "glean.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "synthesia",
+   "name": "Synthesia",
+   "category": "applied-ai",
+   "hq": "UK",
+   "offices": [
+    "London",
+    "Amsterdam",
+    "Munich",
+    "Zurich"
+   ],
+   "angle": "Video generation research and engineering.",
+   "domain": "synthesia.io",
+   "careers_url": null,
+   "boards": [
+    "https://jobs.ashbyhq.com/synthesia"
+   ],
+   "evidence": "candidate",
+   "evidence_note": "Board token is my guess from memory of how the company's job links look; not seen in a search result. Run `vcjobs ai verify` before trusting it."
+  },
+  {
+   "id": "runway",
+   "name": "Runway",
+   "category": "applied-ai",
+   "hq": "US",
+   "offices": [
+    "New York"
+   ],
+   "angle": "Video-generation research.",
+   "domain": "runwayml.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "luma",
+   "name": "Luma AI",
+   "category": "applied-ai",
+   "hq": "US",
+   "offices": [
+    "Palo Alto",
+    "London"
+   ],
+   "angle": "Video/3D generative research.",
+   "domain": "lumalabs.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "midjourney",
+   "name": "Midjourney",
+   "category": "applied-ai",
+   "hq": "US",
+   "offices": [
+    "San Francisco"
+   ],
+   "angle": "Generative-image research.",
+   "domain": "midjourney.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "suno",
+   "name": "Suno",
+   "category": "applied-ai",
+   "hq": "US",
+   "offices": [
+    "Cambridge MA"
+   ],
+   "angle": "Music-generation research.",
+   "domain": "suno.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "deepl",
+   "name": "DeepL",
+   "category": "applied-ai",
+   "hq": "DE",
+   "offices": [
+    "Cologne",
+    "London",
+    "Amsterdam"
+   ],
+   "angle": "Translation and language-model research; Cologne base.",
+   "domain": "deepl.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "photoroom",
+   "name": "Photoroom",
+   "category": "applied-ai",
+   "hq": "FR",
+   "offices": [
+    "Paris"
+   ],
+   "angle": "Applied vision and generative research; Paris.",
+   "domain": "photoroom.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "faculty",
+   "name": "Faculty",
+   "category": "applied-ai",
+   "hq": "UK",
+   "offices": [
+    "London"
+   ],
+   "angle": "Applied-AI consultancy and decision-intelligence software; hires physics and maths graduates (Fellowship programme).",
+   "domain": "faculty.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "quantumblack",
+   "name": "QuantumBlack (McKinsey AI)",
+   "category": "applied-ai",
+   "hq": "UK",
+   "offices": [
+    "London",
+    "Boston",
+    "Munich",
+    "Paris"
+   ],
+   "angle": "Data scientist and ML engineer roles; hires MSc/PhD scientists.",
+   "domain": "mckinsey.com/capabilities/quantumblack",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "bcg-x",
+   "name": "BCG X",
+   "category": "applied-ai",
+   "hq": "US",
+   "offices": [
+    "London",
+    "Berlin",
+    "Paris",
+    "New York"
+   ],
+   "angle": "Data scientist and engineer roles inside BCG.",
+   "domain": "bcg.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "quantexa",
+   "name": "Quantexa",
+   "category": "applied-ai",
+   "hq": "UK",
+   "offices": [
+    "London"
+   ],
+   "angle": "Graph and decision intelligence; graduate data-science roles.",
+   "domain": "quantexa.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "tractable",
+   "name": "Tractable",
+   "category": "applied-ai",
+   "hq": "UK",
+   "offices": [
+    "London"
+   ],
+   "angle": "Vision AI for insurance and repair.",
+   "domain": "tractable.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "causaly",
+   "name": "Causaly",
+   "category": "applied-ai",
+   "hq": "UK",
+   "offices": [
+    "London"
+   ],
+   "angle": "Biomedical knowledge and reasoning.",
+   "domain": "causaly.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "speechmatics",
+   "name": "Speechmatics",
+   "category": "applied-ai",
+   "hq": "UK",
+   "offices": [
+    "Cambridge UK"
+   ],
+   "angle": "Speech recognition research.",
+   "domain": "speechmatics.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "aisi",
+   "name": "UK AI Security Institute",
+   "category": "ai-safety",
+   "hq": "UK",
+   "offices": [
+    "London"
+   ],
+   "angle": "Government research body: evaluations, red-teaming, alignment, research engineering; hires scientists and engineers.",
+   "domain": "aisi.gov.uk",
+   "careers_url": "https://www.aisi.gov.uk/careers",
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "apollo",
+   "name": "Apollo Research",
+   "category": "ai-safety",
+   "hq": "UK",
+   "offices": [
+    "London"
+   ],
+   "angle": "Evaluations and interpretability for scheming and deception.",
+   "domain": "apolloresearch.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "metr",
+   "name": "METR",
+   "category": "ai-safety",
+   "hq": "US",
+   "offices": [
+    "Berkeley"
+   ],
+   "angle": "Model evaluation and threat research.",
+   "domain": "metr.org",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "redwood",
+   "name": "Redwood Research",
+   "category": "ai-safety",
+   "hq": "US",
+   "offices": [
+    "Berkeley"
+   ],
+   "angle": "Control and alignment research.",
+   "domain": "redwoodresearch.org",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "farai",
+   "name": "FAR.AI",
+   "category": "ai-safety",
+   "hq": "US",
+   "offices": [
+    "Berkeley"
+   ],
+   "angle": "Alignment and robustness research.",
+   "domain": "far.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "conjecture",
+   "name": "Conjecture",
+   "category": "ai-safety",
+   "hq": "UK",
+   "offices": [
+    "London"
+   ],
+   "angle": "Alignment research.",
+   "domain": "conjecture.dev",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "goodfire",
+   "name": "Goodfire",
+   "category": "ai-safety",
+   "hq": "US",
+   "offices": [
+    "San Francisco"
+   ],
+   "angle": "Interpretability; maths and physics backgrounds are common.",
+   "domain": "goodfire.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "transluce",
+   "name": "Transluce",
+   "category": "ai-safety",
+   "hq": "US",
+   "offices": [
+    "San Francisco"
+   ],
+   "angle": "Interpretability and evaluation tooling.",
+   "domain": "transluce.org",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "timaeus",
+   "name": "Timaeus",
+   "category": "ai-safety",
+   "hq": "UK",
+   "offices": [
+    "London"
+   ],
+   "angle": "Developmental interpretability using singular learning theory; maths and physics heavy.",
+   "domain": "timaeus.co",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "epoch",
+   "name": "Epoch AI",
+   "category": "ai-safety",
+   "hq": "US",
+   "offices": [
+    "Remote"
+   ],
+   "angle": "AI trends and forecasting research.",
+   "domain": "epoch.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "eleuther",
+   "name": "EleutherAI",
+   "category": "ai-safety",
+   "hq": "US",
+   "offices": [
+    "Remote"
+   ],
+   "angle": "Open research collective.",
+   "domain": "eleuther.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "cais",
+   "name": "Center for AI Safety",
+   "category": "ai-safety",
+   "hq": "US",
+   "offices": [
+    "San Francisco"
+   ],
+   "angle": "Safety research and field-building.",
+   "domain": "safe.ai",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "lawzero",
+   "name": "LawZero",
+   "category": "ai-safety",
+   "hq": "CA",
+   "offices": [
+    "Montreal"
+   ],
+   "angle": "Safety-focused research non-profit.",
+   "domain": "lawzero.org",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "gresearch",
+   "name": "G-Research",
+   "category": "quant-ml",
+   "hq": "UK",
+   "offices": [
+    "London"
+   ],
+   "angle": "Adjacent to AI: quantitative research and ML for trading. Physics and maths MSc/PhD graduates are routinely hired. Quant Researcher and ML engineer; large London ML cluster.",
+   "domain": "gresearch.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "xtx",
+   "name": "XTX Markets",
+   "category": "quant-ml",
+   "hq": "UK",
+   "offices": [
+    "London",
+    "Paris",
+    "Mumbai",
+    "New York"
+   ],
+   "angle": "Adjacent to AI: quantitative research and ML for trading. Physics and maths MSc/PhD graduates are routinely hired. Large GPU cluster and ML research.",
+   "domain": "xtxmarkets.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "janestreet",
+   "name": "Jane Street",
+   "category": "quant-ml",
+   "hq": "US",
+   "offices": [
+    "London",
+    "New York",
+    "Hong Kong",
+    "Singapore"
+   ],
+   "angle": "Adjacent to AI: quantitative research and ML for trading. Physics and maths MSc/PhD graduates are routinely hired. Quant trader, researcher and software roles.",
+   "domain": "janestreet.com",
+   "careers_url": "https://www.janestreet.com/join-jane-street/",
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "hrt",
+   "name": "Hudson River Trading",
+   "category": "quant-ml",
+   "hq": "US",
+   "offices": [
+    "New York",
+    "London",
+    "Singapore"
+   ],
+   "angle": "Adjacent to AI: quantitative research and ML for trading. Physics and maths MSc/PhD graduates are routinely hired. Algo developer and researcher roles.",
+   "domain": "hudsonrivertrading.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "jump",
+   "name": "Jump Trading",
+   "category": "quant-ml",
+   "hq": "US",
+   "offices": [
+    "Chicago",
+    "London",
+    "Singapore"
+   ],
+   "angle": "Adjacent to AI: quantitative research and ML for trading. Physics and maths MSc/PhD graduates are routinely hired. Quant and engineering roles.",
+   "domain": "jumptrading.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "twosigma",
+   "name": "Two Sigma",
+   "category": "quant-ml",
+   "hq": "US",
+   "offices": [
+    "New York",
+    "London",
+    "Houston"
+   ],
+   "angle": "Adjacent to AI: quantitative research and ML for trading. Physics and maths MSc/PhD graduates are routinely hired. Quant researcher and software engineer roles.",
+   "domain": "twosigma.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "deshaw",
+   "name": "D. E. Shaw",
+   "category": "quant-ml",
+   "hq": "US",
+   "offices": [
+    "New York",
+    "London"
+   ],
+   "angle": "Adjacent to AI: quantitative research and ML for trading. Physics and maths MSc/PhD graduates are routinely hired. Quant and developer roles.",
+   "domain": "deshaw.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "citadel",
+   "name": "Citadel and Citadel Securities",
+   "category": "quant-ml",
+   "hq": "US",
+   "offices": [
+    "Chicago",
+    "London",
+    "New York",
+    "Miami"
+   ],
+   "angle": "Adjacent to AI: quantitative research and ML for trading. Physics and maths MSc/PhD graduates are routinely hired. Quant researcher and engineer roles; graduate programmes.",
+   "domain": "citadel.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "optiver",
+   "name": "Optiver",
+   "category": "quant-ml",
+   "hq": "NL",
+   "offices": [
+    "Amsterdam",
+    "London",
+    "Sydney",
+    "Chicago"
+   ],
+   "angle": "Adjacent to AI: quantitative research and ML for trading. Physics and maths MSc/PhD graduates are routinely hired. Graduate quantitative researcher and trader programmes.",
+   "domain": "optiver.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "imc",
+   "name": "IMC Trading",
+   "category": "quant-ml",
+   "hq": "NL",
+   "offices": [
+    "Amsterdam",
+    "London",
+    "Chicago",
+    "Sydney"
+   ],
+   "angle": "Adjacent to AI: quantitative research and ML for trading. Physics and maths MSc/PhD graduates are routinely hired. Graduate quant programmes.",
+   "domain": "imc.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "man-ahl",
+   "name": "Man Group (AHL)",
+   "category": "quant-ml",
+   "hq": "UK",
+   "offices": [
+    "London",
+    "Oxford"
+   ],
+   "angle": "Adjacent to AI: quantitative research and ML for trading. Physics and maths MSc/PhD graduates are routinely hired. Quant researcher and developer roles; Oxford-Man Institute link.",
+   "domain": "man.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "qube",
+   "name": "Qube Research & Technologies",
+   "category": "quant-ml",
+   "hq": "UK",
+   "offices": [
+    "London",
+    "Paris",
+    "Hong Kong"
+   ],
+   "angle": "Adjacent to AI: quantitative research and ML for trading. Physics and maths MSc/PhD graduates are routinely hired. Quant researcher and engineer roles.",
+   "domain": "qube-rt.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "squarepoint",
+   "name": "Squarepoint Capital",
+   "category": "quant-ml",
+   "hq": "UK",
+   "offices": [
+    "London",
+    "Paris",
+    "New York"
+   ],
+   "angle": "Adjacent to AI: quantitative research and ML for trading. Physics and maths MSc/PhD graduates are routinely hired. Quant researcher and developer roles.",
+   "domain": "squarepoint-capital.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "flowtraders",
+   "name": "Flow Traders",
+   "category": "quant-ml",
+   "hq": "NL",
+   "offices": [
+    "Amsterdam"
+   ],
+   "angle": "Adjacent to AI: quantitative research and ML for trading. Physics and maths MSc/PhD graduates are routinely hired. Graduate trader and developer roles.",
+   "domain": "flowtraders.com",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "ecmwf",
+   "name": "ECMWF (European Centre for Medium-Range Weather Forecasts)",
+   "category": "public-research",
+   "hq": "EU",
+   "offices": [
+    "Reading",
+    "Bologna",
+    "Bonn"
+   ],
+   "angle": "Public research employer with ML/AI roles; leads data-driven weather models (AIFS); a Reading base suits Paolo's current location; physics/maths MSc is a standard entry. Member-state employer, open to UK and EU nationals.",
+   "domain": "ecmwf.int",
+   "careers_url": "https://www.ecmwf.int/en/about/jobs",
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "metoffice",
+   "name": "Met Office",
+   "category": "public-research",
+   "hq": "UK",
+   "offices": [
+    "Exeter",
+    "London"
+   ],
+   "angle": "Public research employer with ML/AI roles; weather and climate ML.",
+   "domain": "metoffice.gov.uk",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "turing",
+   "name": "The Alan Turing Institute",
+   "category": "public-research",
+   "hq": "UK",
+   "offices": [
+    "London"
+   ],
+   "angle": "Public research employer with ML/AI roles; data science and AI research engineering.",
+   "domain": "turing.ac.uk",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "stfc",
+   "name": "STFC (Hartree Centre, Rutherford Appleton, Daresbury)",
+   "category": "public-research",
+   "hq": "UK",
+   "offices": [
+    "Daresbury",
+    "Harwell"
+   ],
+   "angle": "Public research employer with ML/AI roles; AI for science, HPC and facilities computing.",
+   "domain": "stfc.ukri.org",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "ukaea",
+   "name": "UKAEA",
+   "category": "public-research",
+   "hq": "UK",
+   "offices": [
+    "Culham"
+   ],
+   "angle": "Public research employer with ML/AI roles; fusion modelling and ML.",
+   "domain": "ukaea.org",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "cern",
+   "name": "CERN",
+   "category": "public-research",
+   "hq": "EU",
+   "offices": [
+    "Geneva"
+   ],
+   "angle": "Public research employer with ML/AI roles; Fellowship and Graduate programmes in computing, ML for detectors and accelerators; relevant to a particle-physics MSc.",
+   "domain": "careers.cern",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "esa",
+   "name": "ESA (including Φ-lab)",
+   "category": "public-research",
+   "hq": "EU",
+   "offices": [
+    "Frascati",
+    "Noordwijk",
+    "Darmstadt"
+   ],
+   "angle": "Public research employer with ML/AI roles; Earth-observation AI at Φ-lab, Frascati (Italy); young-graduate trainee programme.",
+   "domain": "esa.int",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "desy",
+   "name": "DESY",
+   "category": "public-research",
+   "hq": "EU",
+   "offices": [
+    "Hamburg"
+   ],
+   "angle": "Public research employer with ML/AI roles; ML for accelerators and detectors.",
+   "domain": "desy.de",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "psi",
+   "name": "Paul Scherrer Institute",
+   "category": "public-research",
+   "hq": "EU",
+   "offices": [
+    "Villigen"
+   ],
+   "angle": "Public research employer with ML/AI roles; scientific computing and ML.",
+   "domain": "psi.ch",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "ess",
+   "name": "European Spallation Source",
+   "category": "public-research",
+   "hq": "EU",
+   "offices": [
+    "Lund"
+   ],
+   "angle": "Public research employer with ML/AI roles; data analysis and ML for neutron science; Paolo's HIBEAM work is an ESS experiment.",
+   "domain": "ess.eu",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "flatiron",
+   "name": "Flatiron Institute (CCM, CCA)",
+   "category": "public-research",
+   "hq": "US",
+   "offices": [
+    "New York"
+   ],
+   "angle": "Public research employer with ML/AI roles; computational science and ML.",
+   "domain": "flatironinstitute.org",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  },
+  {
+   "id": "anl-ornl",
+   "name": "US national labs (Argonne, Oak Ridge, Lawrence Berkeley)",
+   "category": "public-research",
+   "hq": "US",
+   "offices": [
+    "Chicago",
+    "Oak Ridge",
+    "Berkeley"
+   ],
+   "angle": "Public research employer with ML/AI roles; AI-for-science and HPC; many roles require US work authorisation.",
+   "domain": "anl.gov",
+   "careers_url": null,
+   "boards": [],
+   "evidence": "candidate",
+   "evidence_note": "Employer is real and active as far as I know (knowledge to Jun 2026); no job-board URL was seen in this build, so it is a manual-watch link."
+  }
+ ],
+ "programmes": [
+  {
+   "id": "anthropic-fellows",
+   "name": "Anthropic Fellows Program",
+   "employer": "anthropic",
+   "kind": "fellowship",
+   "url": "https://www.anthropic.com/careers",
+   "who": "Seen in search as an entry route for people moving into AI safety and research; check the page for the current cohort.",
+   "where": "US, UK",
+   "window": "Rolling cohorts; check the page.",
+   "evidence": "seen",
+   "evidence_note": "Programme appeared in search results on 2026-11-22 (page not link-checked)."
+  },
+  {
+   "id": "anthropic-residency",
+   "name": "Anthropic Residency",
+   "employer": "anthropic",
+   "kind": "residency",
+   "url": "https://www.anthropic.com/careers",
+   "who": "Seen in search; a residency route for strong engineers/scientists new to AI research.",
+   "where": "US, UK",
+   "window": "Check the page.",
+   "evidence": "seen",
+   "evidence_note": "Appeared in search results on 2026-11-22."
+  },
+  {
+   "id": "openai-residency",
+   "name": "OpenAI Residency",
+   "employer": "openai",
+   "kind": "residency",
+   "url": "https://openai.com/careers/",
+   "who": "Seen in search: the page welcomes people from mathematics and physics; the 2026 round was shown as closed.",
+   "where": "San Francisco",
+   "window": "Annual round; the 2026 round was closed when seen.",
+   "evidence": "seen",
+   "evidence_note": "Appeared in search results on 2026-11-22."
+  },
+  {
+   "id": "gdm-student-researcher",
+   "name": "Google Student Researcher programme",
+   "employer": "google",
+   "kind": "internship",
+   "url": "https://www.google.com/about/careers/applications/students/",
+   "who": "Seen in search; research internship for students (usually enrolled in a degree).",
+   "where": "US, UK, EU",
+   "window": "Check the page.",
+   "evidence": "seen",
+   "evidence_note": "Appeared in search results on 2026-11-22. Needs enrolment in a degree, so check eligibility after graduating."
+  },
+  {
+   "id": "apple-aiml-residency",
+   "name": "Apple AIML Residency",
+   "employer": "apple",
+   "kind": "residency",
+   "url": "https://jobs.apple.com/",
+   "who": "Seen in search; a residency in machine learning research.",
+   "where": "US",
+   "window": "Check the page.",
+   "evidence": "seen",
+   "evidence_note": "Appeared in search results on 2026-11-22."
+  },
+  {
+   "id": "nvidia-ncg",
+   "name": "NVIDIA New College Grad",
+   "employer": "nvidia",
+   "kind": "new-grad",
+   "url": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/",
+   "who": "Seen in search; new graduate roles across software, deep learning and hardware.",
+   "where": "US, UK, EU, Israel",
+   "window": "Intake pages open through the year; check the page.",
+   "evidence": "seen",
+   "evidence_note": "Appeared in search results on 2026-11-22."
+  },
+  {
+   "id": "databricks-ng",
+   "name": "Databricks New Grad (SWE and Data Scientist)",
+   "employer": "databricks",
+   "kind": "new-grad",
+   "url": "https://www.databricks.com/company/careers/university-recruiting",
+   "who": "Seen in search: new-grad software engineer and data scientist roles with 2026 and 2027 start dates; most listed locations were North America.",
+   "where": "US, Canada (EU/UK teams: check)",
+   "window": "2027-start roles were listed when searched.",
+   "evidence": "seen",
+   "evidence_note": "Appeared in search results on 2026-11-22. Needs US/Canada work authorisation."
+  },
+  {
+   "id": "sandboxaq-programmes",
+   "name": "SandboxAQ early-career programmes",
+   "employer": "sandboxaq",
+   "kind": "fellowship",
+   "url": "https://www.sandboxaq.com/",
+   "who": "Seen in search; AI plus quantum research programmes.",
+   "where": "US, UK",
+   "window": "Check the page.",
+   "evidence": "seen",
+   "evidence_note": "Appeared in search results on 2026-11-22."
+  },
+  {
+   "id": "msr-programmes",
+   "name": "Microsoft Research internships and residencies",
+   "employer": "microsoft-ai",
+   "kind": "internship",
+   "url": "https://www.microsoft.com/en-us/research/academic-programs/",
+   "who": "Seen in search; research internships and AI Residency routes.",
+   "where": "US, UK, EU, Asia",
+   "window": "Check the page.",
+   "evidence": "seen",
+   "evidence_note": "Appeared in search results on 2026-11-22."
+  },
+  {
+   "id": "isomorphic-cdd",
+   "name": "Isomorphic Labs: Computational Drug Designer (early-career)",
+   "employer": "isomorphic",
+   "kind": "new-grad",
+   "url": "https://job-boards.greenhouse.io/isomorphiclabs",
+   "who": "Seen in search: a role described as aimed at scientists early in their careers; will appear in the scraped board when open.",
+   "where": "London",
+   "window": "Check the board.",
+   "evidence": "seen",
+   "evidence_note": "Job page appeared in search results on 2026-11-22."
+  },
+  {
+   "id": "mats",
+   "name": "MATS (ML Alignment & Theory Scholars)",
+   "employer": "ai-safety",
+   "kind": "fellowship",
+   "url": "https://www.matsprogram.org/",
+   "who": "Mentored AI-safety research programme; physicists and mathematicians apply regularly.",
+   "where": "Berkeley, London",
+   "window": "Cohorts several times a year.",
+   "evidence": "candidate",
+   "evidence_note": "From my knowledge; not checked in this build."
+  },
+  {
+   "id": "lasr",
+   "name": "LASR Labs",
+   "employer": "ai-safety",
+   "kind": "fellowship",
+   "url": "https://www.lasrlabs.org/",
+   "who": "London-based AI-safety research programme.",
+   "where": "London",
+   "window": "Check the page.",
+   "evidence": "candidate",
+   "evidence_note": "From my knowledge; not checked in this build."
+  },
+  {
+   "id": "era",
+   "name": "ERA Fellowship (Cambridge)",
+   "employer": "ai-safety",
+   "kind": "fellowship",
+   "url": "https://erafellowship.org/",
+   "who": "Summer research fellowship on AI safety and governance.",
+   "where": "Cambridge UK",
+   "window": "Annual; check the page.",
+   "evidence": "candidate",
+   "evidence_note": "From my knowledge; not checked in this build."
+  },
+  {
+   "id": "cern-fellows",
+   "name": "CERN Fellowship and Graduate programme",
+   "employer": "cern",
+   "kind": "fellowship",
+   "url": "https://careers.cern/",
+   "who": "Fellowships for recent graduates in computing and engineering; machine-learning topics common.",
+   "where": "Geneva",
+   "window": "Several rounds a year.",
+   "evidence": "candidate",
+   "evidence_note": "From my knowledge; not checked in this build."
+  },
+  {
+   "id": "esa-yg",
+   "name": "ESA Young Graduate Trainee",
+   "employer": "esa",
+   "kind": "new-grad",
+   "url": "https://www.esa.int/About_Us/Careers_at_ESA",
+   "who": "Traineeship for recent graduates; Φ-lab offers AI topics.",
+   "where": "Netherlands, Italy, Germany",
+   "window": "Annual call.",
+   "evidence": "candidate",
+   "evidence_note": "From my knowledge; not checked in this build."
+  },
+  {
+   "id": "faculty-fellowship",
+   "name": "Faculty Fellowship",
+   "employer": "faculty",
+   "kind": "new-grad",
+   "url": "https://faculty.ai/",
+   "who": "Training programme that turns quantitative MSc/PhD graduates into applied data scientists.",
+   "where": "London",
+   "window": "Check the page.",
+   "evidence": "candidate",
+   "evidence_note": "From my knowledge; not checked in this build."
+  }
+ ],
+ "resources": [
+  {
+   "name": "80,000 Hours job board",
+   "url": "https://80000hours.org/jobs/",
+   "note": "AI safety and policy roles, filterable; curated list."
+  },
+  {
+   "name": "Work at a Startup (Y Combinator)",
+   "url": "https://www.workatastartup.com/",
+   "note": "YC-backed startups, many AI. Needs a free account."
+  },
+  {
+   "name": "Wellfound",
+   "url": "https://wellfound.com/jobs",
+   "note": "Startup jobs; filter by machine learning."
+  },
+  {
+   "name": "Welcome to the Jungle",
+   "url": "https://www.welcometothejungle.com/",
+   "note": "European tech and AI startups, with company pages."
+  },
+  {
+   "name": "ai-jobs.net",
+   "url": "https://ai-jobs.net/",
+   "note": "Job board dedicated to AI, ML and data."
+  },
+  {
+   "name": "EURAXESS",
+   "url": "https://euraxess.ec.europa.eu/jobs/search",
+   "note": "Research jobs across Europe including AI and physics posts."
+  },
+  {
+   "name": "jobs.ac.uk",
+   "url": "https://www.jobs.ac.uk/",
+   "note": "UK academic and research posts, including research software and ML."
+  },
+  {
+   "name": "Physics World Jobs",
+   "url": "https://jobs.physicsworld.com/",
+   "note": "Physics-specific job board; ML and data roles for physicists."
+  },
+  {
+   "name": "Nature Careers",
+   "url": "https://www.nature.com/naturecareers",
+   "note": "Science jobs including AI for science."
+  },
+  {
+   "name": "Prospects (graduate jobs)",
+   "url": "https://www.prospects.ac.uk/jobs-and-work-experience",
+   "note": "UK graduate schemes, filterable by subject."
+  }
+ ]
+}
