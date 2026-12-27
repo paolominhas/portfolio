@@ -40,7 +40,7 @@ export const LEGAL_PAGES = {
   partitura: {
     path: "/partitura",
     title: "Partitura",
-    description: "Partitura is a private planning app with one user. What it does, and why it asks for each Google Calendar permission.",
+    description: "Partitura is a private calendar planning app. What it is for, how it works, and why it asks for each Google Calendar permission.",
   },
 } as const;
 
