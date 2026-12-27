@@ -9,7 +9,11 @@ const nextConfig = {
   },
 
     async redirects() {
-    return [{ source: "/goals", destination: "https://partitura.paolo.org.uk/", permanent: false }];
+    return [
+      { source: "/goals", destination: "https://partitura.paolo.org.uk/", permanent: false },
+      // The detector pages moved to the physics site; keep old links working.
+      { source: "/projects/hibeam/:page(interactive|simulation)", destination: "https://physics.paolo.org.uk/research/mphys/:page", permanent: true },
+    ];
   },
 };
 

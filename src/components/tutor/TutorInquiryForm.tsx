@@ -4,6 +4,7 @@ import { useState, type FormEvent } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowRight, Check } from "lucide-react";
 import { levels } from "@/data/tutor-data";
+import { FORM_PRIVACY_URL } from "@/data/legal";
 
 /**
  * TUTOR INQUIRY FORM
@@ -101,7 +102,7 @@ export default function TutorInquiryForm() {
             name="name"
             type="text"
             required
-            placeholder="Parent or student"
+            placeholder="Parent, guardian or adult student"
             className="w-full rounded-lg border border-[var(--tutor-ink)]/15 bg-[var(--tutor-paper)] px-4 py-2.5 text-sm text-[var(--tutor-ink)] placeholder:text-[var(--tutor-ink)]/30 transition-colors focus:border-[var(--tutor-amber)] focus:outline-none"
           />
         </div>
@@ -174,6 +175,19 @@ export default function TutorInquiryForm() {
         {status === "submitting" ? "Sending…" : "Book the free intro call"}
         {status !== "submitting" && <ArrowRight size={15} />}
       </button>
+
+      <p className="mt-3 text-xs leading-relaxed text-[var(--tutor-ink)]/75">
+        Formspree, a form service in the US, passes your enquiry to my inbox.
+        Please don&apos;t include more about a child than I need to reply.{" "}
+        <a
+          href={FORM_PRIVACY_URL}
+          target="_blank"
+          rel="noopener"
+          className="text-[var(--tutor-ink)] underline decoration-[var(--tutor-amber)] decoration-2 underline-offset-4"
+        >
+          What happens to it (new tab)
+        </a>
+      </p>
 
       <AnimatePresence>
         {status === "error" && (

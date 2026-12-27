@@ -1,0 +1,136 @@
+/* Styles for /privacy, /terms and /partitura, on top of instruments.css.
+ * Colours come from the main skin tokens; the vine's three are in Vine.tsx. */
+
+.lg-intro { max-width: 34rem; font-size: var(--step-1); line-height: 1.45; }
+.lg-intro > * + * { margin-top: 0.8em; }
+
+/* Reading column: about 62 characters of Instrument Sans at this size. */
+.lg-prose { font-size: var(--step-0); line-height: 1.65; overflow-wrap: break-word; min-width: 0; }
+.lg-prose > section { max-width: 34rem; scroll-margin-top: 6rem; }
+.lg-prose > section + section { margin-top: 4rem; }
+.lg-prose :is(p, li, dd) { color: color-mix(in srgb, var(--ink) 88%, var(--ground)); }
+.lg-prose :is(h2, h3) { color: var(--ink); font-weight: 700; line-height: 1.1; text-wrap: balance; }
+.lg-prose h2 { font-size: var(--step-2); }
+.lg-prose h3 { font-size: var(--step-1); font-variation-settings: "wdth" 85; margin-top: 2em; scroll-margin-top: 6rem; }
+.lg-prose section > * + * { margin-top: 1em; }
+.lg-prose section > h3 { margin-top: 2em; }
+.lg-prose ul { list-style: none; }
+.lg-prose ul > li { position: relative; padding-left: 1.4em; }
+.lg-prose ul > li + li { margin-top: 0.5em; }
+.lg-prose ul > li::before { content: ""; position: absolute; left: 0; top: 0.8em; width: 0.75em; height: 2px; background: var(--signal); }
+.lg-prose code { font-family: var(--font-mono); font-size: 0.82em; overflow-wrap: anywhere; }
+
+.lg-page :is(.lg-intro, .lg-prose) a {
+  color: var(--ink);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: var(--signal);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.22em;
+}
+.lg-page :is(.lg-intro, .lg-prose) a:hover { text-underline-offset: 0.34em; }
+
+.lg-page .lg-prose .lg-quiet { margin-top: 2.5rem; font-size: 0.72rem; font-family: var(--font-mono); }
+.lg-page .lg-prose .lg-quiet a { display: inline-block; padding: 0.6rem 0; font-weight: 400; color: var(--ink-2); text-decoration-color: var(--line); text-decoration-thickness: 1px; }
+.lg-page .lg-prose .lg-quiet a:hover { color: var(--ink); }
+
+/* The section just jumped to: a lamp beside its heading. */
+.lg-prose > section:target > h2::after,
+.lg-prose h3:target::after {
+  content: "";
+  display: inline-block;
+  width: 0.4em;
+  height: 0.4em;
+  margin-left: 0.4em;
+  border-radius: 50%;
+  background: var(--signal);
+}
+
+/* Readout: ruled rows, label beside answer. */
+.lg-facts { border-top: 1px solid var(--line); }
+.lg-facts > div { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0 1.25rem; padding: 0.7rem 0; border-bottom: 1px solid var(--line); }
+.lg-facts dt { font-family: var(--font-mono); font-size: 0.72rem; line-height: 1.5; padding-top: 0.42em; color: var(--ink-2); }
+.lg-facts dd { line-height: 1.55; }
+@media (max-width: 30rem) { .lg-facts > div { grid-template-columns: 1fr; } }
+
+/* Contents */
+.lg-contents ol { border-left: 1px solid var(--line); }
+.lg-contents a {
+  display: block;
+  margin-left: -1px;
+  padding: 0.4rem 0 0.4rem 1rem;
+  border-left: 3px solid transparent;
+  font-size: 0.95rem;
+  line-height: 1.35;
+  color: var(--ink-2);
+}
+.lg-contents a:hover { color: var(--ink); }
+@media (max-width: 63.99rem) { .lg-contents a { padding-block: 0.65rem; } }
+@media (min-width: 64rem) {
+  .lg-contents { position: sticky; top: 6rem; align-self: start; max-height: calc(100vh - 8rem); overflow-y: auto; padding-left: 4px; }
+  .lg-contents a[aria-current] { color: var(--ink); border-left-color: var(--signal); }
+}
+
+/* Wiring diagram */
+.lg-circuit { width: 100%; max-width: 60rem; height: auto; margin-top: 2rem; overflow: visible; }
+.lg-circuit text { fill: var(--ink); font-family: var(--font-sans); font-weight: 500; }
+.lg-wire { cursor: pointer; }
+.lg-wire path { fill: none; stroke: var(--ink-2); stroke-width: 1.5; transition: stroke 0.2s, opacity 0.2s; }
+.lg-wire circle, .lg-block circle { fill: var(--ink-2); transition: fill 0.2s; }
+.lg-wire text { transition: fill 0.2s; }
+.lg-block { pointer-events: none; }
+.lg-block rect { fill: var(--plate); stroke: var(--ink-2); stroke-width: 1; transition: stroke 0.2s; }
+.lg-circuit[data-active] .lg-wire:not([data-on]) path { opacity: 0.4; }
+.lg-wire[data-on] path { stroke: var(--signal); stroke-width: 3; stroke-dasharray: 10 6; animation: lg-current 0.6s linear infinite; }
+.lg-wire[data-on] circle, .lg-block circle[data-on] { fill: var(--signal); }
+.lg-wire[data-on] text { fill: var(--signal); }
+.lg-block[data-on] rect { stroke: var(--signal); }
+@keyframes lg-current { to { stroke-dashoffset: -16; } }
+
+.lg-routes { margin-top: 2rem; max-width: 60rem; border-top: 1px solid var(--line); counter-reset: route; }
+.lg-routes li { counter-increment: route; }
+.lg-routes a { display: flex; gap: 1rem; padding: 0.7rem 0; border-bottom: 1px solid var(--line); color: var(--ink-2); line-height: 1.4; transition: color 0.15s; }
+.lg-routes a::before { content: counter(route); font-family: var(--font-mono); font-size: 0.72rem; line-height: 1.95; color: var(--ink-2); }
+.lg-routes a:hover, .lg-routes a[data-on] { color: var(--ink); }
+.lg-routes a[data-on]::before { color: var(--signal); }
+@media (min-width: 64rem) {
+  .lg-routes { display: grid; grid-template-columns: 1fr 1fr; column-gap: 3rem; }
+}
+
+/* Vine: a thin edge on phones, a margin plant on wide screens. */
+.lg-vine { position: absolute; top: 3.5rem; right: 0; bottom: 0; width: 34px; height: calc(100% - 3.5rem); pointer-events: none; overflow: hidden; }
+.lg-has-edge .lg-frame { padding-right: 3rem; }
+@media (min-width: 64rem) {
+  .lg-vine { width: 150px; right: max(1rem, calc(50vw - 44rem)); }
+  .lg-has-edge .lg-frame { padding-right: 12rem; }
+}
+.lg-bud { transform: scale(0); transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1); }
+[data-on] > .lg-bud { transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .lg-bud { transition: none; }
+  .lg-wire[data-on] path { animation: none; }
+}
+
+@media print {
+  body:has(.lg-page) { background: #fff; }
+  [data-skin="main"]:has(.lg-page) {
+    --ground: #fff;
+    --ink: #000;
+    --ink-2: #333;
+    --line: #999;
+    --signal: #000;
+    min-height: 0;
+  }
+  [data-skin="main"]:has(.lg-page) > :is(header, footer, canvas, #rail-menu),
+  .lg-contents, .lg-vine, .lg-circuit, .lg-wiring > p { display: none !important; }
+  .lg-page .lg-frame { padding: 0; }
+  .lg-page .in-enter > * { animation: none; }
+  .lg-page h1 { font-size: 28pt; }
+  .lg-prose, .lg-intro { font-size: 10.5pt; }
+  .lg-prose > section { max-width: none; }
+  .lg-prose > section + section { margin-top: 1.6rem; }
+  .lg-prose :is(h2, h3) { break-after: avoid; }
+  .lg-facts > div { break-inside: avoid; }
+  .lg-prose a[href^="http"]::after { content: " (" attr(href) ")"; font-weight: 400; font-size: 0.85em; overflow-wrap: anywhere; }
+}

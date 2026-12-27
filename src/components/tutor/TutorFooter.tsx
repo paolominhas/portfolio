@@ -1,5 +1,6 @@
 import { Mail, ArrowUpRight } from "lucide-react";
 import CarbonBadge from "@/components/shared/CarbonBadge";
+import { LEGAL_LINKS } from "@/data/legal";
 
 /**
  * TUTOR FOOTER
@@ -118,7 +119,14 @@ export default function TutorFooter() {
           <p className="text-sm text-[var(--tutor-paper)]/40">
             © {new Date().getFullYear()} Paolo Minhas. Built with Next.js.
           </p>
-          <CarbonBadge theme="dark" />
+          <div className="flex items-center gap-6">
+            {LEGAL_LINKS.map((l) => (
+              <a key={l.name} href={l.href} className="py-2 text-sm text-[var(--tutor-paper)]/60 hover:text-[var(--tutor-paper)] transition-colors">
+                {l.name}
+              </a>
+            ))}
+            <CarbonBadge theme="dark" />
+          </div>
         </div>
       </div>
     </footer>

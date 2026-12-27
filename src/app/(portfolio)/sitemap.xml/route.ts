@@ -1,6 +1,7 @@
 // app/sitemap.xml/route.ts
 import { visibleProjects } from '@/data/projects';
 import { sitemapEntries } from '@/lib/blog/posts';
+import { LAST_UPDATED, LEGAL_PAGES } from '@/data/legal';
 
 // Rendered once at build and then refreshed hourly, so a blog post dated today
 // reaches the sitemap without a rebuild.
@@ -68,6 +69,15 @@ export async function GET() {
 `;
     }
     xml += `  </url>\n`;
+  }
+
+  // 6. Privacy, terms and the Partitura page.
+  for (const { path } of Object.values(LEGAL_PAGES)) {
+    xml += `  <url>
+    <loc>${baseUrl}${path}</loc>
+    <lastmod>${LAST_UPDATED}</lastmod>
+  </url>
+`;
   }
 
   xml += `</urlset>`;
