@@ -4,6 +4,7 @@ import { useRef } from "react";
 import Link from "next/link";
 import Specimen from "./Specimen";
 import CarbonBadge from "@/components/shared/CarbonBadge";
+import { LEGAL_LINKS } from "@/data/legal";
 import { MAIN_PAGES, SIDE_SITES, SITES, type RailItem, type Skin } from "./sites";
 
 /**
@@ -11,7 +12,7 @@ import { MAIN_PAGES, SIDE_SITES, SITES, type RailItem, type Skin } from "./sites
  *
  * Same links the old footers carried (this site's pages, the main site's pages,
  * the other sites with "you are here", GitHub and email, the Website Carbon
- * badge), plus a back-to-top control. The large name at the top is set in the
+ * link, privacy and terms), plus a back-to-top control. The large name at the top is set in the
  * variable width axis of Instrument Sans: letters widen as the pointer passes
  * over them. It is decoration, so it is hidden from assistive tech and the
  * plain name is in the text below.
@@ -117,7 +118,14 @@ export default function Backplate({ skin, items, siteLabel }: { skin: Skin; item
         </div>
 
         <div className="mt-12 flex flex-col items-start justify-between gap-5 border-t border-[var(--line)] py-6 md:flex-row md:items-center">
-          <p className="in-label">© {new Date().getFullYear()} Paolo Minhas. Built with Next.js.</p>
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-1">
+            <p className="in-label">© {new Date().getFullYear()} Paolo Minhas. Built with Next.js.</p>
+            {LEGAL_LINKS.map((l) => (
+              <a key={l.name} href={l.href} className="in-label py-2 transition-colors hover:text-[var(--ink)]">
+                {l.name}
+              </a>
+            ))}
+          </div>
           <div className="flex items-center gap-6">
             <CarbonBadge theme="dark" />
             <button

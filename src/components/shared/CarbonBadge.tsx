@@ -1,26 +1,14 @@
-"use client";
-
-import Script from "next/script";
-
 /**
- * WEBSITE CARBON BADGE
+ * WEBSITE CARBON LINK
  *
- * Wraps the official websitecarbon.com badge embed
- * (https://www.websitecarbon.com/badge/) as a proper Next.js component.
- *
- * The badge itself is a small third-party script (`b.min.js`) that finds
- * the `#wcb` div and fills it in client-side, calling the Website Carbon
- * API at most once per page per day (result is cached in localStorage).
- * There's nothing to self-host: the div + script tag *is* the whole
- * integration surface.
+ * A plain link to websitecarbon.com. It used to be their badge, which loaded a
+ * script from unpkg, called their API and kept the result in localStorage. The
+ * privacy page says the public sites store nothing on a visitor's device, so do
+ * not put the script back without changing that page.
  *
  * USAGE:
- *   <CarbonBadge theme="dark" />   // white text/icons, for dark footers
- *   <CarbonBadge theme="light" />  // dark text/icons, for light footers
- *
- * If this ever needs to move off unpkg (e.g. for stricter CSP), the
- * package is also on npm as `website-carbon-badges` and can be
- * self-hosted from /public instead — swap the `src` below.
+ *   <CarbonBadge theme="dark" />   // light text, for dark footers
+ *   <CarbonBadge theme="light" />  // dark text, for light footers
  */
 
 interface CarbonBadgeProps {
@@ -28,20 +16,11 @@ interface CarbonBadgeProps {
   className?: string;
 }
 
-export default function CarbonBadge({
-  theme = "dark",
-  className = "",
-}: CarbonBadgeProps) {
+export default function CarbonBadge({ theme = "dark", className = "" }: CarbonBadgeProps) {
+  const colour = theme === "dark" ? "text-white/70 hover:text-white" : "text-black/70 hover:text-black";
   return (
-    <>
-      <div
-        id="wcb"
-        className={`carbonbadge ${theme === "dark" ? "wcb-d" : ""} ${className}`}
-      />
-      <Script
-        src="https://unpkg.com/website-carbon-badges@1.1.2/b.min.js"
-        strategy="lazyOnload"
-      />
-    </>
+    <a href="https://www.websitecarbon.com/" className={`text-sm underline decoration-current/40 underline-offset-4 transition-colors ${colour} ${className}`}>
+      Website Carbon
+    </a>
   );
 }

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Specimen from "@/components/instrument/Specimen";
+import { FORM_PRIVACY_URL } from "@/data/legal";
 
 /**
  * CONTACT (paolo.org.uk/contact)
@@ -94,6 +95,12 @@ export default function ContactPage() {
                 </p>
               )}
             </div>
+            <p className="max-w-[52ch] text-[0.9rem] leading-relaxed text-[var(--ink-2)]">
+              Formspree, a form service in the US, passes your message to my inbox.{" "}
+              <a href={FORM_PRIVACY_URL} target="_blank" rel="noopener" className="in-link text-[var(--ink)]">
+                What happens to it (new tab)
+              </a>
+            </p>
           </form>
         )}
       </div>

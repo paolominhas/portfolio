@@ -1,9 +1,11 @@
 "use client";
 
 import { useEffect, useState, type FormEvent } from "react";
+import { createPortal } from "react-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight, Check, X } from "lucide-react";
 import MagneticButton from "./MagneticButton";
+import { FORM_PRIVACY_URL } from "@/data/legal";
 
 /**
  * WEBSITE REQUEST FORM
@@ -76,12 +78,11 @@ export default function WebsiteRequestForm() {
     }
   }
 
-  return (
-    <>
-      <MagneticButton onClick={openModal} variant="primary">
-        Request a website
-      </MagneticButton>
+  // Drawn next to the page rather than inside <main>, whose stacking context
+  // would let the footer cover the bottom of the form.
+  const skin = typeof document === "undefined" ? null : document.querySelector('[data-skin="web"]');
 
+  const modal = (
       <AnimatePresence>
         {open && (
           <motion.div
@@ -100,7 +101,7 @@ export default function WebsiteRequestForm() {
               exit={{ opacity: 0, y: 12, scale: 0.97 }}
               transition={{ type: "spring", stiffness: 260, damping: 26 }}
               onClick={(e) => e.stopPropagation()}
-              className="relative w-full max-w-md overflow-hidden rounded-2xl border border-lilac/20 bg-navy shadow-[0_40px_100px_rgba(10,11,94,0.6)]"
+              className="relative max-h-full w-full max-w-md overflow-y-auto rounded-2xl border border-lilac/20 bg-navy shadow-[0_40px_100px_rgba(10,11,94,0.6)]"
             >
               <button
                 type="button"
@@ -142,7 +143,7 @@ export default function WebsiteRequestForm() {
                   <p className="mb-1 font-mono text-xs uppercase tracking-widest text-yellow/70">
                     New project
                   </p>
-                  <h3 className="mb-6 text-2xl font-black tracking-tight text-white">
+                  <h3 className="mb-6 text-2xl font-black tracking-tight text-white" style={{ fontFamily: "var(--font-display)" }}>
                     Tell me about the site.
                   </h3>
 
@@ -224,6 +225,13 @@ export default function WebsiteRequestForm() {
                     {status !== "submitting" && <ArrowRight size={15} />}
                   </button>
 
+                  <p className="mt-3 text-center text-xs leading-relaxed text-white/70">
+                    Formspree, a form service in the US, passes your request to my inbox.{" "}
+                    <a href={FORM_PRIVACY_URL} target="_blank" rel="noopener" className="text-white underline decoration-yellow underline-offset-4 hover:text-yellow">
+                      What happens to it (new tab)
+                    </a>
+                  </p>
+
                   {status === "error" && (
                     <p className="mt-3 text-center text-xs text-red-300">
                       Something went wrong — please try again, or email directly.
@@ -235,6 +243,15 @@ export default function WebsiteRequestForm() {
           </motion.div>
         )}
       </AnimatePresence>
+  );
+
+  return (
+    <>
+      <MagneticButton onClick={openModal} variant="primary">
+        Request a website
+      </MagneticButton>
+
+      {skin && createPortal(modal, skin)}
     </>
   );
 }
