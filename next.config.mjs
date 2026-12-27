@@ -7,6 +7,11 @@ const nextConfig = {
   env: {
     ROOT_DOMAIN: process.env.ROOT_DOMAIN || "paolo.org.uk",
   },
+
+    async redirects() {
+    return [{ source: "/goals", destination: "https://partitura.paolo.org
+  .uk/", permanent: false }];
+  },
 };
 
 export default nextConfig;
