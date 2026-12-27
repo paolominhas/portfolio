@@ -18,7 +18,8 @@ const sections: LegalSection[] = [
     title: "What it does",
     body: (
       <>
-        <p>Partitura looks at the week ahead, finds the time that is free, and suggests where planned work could go. Once the plan is approved, it writes the sessions into a Google calendar of its own.</p>
+        <p>Partitura's purpose is to help its owner follow through on personal goals, by giving each one a realistic place in the week.</p>
+        <p>It looks at the week ahead, finds the time that is free, and suggests where planned work could go. Once the plan is approved, it writes the sessions into a Google calendar of its own.</p>
         <p>If an event moves later, Partitura rearranges its own sessions around it. It leaves the event alone.</p>
         <h3>An invented example</h3>
         <Facts
@@ -58,11 +59,34 @@ const sections: LegalSection[] = [
       <>
         <p>It is stored on the owner's private server, with backups there and on the owner's computer. It is not sold, shared or used for advertising.</p>
         <p>
+          Partitura contains no AI. It does not create, edit or collect images of anyone, and Google data is never used to train a model.
+        </p>
+        <p>
           The <a href="/privacy#partitura">privacy page</a> says what is stored, for how long and how it is deleted. The <a href="/terms#partitura">terms</a> are short.
         </p>
         <p>
           Access can be removed at any time at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.
         </p>
+      </>
+    ),
+  },
+  {
+    id: "research",
+    title: "The research behind it",
+    body: (
+      <>
+        <p>Three findings shaped the design. They describe averages across many people, and none of these studies tested Partitura.</p>
+        <ul>
+          <li>
+            <strong>Planning time.</strong> Time management is moderately related to performance and wellbeing (<a href="https://doi.org/10.1371/journal.pone.0245066">Aeon, Faber and Panaccio, 2021</a>). So sessions get a real place in the calendar.
+          </li>
+          <li>
+            <strong>Deciding when to start.</strong> Plans that tie an action to a cue help people carry it out, across 642 tests (<a href="https://doi.org/10.1080/10463283.2024.2334563">Sheeran, Listrom and Gollwitzer, 2024</a>). So each session comes with a cue.
+          </li>
+          <li>
+            <strong>Checking progress.</strong> Prompting people to monitor their progress makes them more likely to reach a goal (<a href="https://doi.org/10.1037/bul0000025">Harkin and others, 2016</a>). So finished sessions are marked and shown week by week.
+          </li>
+        </ul>
       </>
     ),
   },
@@ -89,8 +113,8 @@ export default function PartituraPage() {
       title="Partitura"
       intro={
         <>
-          <p>A private planning app with one user: Paolo Minhas, who made it.</p>
-          <p>It reads the calendars its owner selects and plans the week around them.</p>
+          <p>Partitura is a calendar planning app. It reads the Google calendars its owner selects, finds the free time, and plans work on personal goals around what is already there.</p>
+          <p>It is private, with one user: Paolo Minhas, who made it.</p>
         </>
       }
       sections={sections}
