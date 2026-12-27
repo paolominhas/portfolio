@@ -9,8 +9,7 @@ const nextConfig = {
   },
 
     async redirects() {
-    return [{ source: "/goals", destination: "https://partitura.paolo.org
-  .uk/", permanent: false }];
+    return [{ source: "/goals", destination: "https://partitura.paolo.org.uk/", permanent: false }];
   },
 };
 
